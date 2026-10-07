@@ -23,3 +23,4 @@ jobs:
           DIGEST_USER_ID: ${{ secrets.DIGEST_USER_ID }}
           DIGEST_CHANNEL_ID: ${{ secrets.DIGEST_CHANNEL_ID }}
           EXCLUDE_CHANNEL_IDS: ${{ secrets.EXCLUDE_CHANNEL_IDS }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
