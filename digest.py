@@ -1,0 +1,240 @@
+"""
+Daily Discord digest.
+
+Reads the last 24 hours of messages from every channel the bot can see in one
+Discord server, asks Claude for highlights / red flags / urgent items, and sends
+the digest to you as a Discord DM (or to a private channel).
+
+Runs once and exits, so it can be scheduled (GitHub Actions, cron, etc.).
+"""
+
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+import requests
+from anthropic import Anthropic
+
+# ---------- Settings (from environment variables / GitHub secrets) ----------
+DISCORD_TOKEN = os.environ["DISCORD_BOT_TOKEN"]
+ANTHROPIC_KEY = os.environ["ANTHROPIC_API_KEY"]
+GUILD_ID = os.environ["DISCORD_GUILD_ID"]
+
+# Where the digest goes: set ONE of these.
+DIGEST_USER_ID = os.environ.get("DIGEST_USER_ID", "").strip()        # DM to you
+DIGEST_CHANNEL_ID = os.environ.get("DIGEST_CHANNEL_ID", "").strip()  # or a private channel
+
+# Optional
+CHANNEL_IDS = [c.strip() for c in os.environ.get("CHANNEL_IDS", "").split(",") if c.strip()]
+EXCLUDE_CHANNEL_IDS = {c.strip() for c in os.environ.get("EXCLUDE_CHANNEL_IDS", "").split(",") if c.strip()}
+LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "24"))
+CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
+LOCAL_TZ_OFFSET = float(os.environ.get("LOCAL_TZ_OFFSET_HOURS", "8"))  # Manila = +8
+MAX_TRANSCRIPT_CHARS = 500_000
+
+API = "https://discord.com/api/v10"
+HEADERS = {"Authorization": f"Bot {DISCORD_TOKEN}", "Content-Type": "application/json"}
+DISCORD_EPOCH_MS = 1420070400000
+TEXT_CHANNEL_TYPES = {0, 5}        # text, announcement
+THREAD_TYPES = {10, 11, 12}        # announcement thread, public thread, private thread
+
+
+# ---------- Discord helpers ----------
+def discord(method, path, **kwargs):
+    """Call the Discord API, waiting politely when rate-limited."""
+    for _ in range(6):
+        r = requests.request(method, API + path, headers=HEADERS, timeout=30, **kwargs)
+        if r.status_code == 429:
+            time.sleep(float(r.json().get("retry_after", 1)) + 0.25)
+            continue
+        return r
+    r.raise_for_status()
+    return r
+
+
+def snowflake_from_time(dt):
+    return str(int(dt.timestamp() * 1000 - DISCORD_EPOCH_MS) << 22)
+
+
+def get_channels():
+    r = discord("GET", f"/guilds/{GUILD_ID}/channels")
+    r.raise_for_status()
+    channels = {c["id"]: c for c in r.json() if c["type"] in TEXT_CHANNEL_TYPES}
+
+    # Active threads count too: a lot of real discussion lives there.
+    t = discord("GET", f"/guilds/{GUILD_ID}/threads/active")
+    if t.ok:
+        for th in t.json().get("threads", []):
+            if th["type"] in THREAD_TYPES:
+                channels[th["id"]] = th
+
+    if CHANNEL_IDS:
+        channels = {k: v for k, v in channels.items()
+                    if k in CHANNEL_IDS or v.get("parent_id") in CHANNEL_IDS}
+    return {k: v for k, v in channels.items()
+            if k not in EXCLUDE_CHANNEL_IDS and v.get("parent_id") not in EXCLUDE_CHANNEL_IDS
+            and k != DIGEST_CHANNEL_ID}
+
+
+def get_messages(channel_id, after_id):
+    """All messages in a channel after a given point in time, oldest first."""
+    out, cursor = [], after_id
+    while True:
+        r = discord("GET", f"/channels/{channel_id}/messages",
+                    params={"after": cursor, "limit": 100})
+        if r.status_code in (403, 404):   # bot can't see this channel: skip it
+            return []
+        r.raise_for_status()
+        batch = r.json()
+        if not batch:
+            break
+        out.extend(batch)
+        cursor = max(batch, key=lambda m: int(m["id"]))["id"]
+        if len(batch) < 100:
+            break
+    return sorted(out, key=lambda m: int(m["id"]))
+
+
+# ---------- Build the transcript ----------
+def build_transcript(channels, since):
+    after_id = snowflake_from_time(since)
+    local = timezone(timedelta(hours=LOCAL_TZ_OFFSET))
+    lines, refs, counts = [], {}, {}
+
+    for cid, ch in channels.items():
+        msgs = [m for m in get_messages(cid, after_id) if not m["author"].get("bot")]
+        if not msgs:
+            continue
+        name = ch.get("name", cid)
+        if ch["type"] in THREAD_TYPES:
+            parent = channels.get(ch.get("parent_id"), {}).get("name", "thread")
+            name = f"{parent} > {name}"
+        counts[name] = len(msgs)
+        lines.append(f"\n=== #{name} ({len(msgs)} messages) ===")
+        for m in msgs:
+            n = len(refs) + 1
+            refs[n] = f"https://discord.com/channels/{GUILD_ID}/{cid}/{m['id']}"
+            ts = datetime.fromisoformat(m["timestamp"]).astimezone(local).strftime("%H:%M")
+            who = m["author"].get("global_name") or m["author"]["username"]
+            text = m.get("content", "").strip()
+            if m.get("attachments"):
+                text += f" [+{len(m['attachments'])} attachment(s)]"
+            if m.get("referenced_message"):
+                text = "(reply) " + text
+            lines.append(f"[{n}] {ts} {who}: {text}")
+
+    transcript = "\n".join(lines)
+    truncated = len(transcript) > MAX_TRANSCRIPT_CHARS
+    if truncated:
+        transcript = transcript[-MAX_TRANSCRIPT_CHARS:]
+    return transcript, refs, counts, truncated
+
+
+# ---------- Ask Claude ----------
+SYSTEM_PROMPT = """You write a daily briefing for the head of the organization, \
+based on the last 24 hours of their team's Discord server. She is busy and reads \
+this on her phone first thing in the morning. Be direct and specific; name people \
+and channels. Never invent anything that isn't in the transcript.
+
+Each message has a reference number like [12]. After every point, cite the most \
+relevant message(s) as (ref:12) or (ref:12,15) so she can jump to the source.
+
+Use exactly this structure, using Discord markdown, and skip any section that has nothing in it:
+
+**🚨 Red flags**
+Conflict, frustration, blockers going unanswered, missed deadlines, client or \
+quality problems, people disengaging, risks nobody has owned yet.
+
+**⏰ Urgent / needs you**
+Decisions waiting on her, questions addressed to her or to leadership, anything \
+with a deadline in the next 48 hours.
+
+**✨ Highlights**
+Wins, shipped work, good news, decisions made, people who deserve recognition.
+
+**📌 Quick pulse**
+One short line per active channel: what it was about.
+
+Rules: at most 5 bullets per section, most important first. If the day was quiet, \
+say so in one line rather than padding."""
+
+
+def summarize(transcript, truncated, day_label):
+    client = Anthropic(api_key=ANTHROPIC_KEY)
+    note = "\n(Note: the day was very busy; only the most recent part fits.)" if truncated else ""
+    resp = client.messages.create(
+        model=CLAUDE_MODEL,
+        max_tokens=2500,
+        system=SYSTEM_PROMPT,
+        messages=[{"role": "user",
+                   "content": f"Discord activity for {day_label}:{note}\n{transcript}"}],
+    )
+    return "".join(b.text for b in resp.content if b.type == "text").strip()
+
+
+def link_refs(text, refs):
+    """Turn (ref:12,15) into clickable Discord links."""
+    def repl(match):
+        nums = [int(n) for n in re.findall(r"\d+", match.group(1))]
+        links = [f"[↗]({refs[n]})" for n in nums if n in refs]
+        return " ".join(links)
+    return re.sub(r"\(ref:\s*([\d,\s]+)\)", repl, text)
+
+
+# ---------- Send it ----------
+def chunk(text, limit=1900):
+    parts, buf = [], ""
+    for line in text.split("\n"):
+        while len(line) > limit:          # very long single line
+            parts.append(buf) if buf else None
+            buf = ""
+            parts.append(line[:limit])
+            line = line[limit:]
+        if len(buf) + len(line) + 1 > limit:
+            parts.append(buf)
+            buf = line
+        else:
+            buf = f"{buf}\n{line}" if buf else line
+    if buf:
+        parts.append(buf)
+    return parts
+
+
+def send(text):
+    if DIGEST_CHANNEL_ID:
+        target = DIGEST_CHANNEL_ID
+    elif DIGEST_USER_ID:
+        r = discord("POST", "/users/@me/channels", json={"recipient_id": DIGEST_USER_ID})
+        r.raise_for_status()
+        target = r.json()["id"]
+    else:
+        sys.exit("Set DIGEST_USER_ID or DIGEST_CHANNEL_ID.")
+    for part in chunk(text):
+        r = discord("POST", f"/channels/{target}/messages",
+                    json={"content": part, "flags": 4})  # 4 = no link previews
+        r.raise_for_status()
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    since = now - timedelta(hours=LOOKBACK_HOURS)
+    local = timezone(timedelta(hours=LOCAL_TZ_OFFSET))
+    day_label = f"{since.astimezone(local):%a %b %d %H:%M} – {now.astimezone(local):%a %b %d %H:%M}"
+
+    channels = get_channels()
+    transcript, refs, counts, truncated = build_transcript(channels, since)
+
+    header = f"## Daily Discord digest\n_{day_label} · {sum(counts.values())} messages in {len(counts)} channels_\n"
+    if not counts:
+        send(header + "\nQuiet day: no messages from people in the last 24 hours.")
+        return
+
+    summary = link_refs(summarize(transcript, truncated, day_label), refs)
+    send(header + "\n" + summary)
+    print(f"Sent digest: {sum(counts.values())} messages across {len(counts)} channels.")
+
+
+if __name__ == "__main__":
+    main()
