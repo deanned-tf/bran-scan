@@ -22,9 +22,10 @@ DISCORD_TOKEN = os.environ["DISCORD_BOT_TOKEN"]
 ANTHROPIC_KEY = os.environ["ANTHROPIC_API_KEY"]
 GUILD_ID = os.environ["DISCORD_GUILD_ID"]
 
-# Where the digest goes: set ONE of these.
-DIGEST_USER_ID = os.environ.get("DIGEST_USER_ID", "").strip()        # DM to you
-DIGEST_CHANNEL_ID = os.environ.get("DIGEST_CHANNEL_ID", "").strip()  # or a private channel
+# Where the digest goes: set any of these (the digest is sent to each one set).
+DIGEST_USER_ID = os.environ.get("DIGEST_USER_ID", "").strip()        # Discord DM to you
+DIGEST_CHANNEL_ID = os.environ.get("DIGEST_CHANNEL_ID", "").strip()  # or a private Discord channel
+SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "").strip()  # and/or a Slack channel
 
 # Optional
 CHANNEL_IDS = [c.strip() for c in os.environ.get("CHANNEL_IDS", "").split(",") if c.strip()]
@@ -202,19 +203,51 @@ def chunk(text, limit=1900):
     return parts
 
 
-def send(text):
+def send_discord(text):
     if DIGEST_CHANNEL_ID:
         target = DIGEST_CHANNEL_ID
-    elif DIGEST_USER_ID:
+    else:
         r = discord("POST", "/users/@me/channels", json={"recipient_id": DIGEST_USER_ID})
         r.raise_for_status()
         target = r.json()["id"]
-    else:
-        sys.exit("Set DIGEST_USER_ID or DIGEST_CHANNEL_ID.")
     for part in chunk(text):
         r = discord("POST", f"/channels/{target}/messages",
                     json={"content": part, "flags": 4})  # 4 = no link previews
         r.raise_for_status()
+
+
+def to_slack(text):
+    """Convert the Discord-style formatting to Slack's formatting."""
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"<\2|\1>", text)   # links
+    text = re.sub(r"^#{1,6}\s*(.+)$", r"*\1*", text, flags=re.M)            # headings
+    text = re.sub(r"\*\*(.+?)\*\*", r"*\1*", text)                          # bold
+    text = re.sub(r"^(\s*)[-*]\s+", r"\1• ", text, flags=re.M)              # bullets
+    return text
+
+
+def send_slack(text):
+    for part in chunk(to_slack(text), limit=3500):
+        r = requests.post(SLACK_WEBHOOK_URL, timeout=30,
+                          json={"text": part, "unfurl_links": False, "unfurl_media": False})
+        r.raise_for_status()
+
+
+def send(text):
+    if not (DIGEST_CHANNEL_ID or DIGEST_USER_ID or SLACK_WEBHOOK_URL):
+        sys.exit("Set DIGEST_USER_ID, DIGEST_CHANNEL_ID or SLACK_WEBHOOK_URL.")
+    errors = []
+    if DIGEST_CHANNEL_ID or DIGEST_USER_ID:
+        try:
+            send_discord(text)
+        except Exception as e:
+            errors.append(f"Discord: {e}")
+    if SLACK_WEBHOOK_URL:
+        try:
+            send_slack(text)
+        except Exception as e:
+            errors.append(f"Slack: {e}")
+    if errors:   # one failing destination doesn't stop the other
+        sys.exit("Could not deliver to: " + "; ".join(errors))
 
 
 def main():
