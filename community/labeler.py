@@ -113,6 +113,12 @@ def parse(text, chunk):
         if not isinstance(n, int) or not (lo <= n <= hi):
             continue
         rec = {k: it[k] for k in ("t", "a", "q", "qt", "s", "f", "ft", "quote") if it.get(k) not in (None, False, "", 0)}
+        if "t" in rec and str(rec["t"]).isdigit():
+            rec["t"] = f"T{rec['t']}"
+        if rec.get("q") not in (None, "faq", "account", "judgment"):
+            rec.pop("q", None)
+        if rec.get("f") not in (None, "request", "bug", "praise", "complaint"):
+            rec.pop("f", None)
         a = it.get("ans")
         if isinstance(a, int) and 1 <= a <= len(ids) and a != n:
             rec["ans"] = ids[a - 1]

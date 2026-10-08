@@ -32,6 +32,16 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Build dashboard numbers
+        run: |
+          if [ "${{ inputs.mode }}" = "sample" ]; then
+            python -m community.aggregate data/sample_labels data/dashboard_sample.json
+          else
+            python -m community.aggregate data/labels data/dashboard.json
+          fi
+        env:
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Save results to the repo
         if: always()
         run: |
