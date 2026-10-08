@@ -118,6 +118,11 @@ def main(mode):
     client = labeler.client()
     state = load_json(STATE, {"last_id": {}})
 
+    resume_id = os.environ.get("BATCH_ID", "").strip()
+    resume_batch = None
+    if mode in ("resume", "fast") and resume_id:
+        resume_batch = client.messages.batches.retrieve(resume_id)
+
     if mode == "nightly":
         per_channel = fetch(dc, after_ids=state["last_id"],
                             since_ms=(time.time() - 3 * 86400) * 1000)
@@ -134,6 +139,13 @@ def main(mode):
 
     kinds = {m["id"]: author_kind(m, roles, staff_names) for m in all_msgs}
 
+    if mode == "resume":
+        # Rebuild exactly the work that was submitted: only messages that existed then.
+        created = resume_batch.created_at.astimezone(timezone.utc).isoformat()
+        per_channel = {cid: (lab, [m for m in ms if m["timestamp"] < created])
+                       for cid, (lab, ms) in per_channel.items()}
+        per_channel = {k: v for k, v in per_channel.items() if v[1]}
+
     if mode == "sample":
         cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
         per_channel = {cid: (lab, [m for m in ms if m["timestamp"] >= cutoff])
@@ -146,7 +158,21 @@ def main(mode):
     n_msgs = sum(len(ms) for _, ms in per_channel.values())
     print(f"Labeling {n_msgs:,} messages in {len(chunks)} requests", flush=True)
 
-    if mode == "backfill":
+    if mode == "resume":
+        c = resume_batch.request_counts
+        submitted = c.processing + c.succeeded + c.errored + c.canceled + c.expired
+        if submitted != len(chunks):
+            raise SystemExit(f"Batch {resume_id} has {submitted} requests but the rebuilt work has "
+                             f"{len(chunks)}; not reusing it (would mislabel messages).")
+        labels, usage = labeler.collect_batch(client, resume_id, chunks)
+        price_mode = "batch"
+    elif mode == "fast":
+        if resume_batch and resume_batch.processing_status != "ended":
+            client.messages.batches.cancel(resume_id)
+            print(f"Canceled queued batch {resume_id} (unprocessed requests are not billed)", flush=True)
+        labels, usage = labeler.label_direct(client, chunks, themes, workers=6)
+        price_mode = "direct"
+    elif mode == "backfill":
         labels, usage = labeler.label_batch(client, chunks, themes)
         price_mode = "batch"
     else:

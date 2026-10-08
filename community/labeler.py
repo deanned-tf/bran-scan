@@ -182,23 +182,34 @@ def label_batch(client, chunks, themes, poll_seconds=60, max_hours=5):
             known[key] = batch.id
             _save_batches(known)
             print(f"Submitted batch {batch.id} with {len(part)} requests", flush=True)
-        deadline = time.time() + max_hours * 3600
-        while True:
-            b = client.messages.batches.retrieve(batch.id)
-            if b.processing_status == "ended":
-                break
-            if time.time() > deadline:
-                raise SystemExit(f"Batch {batch.id} still running after {max_hours}h")
-            print(f"  {b.request_counts}", flush=True)
-            time.sleep(poll_seconds)
-        for res in client.messages.batches.results(batch.id):
-            if res.result.type != "succeeded":
-                continue
-            ch = chunks[int(res.custom_id[1:])]   # custom ids are global chunk numbers
-            msg = res.result.message
-            labels.update(parse("".join(b.text for b in msg.content if b.type == "text"), ch))
-            usage[0] += msg.usage.input_tokens
-            usage[1] += msg.usage.output_tokens
+        lab, use = collect_batch(client, batch.id, chunks, poll_seconds, max_hours)
+        labels.update(lab)
+        usage[0] += use[0]
+        usage[1] += use[1]
+    return labels, usage
+
+
+def collect_batch(client, batch_id, chunks, poll_seconds=60, max_hours=5):
+    """Wait for one batch to finish and parse its results against `chunks`
+    (custom ids are global chunk numbers)."""
+    labels, usage = {}, [0, 0]
+    deadline = time.time() + max_hours * 3600
+    while True:
+        b = client.messages.batches.retrieve(batch_id)
+        if b.processing_status == "ended":
+            break
+        if time.time() > deadline:
+            raise SystemExit(f"Batch {batch_id} still running after {max_hours}h")
+        print(f"  {b.request_counts}", flush=True)
+        time.sleep(poll_seconds)
+    for res in client.messages.batches.results(batch_id):
+        if res.result.type != "succeeded":
+            continue
+        ch = chunks[int(res.custom_id[1:])]
+        msg = res.result.message
+        labels.update(parse("".join(b.text for b in msg.content if b.type == "text"), ch))
+        usage[0] += msg.usage.input_tokens
+        usage[1] += msg.usage.output_tokens
     return labels, usage
 
 

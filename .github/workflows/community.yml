@@ -6,11 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "sample (last 14 days, cents), backfill (whole history), nightly (new messages only)"
+        description: "sample (last 14 days), backfill (whole history, half price), resume (collect an existing batch), fast (whole history at full speed), nightly"
         required: true
         default: sample
         type: choice
-        options: [sample, backfill, nightly]
+        options: [sample, backfill, resume, fast, nightly]
+      batch_id:
+        description: "For resume/fast: the existing batch id"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -34,6 +38,7 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BATCH_ID: ${{ inputs.batch_id }}
       - name: Build dashboard numbers
         run: |
           if [ "${{ inputs.mode }}" = "sample" ]; then
