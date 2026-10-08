@@ -1,6 +1,8 @@
 name: Community dashboard data
 
 on:
+  schedule:
+    - cron: "12 22 * * *"   # 6:12 AM Manila: label yesterday's messages, rebuild the numbers
   workflow_dispatch:
     inputs:
       mode:

@@ -1,0 +1,375 @@
+<title>Viral Tasks Community Pulse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an operating dashboard, read top-down: decisions first (support, product, earners), community context after. */
+:root {
+  --paper: #F3F4F7; --surface: #FFFFFF; --ink: #14161C; --ink-2: #4A5060; --ink-3: #6B7183;
+  --line: #E1E4EB; --soft: #ECEEF3;
+  --accent: #2F3DB0; --accent-soft: #E6E8F7;
+  --rise: #B4470E; --fade: #8C95A8; --good: #1D6E4F; --warn: #A65A00;
+  --s1: #2F3DB0; --s2: #C2571A; --s3: #13827A; --s4: #8A3F9E; --s5: #A88410; --s6: #A3ABBC;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #101218; --surface: #181B23; --ink: #ECEEF3; --ink-2: #B4BAC8; --ink-3: #8E95A6;
+  --line: #2A2E39; --soft: #222630; --accent: #8E9BFF; --accent-soft: #252B52;
+  --rise: #F08A4B; --fade: #6E768A; --good: #5CC59A; --warn: #E7A04A;
+  --s1: #8E9BFF; --s2: #F08A4B; --s3: #4CC2B5; --s4: #C88BDB; --s5: #E0C25A; --s6: #6E768A;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #101218; --surface: #181B23; --ink: #ECEEF3; --ink-2: #B4BAC8; --ink-3: #8E95A6;
+  --line: #2A2E39; --soft: #222630; --accent: #8E9BFF; --accent-soft: #252B52;
+  --rise: #F08A4B; --fade: #6E768A; --good: #5CC59A; --warn: #E7A04A;
+  --s1: #8E9BFF; --s2: #F08A4B; --s3: #4CC2B5; --s4: #C88BDB; --s5: #E0C25A; --s6: #6E768A;
+  color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.55 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: flex; flex-direction: column; gap: 22px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.05; }
+h2 { font-size: 24px; line-height: 1.2; }
+h3 { font-size: 16px; font-family: var(--body); font-weight: 600; letter-spacing: 0; }
+p { margin: 0; }
+.eyebrow { font: 600 12px/1.3 var(--body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-3); }
+.muted { color: var(--ink-3); font-size: 13.5px; }
+.num { font-variant-numeric: tabular-nums; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.range { display: flex; flex-wrap: wrap; gap: 6px; }
+.range button { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 500 14px var(--body); cursor: pointer; }
+.range button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.panel-head { display: flex; flex-direction: column; gap: 4px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.grid.wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+
+.tldr { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tldr .eyebrow { color: color-mix(in srgb, var(--paper) 65%, var(--ink)); }
+.tldr p.big { font: 500 clamp(18px, 2.2vw, 21px)/1.5 var(--body); max-width: 68ch; }
+.mood { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 3px 11px; font: 600 12.5px/1.6 var(--body); }
+.chip.positive { background: var(--good); color: var(--surface); }
+.chip.mixed { background: var(--warn); color: var(--surface); }
+.chip.frustrated { background: var(--rise); color: var(--surface); }
+.chip.quiet { background: var(--fade); color: var(--surface); }
+
+.tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.tile { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; background: var(--surface); }
+.tile .v { font: 700 30px/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.delta.up { color: var(--rise); } .delta.down { color: var(--accent); } .delta { font-size: 13px; font-weight: 600; }
+
+.nav { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+.nav a { text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
+.nav a:hover { border-color: var(--accent); }
+
+.stack { display: flex; height: 30px; border-radius: 8px; overflow: hidden; background: var(--soft); }
+.stack span { display: flex; align-items: center; padding-left: 8px; font: 600 12.5px var(--body); color: var(--surface); white-space: nowrap; overflow: hidden; }
+.legend { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.legend div { display: flex; gap: 10px; align-items: flex-start; }
+.sw { width: 12px; height: 12px; border-radius: 3px; flex: none; margin-top: 5px; }
+.note { background: var(--accent-soft); border-radius: 10px; padding: 14px 16px; font-size: 14.5px; }
+
+.rows { display: flex; flex-direction: column; }
+.row { display: flex; align-items: baseline; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); min-width: 0; }
+.row:first-child { border-top: 0; }
+.row .n { font: 600 15px var(--mono); min-width: 3.2em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.row .t { flex: 1; min-width: 0; }
+.row .r { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; }
+
+.sent { display: grid; grid-template-columns: minmax(110px, 170px) minmax(0, 1fr); gap: 6px 16px; align-items: center; }
+.sent .bar { display: flex; height: 20px; border-radius: 6px; overflow: hidden; background: var(--soft); }
+.neg { background: var(--rise); } .neu { background: var(--line); } .pos { background: var(--good); }
+
+.bubbles { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; padding: 6px 0; }
+.bubble { border-radius: 999px; border: 3px solid transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8px; cursor: pointer; font: inherit; line-height: 1.15; }
+.bubble[aria-pressed="true"] { border-color: var(--ink); }
+.bubble.rising { background: var(--rise); color: var(--surface); }
+.bubble.steady { background: var(--accent); color: var(--surface); }
+.bubble.fading { background: var(--soft); color: var(--ink); }
+.bubble b { font-weight: 600; }
+.bubble small { font-size: 11.5px; opacity: .9; }
+.split { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.split > .main { flex: 999 1 520px; min-width: 0; }
+.split > .side { flex: 1 1 300px; min-width: 0; }
+.quote { border-left: 3px solid var(--line); padding: 6px 0 6px 12px; display: flex; flex-direction: column; gap: 4px; }
+.quote .meta { font-size: 12px; color: var(--ink-3); }
+
+.scroll { overflow-x: auto; }
+.hist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(14px, 1fr); gap: 3px; align-items: end; height: 220px; min-width: 760px; border-bottom: 1px solid var(--line); position: relative; }
+.hist .col { display: flex; flex-direction: column-reverse; height: 100%; justify-content: flex-start; position: relative; }
+.hist .col span { display: block; width: 100%; }
+.hist .col:hover { outline: 1px solid var(--ink-3); }
+.hlabels { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(14px, 1fr); gap: 3px; min-width: 760px; font: 11px var(--mono); color: var(--ink-3); }
+.hlabels span { white-space: nowrap; overflow: visible; }
+.spikes { display: flex; flex-wrap: wrap; gap: 8px; }
+.spikes .chip { background: var(--soft); color: var(--ink); font-weight: 500; }
+.hover-read { min-height: 1.5em; font-size: 13.5px; color: var(--ink-2); }
+
+.heat { display: grid; grid-template-columns: 40px repeat(12, minmax(22px, 1fr)); gap: 3px; min-width: 460px; font: 11px var(--mono); color: var(--ink-3); align-items: center; }
+.heat i { display: block; height: 24px; border-radius: 4px; background: var(--accent); }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+th { text-align: left; font: 500 12.5px var(--body); color: var(--ink-3); padding: 8px 10px 8px 0; }
+td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.state { padding: 40px 0; text-align: center; color: var(--ink-3); }
+@media (prefers-reduced-motion: no-preference) { .bubble { transition: transform .15s ease; } .bubble:hover { transform: scale(1.04); } }
+</style>
+
+<div class="wrap" id="app">
+  <header class="top">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span class="eyebrow">Viral Tasks · Discord</span>
+      <h1>Community Pulse</h1>
+      <span class="muted" id="meta">Loading community data…</span>
+    </div>
+    <div class="range" role="group" aria-label="Time range" id="range"></div>
+  </header>
+  <div id="content"><p class="state">Loading community data…</p></div>
+</div>
+
+<script>
+(() => {
+  const RANGES = [["30d", "30 days"], ["90d", "90 days"], ["1y", "1 year"], ["all", "All time"]];
+  const SERIES = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6"];
+  let D = null, range = "30d", picked = null;
+  try { range = localStorage.getItem("vt-range") || "30d"; } catch (e) {}
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = n => n == null ? "–" : Number(n).toLocaleString("en-US");
+  const safeUrl = u => (typeof u === "string" && u.startsWith("https://discord.com/")) ? u : null;
+  const wait = m => m == null ? "–" : m < 60 ? `${m} min` : m < 1440 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${(m / 1440).toFixed(1)} days`;
+  const delta = (c, upIsBad) => c == null ? "" :
+    `<span class="delta ${c > 0 ? "up" : c < 0 ? "down" : ""}">${c > 0 ? "▲" : c < 0 ? "▼" : "■"} ${Math.abs(c)}% vs previous period</span>`;
+  const label = { "30d": "30 days", "90d": "90 days", "1y": "year", "all": "all time" };
+
+  function rangeButtons() {
+    document.getElementById("range").innerHTML = RANGES.map(([k, t]) =>
+      `<button type="button" data-r="${k}" aria-pressed="${k === range}">${t}</button>`).join("");
+    document.querySelectorAll("#range button").forEach(b => b.onclick = () => {
+      range = b.dataset.r; picked = null;
+      try { localStorage.setItem("vt-range", range); } catch (e) {}
+      render();
+    });
+  }
+
+  function tile(lbl, v, sub) { return `<div class="tile"><span class="muted">${esc(lbl)}</span><span class="v">${v}</span>${sub || ""}</div>`; }
+
+  function pulse(w) {
+    const p = w.pulse;
+    const cmp = range === "all" ? () => "" : k => delta(p[k].change);
+    return `<div class="tiles">
+      ${tile("Messages from people", fmt(p.messages.value), cmp("messages"))}
+      ${tile("Active members", fmt(p.active_members.value), cmp("active_members"))}
+      ${tile("New members posting", fmt(p.new_members.value), cmp("new_members"))}
+      ${tile("Questions asked", fmt(p.questions.value), cmp("questions"))}
+    </div>`;
+  }
+
+  function support(w) {
+    const s = w.support, t = s.by_type, a = s.answered_by || {};
+    const share = k => (a[k] && a[k].share) || 0;
+    const types = [["faq", "Answerable from FAQ or docs", "--s1", "A bot with good docs can handle these."],
+                   ["account", "Needs an account lookup", "--s2", "A person, or a bot that can see the member's account."],
+                   ["judgment", "Needs human judgment", "--s4", "Disputes, upset members, edge cases."]];
+    const who = [["staff", "Staff", "--s1"], ["mod", "Volunteer mods", "--s3"], ["community", "Other members", "--s5"],
+                 ["ai_support", "Mava (public)", "--s4"], ["unanswered", "No answer found", "--s2"]];
+    const stack = (parts) => `<div class="stack">${parts.filter(p => p[1] > 0).map(([n, v, c]) =>
+      `<span style="width:${v}%;background:var(${c})" title="${esc(n)} ${v}%">${v >= 8 ? v + "%" : ""}</span>`).join("")}</div>`;
+    return `<section class="panel" id="support">
+      <div class="panel-head"><span class="eyebrow">Decision 1 · Support model</span>
+        <h2>Who answers members' questions?</h2>
+        <p class="muted">Questions from members in public channels, last ${label[range]}. Private tickets handled by Mava aren't visible to the bot, so they're not counted here.</p></div>
+      <div class="tiles">
+        ${tile("Questions", fmt(s.questions))}
+        ${tile("Median wait for an answer", wait(s.median_wait_min), `<span class="muted">Daytime ${wait(s.median_wait_day_min)} · overnight ${wait(s.median_wait_overnight_min)}</span>`)}
+        ${tile("Answered by other members", (share("community") + share("mod")) + "%", `<span class="muted">mods ${share("mod")}% · members ${share("community")}%</span>`)}
+        ${tile("Never answered", share("unanswered") + "%", `<span class="muted">${s.overnight_share ?? "–"}% of questions arrive 10 PM–8 AM</span>`)}
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px"><h3>What kind of questions are they?</h3>
+        ${stack(types.map(([k, n, c]) => [n, (t[k] && t[k].share) || 0, c]))}
+        <div class="legend">${types.map(([k, n, c, hint]) => `<div><span class="sw" style="background:var(${c})"></span>
+          <span><b>${esc(n)}</b> <span class="num">${fmt(t[k] && t[k].count)}</span><br><span class="muted">${esc(hint)} Unanswered: ${t[k] && t[k].unanswered != null ? t[k].unanswered + "%" : "–"}</span></span></div>`).join("")}</div></div>
+      <div style="display:flex;flex-direction:column;gap:10px"><h3>Who answered them?</h3>
+        ${stack(who.map(([k, n, c]) => [n, share(k), c]))}
+        <div class="legend">${who.filter(([k]) => share(k) > 0).map(([k, n, c]) => `<div><span class="sw" style="background:var(${c})"></span><span>${esc(n)} <span class="num muted">${share(k)}%</span></span></div>`).join("")}</div></div>
+      ${recurring()}
+    </section>`;
+  }
+
+  function recurring() {
+    const rq = D.recurring_questions || [];
+    if (!rq.length) return "";
+    return `<div style="display:flex;flex-direction:column;gap:6px"><h3>Questions that keep coming back <span class="muted">(last 12 months)</span></h3>
+      <div class="rows">${rq.slice(0, 10).map(g => `<div class="row"><span class="n">${g.count}×</span>
+        <span class="t">${esc(g.label)}</span><span class="r">${g.months > 1 ? `in ${g.months} months · ` : ""}last ${esc(g.last)}${safeUrl(g.url) ? ` · <a href="${safeUrl(g.url)}" target="_blank" rel="noopener">latest</a>` : ""}</span></div>`).join("")}</div></div>`;
+  }
+
+  function product() {
+    const areas = (range === "30d" || range === "90d") ? D.product_90d : D.product_1y;
+    const fb = D.feedback || {};
+    const list = (k, title, color) => {
+      const g = fb[k] || [];
+      return `<div style="display:flex;flex-direction:column;gap:6px"><h3>${title}</h3>${g.length ? `<div class="rows">${g.map(x =>
+        `<div class="row"><span class="n" style="color:var(${color})">${x.count}×</span><span class="t">${esc(x.label)}</span><span class="r">last ${esc(x.last)}</span></div>`).join("")}</div>`
+        : `<p class="muted">Nothing recurring yet.</p>`}</div>`;
+    };
+    return `<section class="panel" id="product">
+      <div class="panel-head"><span class="eyebrow">Decision 2 · Product voice</span>
+        <h2>What do they think of the product?</h2>
+        <p class="muted">Tone of members' messages about each part of the product, last ${range === "30d" || range === "90d" ? "90 days" : "12 months"}. Feedback is grouped from the last 12 months.</p></div>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;font-size:13px" class="muted">
+        <span><span class="sw neg" style="display:inline-block;margin:0 6px -1px 0"></span>Negative</span>
+        <span><span class="sw neu" style="display:inline-block;margin:0 6px -1px 0"></span>Neutral</span>
+        <span><span class="sw pos" style="display:inline-block;margin:0 6px -1px 0"></span>Positive</span></div>
+      <div class="sent">${(areas || []).map(a => `<div><b>${esc(a.area)}</b><br><span class="muted num">${fmt(a.mentions)} mentions</span></div>
+        <div style="display:flex;flex-direction:column;gap:4px"><div class="bar"><span class="neg" style="width:${a.negative}%"></span><span class="neu" style="width:${a.neutral}%"></span><span class="pos" style="width:${a.positive}%"></span></div>
+        <span class="muted num">${a.negative}% negative · ${a.positive}% positive</span></div>`).join("")}</div>
+      <div class="grid wide">${list("request", "Most requested", "--accent")}${list("complaint", "Recurring complaints", "--rise")}${list("bug", "Bugs reported", "--warn")}${list("praise", "What they love", "--good")}</div>
+    </section>`;
+  }
+
+  function earners() {
+    const e = D.earners || {};
+    return `<section class="panel" id="earners">
+      <div class="panel-head"><span class="eyebrow">Decision 3 · Proven earners</span>
+        <h2>Are our proven earners giving feedback?</h2>
+        <p class="muted">Members who have posted earnings in #proofs, used as a stand-in for top performers until platform data is linked. Their #proofs posts are left out of the comparisons below.</p></div>
+      <div class="tiles">${tile("Proven earners", fmt(e.earners_total))}${tile("Active in the last 30 days", fmt(e.active_30d))}${tile("Gave product feedback (90 days)", fmt(e.gave_feedback_90d), `<span class="muted">${fmt(e.feedback_items_90d)} pieces of feedback</span>`)}</div>
+      <div class="grid wide">
+        <div style="display:flex;flex-direction:column;gap:6px"><h3>What earners talk about vs everyone <span class="muted">(share of messages, 90 days)</span></h3>
+          ${(e.themes_vs_everyone || []).length ? `<div class="rows">${e.themes_vs_everyone.map(r => `<div class="row"><span class="t">${esc(r.theme)}</span><span class="r num">${r.earners}% vs ${r.everyone}%</span></div>`).join("")}</div>` : `<p class="muted">Not enough recent messages from earners yet.</p>`}</div>
+        <div style="display:flex;flex-direction:column;gap:6px"><h3>Their latest feedback</h3>
+          ${(e.feedback_quotes || []).length ? `<div class="rows">${e.feedback_quotes.map(q => `<div class="row"><span class="t">${esc(q.text)}</span><span class="r">${esc(q.type)} · ${safeUrl(q.url) ? `<a href="${safeUrl(q.url)}" target="_blank" rel="noopener">${esc(q.date)}</a>` : esc(q.date)}</span></div>`).join("")}</div>` : `<p class="muted">No product feedback from earners outside #proofs in the last 90 days.</p>`}</div>
+      </div>
+    </section>`;
+  }
+
+  function themes(w) {
+    const ts = w.themes.filter(t => t.count > 0);
+    if (!ts.length) return "";
+    const max = Math.max(...ts.map(t => t.count));
+    const sel = ts.find(t => t.id === picked) || ts[0];
+    return `<section class="panel">
+      <div class="panel-head" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;gap:10px">
+        <div><h2>What they're talking about</h2><p class="muted">Size is volume in the last ${label[range]}; color is direction versus the period before. Select a theme to read examples.</p></div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:13px" class="muted"><span><span class="sw" style="display:inline-block;background:var(--rise);margin:0 6px -1px 0"></span>Rising</span><span><span class="sw" style="display:inline-block;background:var(--accent);margin:0 6px -1px 0"></span>Steady</span><span><span class="sw" style="display:inline-block;background:var(--soft);margin:0 6px -1px 0;border:1px solid var(--line)"></span>Fading</span></div></div>
+      <div class="split"><div class="main"><div class="bubbles">${ts.map(t => {
+          const size = Math.round(78 + 132 * Math.sqrt(t.count / max));
+          const trend = range === "all" ? "steady" : t.trend;
+          return `<button type="button" class="bubble ${trend}" data-t="${esc(t.id)}" aria-pressed="${t.id === sel.id}" style="width:${size}px;height:${size}px">
+            <b style="font-size:${size > 150 ? 15 : 12.5}px">${esc(t.name)}</b><small class="num">${fmt(t.count)}${t.change != null && range !== "all" ? ` · ${t.change > 0 ? "+" : ""}${t.change}%` : ""}</small></button>`; }).join("")}</div></div>
+        <aside class="side" style="display:flex;flex-direction:column;gap:10px">
+          <span class="eyebrow">Selected theme</span><h3 style="font-family:var(--display);font-size:20px">${esc(sel.name)}</h3>
+          <p class="muted">${esc(sel.description)}</p>
+          ${sel.quotes.length ? sel.quotes.map(q => `<div class="quote"><span>${esc(q.text)}</span><span class="meta">${esc(q.kind === "member" ? "Member" : q.kind)} · #${esc(q.channel)} · ${safeUrl(q.url) ? `<a href="${safeUrl(q.url)}" target="_blank" rel="noopener">${esc(q.date)}</a>` : esc(q.date)}</span></div>`).join("") : `<p class="muted">No example messages saved for this theme.</p>`}
+        </aside></div>
+    </section>`;
+  }
+
+  function history() {
+    const H = D.history || [];
+    if (!H.length) return "";
+    const tot = {};
+    H.forEach(h => Object.entries(h.themes).forEach(([k, v]) => tot[k] = (tot[k] || 0) + v));
+    const names = Object.fromEntries((D.themes_list || []).map(t => [t.id, t.name]));
+    const top = Object.keys(tot).filter(k => !/chit-chat|other|off-topic/i.test(names[k] || "")).sort((a, b) => tot[b] - tot[a]).slice(0, 5);
+    const max = Math.max(...H.map(h => h.messages), 1);
+    const spikes = (D.tldr && D.tldr.spikes) || {};
+    const cols = H.map(h => {
+      const parts = top.map((k, i) => [h.themes[k] || 0, SERIES[i]]);
+      const rest = h.messages - parts.reduce((s, p) => s + p[0], 0);
+      parts.push([Math.max(rest, 0), SERIES[5]]);
+      const pct = 100 * h.messages / max;
+      return `<div class="col" tabindex="0" data-m="${esc(h.month)}" title="${esc(h.month)}: ${fmt(h.messages)} messages" style="height:${Math.max(pct, h.messages ? 1 : 0)}%">${parts.filter(p => p[0]).map(([v, c]) =>
+        `<span style="height:${100 * v / h.messages}%;background:var(${c})"></span>`).join("")}</div>`;
+    }).join("");
+    const labels = H.map(h => `<span>${h.month.endsWith("-01") ? h.month.slice(0, 4) : ""}</span>`).join("");
+    return `<section class="panel">
+      <div class="panel-head"><h2>How the conversation has shifted</h2>
+        <p class="muted">Messages per month since ${esc(D.first_message)}, split by the five biggest working themes (grey is chit-chat and everything else). The tallest month had ${fmt(max)} messages.</p></div>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:13px">${top.map((k, i) => `<span><span class="sw" style="display:inline-block;background:var(${SERIES[i]});margin:0 6px -1px 0"></span>${esc(names[k] || k)}</span>`).join("")}<span class="muted"><span class="sw" style="display:inline-block;background:var(--s6);margin:0 6px -1px 0"></span>Everything else</span></div>
+      <div class="scroll"><div class="hist">${cols}</div><div class="hlabels">${labels}</div></div>
+      <p class="hover-read" id="hread">Hover or tab to a month to see its numbers.</p>
+      ${Object.keys(spikes).length ? `<div style="display:flex;flex-direction:column;gap:8px"><h3>Biggest spikes</h3><div class="spikes">${Object.entries(spikes).map(([m, l]) => `<span class="chip">${esc(m)} · ${esc(l)}</span>`).join("")}</div></div>` : ""}
+    </section>`;
+  }
+
+  function heat() {
+    const g = D.heatmap_180d;
+    if (!g) return "";
+    const max = Math.max(...g.flat(), 1);
+    const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    const hrs = ["12a", "2a", "4a", "6a", "8a", "10a", "12p", "2p", "4p", "6p", "8p", "10p"];
+    return `<section class="panel"><div class="panel-head"><h2>When the community is active</h2>
+      <p class="muted">Messages by day and hour, Manila time, last 6 months. Darker means busier.</p></div>
+      <div class="scroll"><div class="heat">${g.map((row, i) => `<span>${days[i]}</span>${row.map((v, j) =>
+        `<i title="${days[i]} ${hrs[j]}: ${v} messages" style="opacity:${(0.06 + 0.94 * v / max).toFixed(2)}"></i>`).join("")}`).join("")}
+        <span></span>${hrs.map(h => `<span>${h}</span>`).join("")}</div></div></section>`;
+  }
+
+  function people() {
+    const P = D.people || {};
+    const card = (title, hint, rows, f) => `<div class="tile" style="gap:8px"><h3>${title}</h3><span class="muted">${hint}</span>
+      ${rows && rows.length ? `<div class="rows">${rows.map(r => `<div class="row"><span class="t">${esc(r.name)}</span><span class="r num">${f(r)}</span></div>`).join("")}</div>` : `<p class="muted">No one yet.</p>`}</div>`;
+    return `<section class="panel"><div class="panel-head"><h2>People</h2>
+      <p class="muted">For the team only. Ranked by days active, not message count, so steady regulars rank above one-day bursts.</p></div>
+      <div class="grid">
+        ${card("Most active", "Days active in the last 30", P.most_active, r => `${r.active_days} days · ${r.messages} msgs`)}
+        ${card("Helpers", "Members who answered others, 90 days", P.helpers, r => `${r.answers} answers`)}
+        ${card("Rising newcomers", "First post in the last 30 days", P.newcomers, r => `since ${r.joined} · ${r.active_days} days`)}
+        ${card("Gone quiet", "Regulars silent for 3+ weeks", P.gone_quiet, r => `last seen ${r.last_seen}`)}
+      </div></section>`;
+  }
+
+  function channels() {
+    const C = D.channels || [];
+    const names = Object.fromEntries((D.themes_list || []).map(t => [t.id, t.name]));
+    if (!C.length) return "";
+    return `<section class="panel"><h2>Channels, last 30 days</h2><div class="scroll"><table>
+      <thead><tr><th>Channel</th><th>Messages</th><th>Change</th><th>Top theme</th><th>Unanswered questions</th></tr></thead>
+      <tbody>${C.map(c => `<tr><td>#${esc(c.channel)}</td><td>${fmt(c.messages)}</td><td>${c.change == null ? "–" : (c.change > 0 ? "+" : "") + c.change + "%"}</td><td>${esc(names[c.top_theme] || "–")}</td><td>${c.unanswered == null ? "–" : c.unanswered + "%"}</td></tr>`).join("")}</tbody></table></div></section>`;
+  }
+
+  function render() {
+    rangeButtons();
+    const w = D.windows[range];
+    const tl = D.tldr || {};
+    document.getElementById("meta").textContent = `Data through ${D.data_through} · ${fmt(D.total_messages)} messages since ${D.first_message} · refreshed daily`;
+    document.getElementById("content").innerHTML = `<div style="display:flex;flex-direction:column;gap:22px">
+      ${tl.summary ? `<section class="panel tldr"><span class="eyebrow">The last 30 days, in short</span><p class="big">${esc(tl.summary)}</p>
+        ${tl.mood ? `<div class="mood"><span class="chip ${esc(tl.mood)}">${esc(tl.mood[0].toUpperCase() + tl.mood.slice(1))}</span><span>${esc(tl.mood_reason)}</span></div>` : ""}</section>` : ""}
+      ${pulse(w)}
+      <nav class="nav" aria-label="Decisions">
+        <a href="#support"><span class="eyebrow">Decision 1</span><b>More human support, or more AI?</b></a>
+        <a href="#product"><span class="eyebrow">Decision 2</span><b>What do they think of the product?</b></a>
+        <a href="#earners"><span class="eyebrow">Decision 3</span><b>Are proven earners giving feedback?</b></a></nav>
+      ${support(w)}${product()}${earners()}
+      <div class="panel-head" style="padding-top:10px"><span class="eyebrow">Context</span><h2>The community at large</h2></div>
+      ${themes(w)}${history()}${heat()}${people()}${channels()}</div>`;
+    document.querySelectorAll(".bubble").forEach(b => b.onclick = () => { picked = b.dataset.t; render(); });
+    const read = document.getElementById("hread");
+    document.querySelectorAll(".hist .col").forEach(c => {
+      const show = () => {
+        const h = D.history.find(x => x.month === c.dataset.m);
+        const names = Object.fromEntries((D.themes_list || []).map(t => [t.id, t.name]));
+        const top = Object.entries(h.themes).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${names[k] || k} ${v}`).join(", ");
+        read.textContent = `${h.month}: ${fmt(h.messages)} messages from ${fmt(h.active_members)} members${top ? ". Top: " + top : ""}`;
+      };
+      c.onmouseenter = show; c.onfocus = show;
+    });
+  }
+
+  fetch("./dashboard.json", { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => { D = d; if (!D.windows[range]) range = "30d"; render(); })
+    .catch(() => { document.getElementById("content").innerHTML = `<p class="state">The community data file couldn't be loaded. It refreshes every morning; try again in a few minutes.</p>`; });
+})();
+</script>
