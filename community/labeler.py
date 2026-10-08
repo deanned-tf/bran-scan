@@ -148,13 +148,40 @@ def label_direct(client, chunks, themes, workers=4):
     return labels, usage
 
 
+BATCH_LOG = "data/batches.json"
+
+
+def _load_batches():
+    try:
+        with open(BATCH_LOG) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+
+def _save_batches(d):
+    with open(BATCH_LOG, "w") as f:
+        json.dump(d, f, indent=1)
+
+
 def label_batch(client, chunks, themes, poll_seconds=60, max_hours=5):
+    """Submits chunks in parts; remembers batch ids (keyed by a fingerprint of the
+    work) so a rerun picks up an existing batch instead of paying for it twice."""
+    import hashlib
     reqs = [{"custom_id": f"c{i}", "params": make_params(ch, themes)} for i, ch in enumerate(chunks)]
     labels, usage = {}, [0, 0]
-    for s in range(0, len(reqs), 5000):          # stay well under batch size limits
-        part = reqs[s:s + 5000]
-        batch = client.messages.batches.create(requests=part)
-        print(f"Submitted batch {batch.id} with {len(part)} requests", flush=True)
+    known = _load_batches()
+    for s in range(0, len(reqs), 1000):          # parts of 1,000 requests
+        part = reqs[s:s + 1000]
+        key = hashlib.sha1(json.dumps([c["ids"][0] + "-" + c["ids"][-1] for c in chunks[s:s + 1000]]).encode()).hexdigest()[:16]
+        if key in known:
+            batch = client.messages.batches.retrieve(known[key])
+            print(f"Reusing batch {batch.id} ({batch.processing_status})", flush=True)
+        else:
+            batch = client.messages.batches.create(requests=part)
+            known[key] = batch.id
+            _save_batches(known)
+            print(f"Submitted batch {batch.id} with {len(part)} requests", flush=True)
         deadline = time.time() + max_hours * 3600
         while True:
             b = client.messages.batches.retrieve(batch.id)
@@ -167,7 +194,7 @@ def label_batch(client, chunks, themes, poll_seconds=60, max_hours=5):
         for res in client.messages.batches.results(batch.id):
             if res.result.type != "succeeded":
                 continue
-            ch = chunks[int(res.custom_id[1:])]
+            ch = chunks[int(res.custom_id[1:])]   # custom ids are global chunk numbers
             msg = res.result.message
             labels.update(parse("".join(b.text for b in msg.content if b.type == "text"), ch))
             usage[0] += msg.usage.input_tokens

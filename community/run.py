@@ -175,4 +175,13 @@ def main(mode):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "nightly")
+    import traceback
+    try:
+        main(sys.argv[1] if len(sys.argv) > 1 else "nightly")
+        if os.path.exists(os.path.join(DATA, "last_error.txt")):
+            os.remove(os.path.join(DATA, "last_error.txt"))
+    except BaseException:
+        os.makedirs(DATA, exist_ok=True)
+        with open(os.path.join(DATA, "last_error.txt"), "w") as f:
+            f.write(datetime.now(timezone.utc).isoformat() + "\n" + traceback.format_exc())
+        raise
