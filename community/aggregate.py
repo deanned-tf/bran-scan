@@ -387,7 +387,22 @@ def build(labels_dir="data/labels", out_path="data/dashboard.json", use_claude=T
         "channels": channel_block(recs, end),
     }
     data["errors"] = []
-    if client:
+    # Regrouping a year of questions and feedback is the priciest step, and those
+    # patterns move slowly, so redo it weekly (Mondays) and reuse it on other days.
+    previous = {}
+    try:
+        with open(out_path) as f:
+            previous = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    regroup = (datetime.now(MANILA).weekday() == 0 or os.environ.get("REGROUP")
+               or not previous.get("recurring_questions") or not previous.get("feedback"))
+    if client and not regroup:
+        data["recurring_questions"] = previous["recurring_questions"]
+        data["feedback"] = previous["feedback"]
+        data["grouped_at"] = previous.get("grouped_at")
+    if client and regroup:
+        data["grouped_at"] = data["generated_at"]
         try:
             data["recurring_questions"] = cluster(client, q_items, "member questions (paraphrased)", 12)
         except Exception as e:
@@ -400,6 +415,7 @@ def build(labels_dir="data/labels", out_path="data/dashboard.json", use_claude=T
             data["feedback"] = {t: [g for g in fb if g.get("type") == t][:6] for t in ("request", "complaint", "bug", "praise")}
         except Exception as e:
             data["errors"].append(f"feedback: {e!r}")
+    if client:
         w = windows["30d"]
         payload = {"pulse_30d": w["pulse"], "support_30d": w["support"],
                    "themes_30d": [{k: t[k] for k in ("name", "count", "before", "trend")} for t in w["themes"][:10]],
