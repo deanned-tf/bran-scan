@@ -1,0 +1,178 @@
+"""
+Community-dashboard labeling job.
+
+  python -m community.run sample    # themes + label the last 14 days (direct API, cents)
+  python -m community.run backfill  # label the whole history (Batch API, half price)
+  python -m community.run nightly   # label only what's new since the last run
+
+Labels are saved to data/labels/YYYY-MM.jsonl (one line per message: who, when, where,
+and the labels; full text is kept only for messages marked as good example quotes).
+"""
+
+import glob
+import json
+import os
+import sys
+import time
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+
+from community import labeler
+from community.discord_api import Discord, author_kind, snowflake_from_ms
+
+DATA = "data"
+LABEL_DIR = os.path.join(DATA, "labels")
+STATE = os.path.join(DATA, "state.json")
+THEMES = os.path.join(DATA, "themes.json")
+PRICE = {"direct": (2.0, 10.0), "batch": (1.0, 5.0)}   # Sonnet 5.5 per million tokens
+
+
+def load_json(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save_json(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(obj, f, indent=1, ensure_ascii=False)
+
+
+def fetch(dc, after_ids=None, since_ms=None):
+    """Messages per channel. after_ids: {channel_id: last_seen_id}."""
+    channels = dc.channels()
+    out = {}
+    for cid, ch in channels.items():
+        after = (after_ids or {}).get(cid) or (snowflake_from_ms(since_ms) if since_ms else None)
+        msgs = dc.messages(cid, after_id=after)
+        if msgs:
+            out[cid] = (ch["_label"], msgs)
+    return out
+
+
+def records(per_channel, labels, roles, staff_names):
+    recs = []
+    for cid, (label, msgs) in per_channel.items():
+        for m in msgs:
+            lab = labels.get(m["id"], {})
+            rec = {
+                "id": m["id"], "ch": label, "cid": cid, "ts": m["timestamp"][:19],
+                "au": m["author"]["id"],
+                "name": m["author"].get("global_name") or m["author"].get("username"),
+                "kind": author_kind(m, roles, staff_names),
+                "chars": len(m.get("content") or ""),
+            }
+            ref = (m.get("message_reference") or {}).get("message_id")
+            if ref:
+                rec["reply_to"] = ref
+            rec.update(lab)
+            if lab.get("quote"):
+                rec["text"] = (m.get("content") or "")[:240]
+            if m["id"] not in labels and rec["kind"] in ("member", "staff", "mod", "ai_support"):
+                rec["unlabeled"] = True
+            recs.append(rec)
+    return recs
+
+
+def write_labels(recs, directory=LABEL_DIR):
+    by_month = defaultdict(list)
+    for r in recs:
+        by_month[r["ts"][:7]].append(r)
+    os.makedirs(directory, exist_ok=True)
+    for month, new in by_month.items():
+        path = os.path.join(directory, f"{month}.jsonl")
+        existing = {}
+        if os.path.exists(path):
+            with open(path) as f:
+                for line in f:
+                    r = json.loads(line)
+                    existing[r["id"]] = r
+        for r in new:
+            existing[r["id"]] = r
+        with open(path, "w") as f:
+            for r in sorted(existing.values(), key=lambda r: int(r["id"])):
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def cost(usage, mode):
+    p_in, p_out = PRICE[mode]
+    return round(usage[0] / 1e6 * p_in + usage[1] / 1e6 * p_out, 2)
+
+
+def summary(lines):
+    text = "\n".join(lines)
+    print(text)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+            f.write(text + "\n")
+
+
+def main(mode):
+    started = time.time()
+    dc = Discord(os.environ["DISCORD_BOT_TOKEN"], os.environ["DISCORD_GUILD_ID"])
+    roles, members_ok, staff_names = dc.role_map()
+    print(f"Staff/mod accounts found: {len(roles)} (member list readable: {members_ok})", flush=True)
+    client = labeler.client()
+    state = load_json(STATE, {"last_id": {}})
+
+    if mode == "nightly":
+        per_channel = fetch(dc, after_ids=state["last_id"],
+                            since_ms=(time.time() - 3 * 86400) * 1000)
+    else:
+        per_channel = fetch(dc)
+    all_msgs = [m for _, ms in per_channel.values() for m in ms]
+    print(f"Fetched {len(all_msgs):,} messages from {len(per_channel)} channels", flush=True)
+
+    themes = load_json(THEMES, None)
+    if themes is None or (mode == "sample" and os.environ.get("REDISCOVER_THEMES")):
+        themes = labeler.discover_themes(client, all_msgs)
+        save_json(THEMES, themes)
+        print("Themes:\n" + "\n".join(f"  {t['id']} {t['name']}" for t in themes), flush=True)
+
+    kinds = {m["id"]: author_kind(m, roles, staff_names) for m in all_msgs}
+
+    if mode == "sample":
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
+        per_channel = {cid: (lab, [m for m in ms if m["timestamp"] >= cutoff])
+                       for cid, (lab, ms) in per_channel.items()}
+        per_channel = {k: v for k, v in per_channel.items() if v[1]}
+
+    chunks = []
+    for cid, (lab, ms) in per_channel.items():
+        chunks += labeler.build_chunks(lab, ms, kinds)
+    n_msgs = sum(len(ms) for _, ms in per_channel.values())
+    print(f"Labeling {n_msgs:,} messages in {len(chunks)} requests", flush=True)
+
+    if mode == "backfill":
+        labels, usage = labeler.label_batch(client, chunks, themes)
+        price_mode = "batch"
+    else:
+        labels, usage = labeler.label_direct(client, chunks, themes)
+        price_mode = "direct"
+
+    recs = records(per_channel, labels, roles, staff_names)
+    if mode == "sample":
+        write_labels(recs, os.path.join(DATA, "sample_labels"))
+    else:
+        write_labels(recs)
+        for cid, (_, ms) in per_channel.items():
+            if ms:
+                state["last_id"][cid] = ms[-1]["id"]
+        state["last_run"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        save_json(STATE, state)
+
+    unl = sum(1 for r in recs if r.get("unlabeled"))
+    summary([
+        f"## Community labeling: {mode}",
+        f"- Messages labeled: **{len(labels):,}** of {n_msgs:,} ({unl:,} people's messages left unlabeled)",
+        f"- Staff/mod accounts recognised: {len(roles)} (member list readable: {members_ok})",
+        f"- Claude usage: {usage[0]:,} input / {usage[1]:,} output tokens, **about ${cost(usage, price_mode)}**",
+        f"- Runtime: {round((time.time() - started) / 60, 1)} min",
+    ])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "nightly")

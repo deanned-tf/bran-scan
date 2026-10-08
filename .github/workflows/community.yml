@@ -1,0 +1,42 @@
+name: Community dashboard data
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sample (last 14 days, cents), backfill (whole history), nightly (new messages only)"
+        required: true
+        default: sample
+        type: choice
+        options: [sample, backfill, nightly]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: community-data
+  cancel-in-progress: false
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m community.run ${{ inputs.mode || 'nightly' }}
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git add data/ || true
+          git commit -m "Community data: ${{ inputs.mode || 'nightly' }} $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase origin main && git push
