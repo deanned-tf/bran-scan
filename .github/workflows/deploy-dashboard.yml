@@ -1,0 +1,47 @@
+name: Publish Community Pulse to Cloudflare
+
+on:
+  workflow_dispatch:
+    inputs:
+      placeholder:
+        description: "Publish a page with no data (first-time setup)"
+        type: boolean
+        default: false
+  workflow_run:
+    workflows: ["Community dashboard data"]
+    types: [completed]
+
+jobs:
+  deploy:
+    # After the nightly data job, publish only if it succeeded and the login gate is confirmed.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && vars.CF_ACCESS_READY == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Stop if the login gate isn't confirmed yet
+        if: ${{ !inputs.placeholder && vars.CF_ACCESS_READY != 'true' }}
+        run: |
+          echo "Real data is only published after the Cloudflare login gate is confirmed (CF_ACCESS_READY=true)."
+          exit 1
+      - run: python -m community.build_site ${{ inputs.placeholder && 'placeholder' || '' }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Create the Pages project if it doesn't exist yet
+        run: npx --yes wrangler@3.114.0 pages project create vt-community-pulse --production-branch=main || true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Publish
+        run: npx --yes wrangler@3.114.0 pages deploy site --project-name=vt-community-pulse --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
