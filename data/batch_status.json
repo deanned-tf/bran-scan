@@ -1,0 +1,15 @@
+[
+ {
+  "id": "msgbatch_018kJbADsHf4ysoeo4FFfr2m",
+  "status": "in_progress",
+  "created_at": "2026-10-08 04:05:07.639805+00:00",
+  "ended_at": "None",
+  "counts": {
+   "canceled": 0,
+   "errored": 0,
+   "expired": 0,
+   "processing": 714,
+   "succeeded": 0
+  }
+ }
+]
