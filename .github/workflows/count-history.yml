@@ -1,0 +1,29 @@
+name: Count Discord history (free, no AI)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python count_history.py
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+      - name: Save the counts to the repo
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git add data/history_counts.json
+          git commit -m "History count $(date -u +%Y-%m-%d)" || echo "No changes"
+          git push

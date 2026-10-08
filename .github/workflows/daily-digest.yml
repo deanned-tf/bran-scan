@@ -2,7 +2,7 @@ name: Daily Discord digest
 
 on:
   schedule:
-    - cron: "47 23 * * *"
+    - cron: "32 22 * * *"  # 6:32 AM Manila, before Claudia's 7:30 brief
   workflow_dispatch: {}
 
 jobs:
