@@ -1,0 +1,3684 @@
+{
+ "generated_at": "2026-10-08T08:21:27+00:00",
+ "data_through": "Oct 08, 2026",
+ "first_message": "Jul 2022",
+ "total_messages": 41167,
+ "themes_list": [
+  {
+   "id": "T1",
+   "name": "Casual chit-chat and greetings",
+   "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content."
+  },
+  {
+   "id": "T2",
+   "name": "Welcome messages and new member onboarding",
+   "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit."
+  },
+  {
+   "id": "T3",
+   "name": "Submission review turnaround and pending queue",
+   "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements."
+  },
+  {
+   "id": "T4",
+   "name": "Rejections, approval rates and verifier quality",
+   "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved."
+  },
+  {
+   "id": "T5",
+   "name": "Task and project rules and how to submit",
+   "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field."
+  },
+  {
+   "id": "T6",
+   "name": "Payout timing and delays",
+   "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments."
+  },
+  {
+   "id": "T7",
+   "name": "Payout methods, credits value and rewards",
+   "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options."
+  },
+  {
+   "id": "T8",
+   "name": "Earnings and income expectations",
+   "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time."
+  },
+  {
+   "id": "T9",
+   "name": "Giveaways, events and surveys",
+   "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests."
+  },
+  {
+   "id": "T10",
+   "name": "Platform bugs, outages and account access",
+   "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices."
+  },
+  {
+   "id": "T11",
+   "name": "Support tickets and staff contact",
+   "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups."
+  },
+  {
+   "id": "T12",
+   "name": "New projects, announcements and roles",
+   "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes."
+  },
+  {
+   "id": "T13",
+   "name": "Scams, spam and trust concerns",
+   "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit."
+  },
+  {
+   "id": "T14",
+   "name": "Off-topic: school, sports, games and personal life",
+   "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks."
+  },
+  {
+   "id": "T15",
+   "name": "Other",
+   "description": "Messages that don't fit any other theme or are too fragmentary to classify."
+  }
+ ],
+ "windows": {
+  "30d": {
+   "pulse": {
+    "messages": {
+     "value": 367,
+     "change": -59
+    },
+    "active_members": {
+     "value": 76,
+     "change": -82
+    },
+    "new_members": {
+     "value": 21,
+     "change": -94
+    },
+    "questions": {
+     "value": 80,
+     "change": -27
+    }
+   },
+   "themes": [
+    {
+     "id": "T1",
+     "name": "Casual chit-chat and greetings",
+     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
+     "count": 74,
+     "before": 36,
+     "change": 106,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T6",
+     "name": "Payout timing and delays",
+     "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
+     "count": 68,
+     "before": 66,
+     "change": 3,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "Payout received thank <@1434472667276251259> 🤩",
+       "who": "Daxxje",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-24",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
+      },
+      {
+       "text": "Ah gotcha. We process payouts every Wednesday by the end of day CST - once processing begins, it could take about 1-2 business days to hit your wallet.",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-18",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550483637248462880"
+      },
+      {
+       "text": "if you have submitted it late Wednesday it might have not been included in this week's batch",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550197101298720930"
+      }
+     ]
+    },
+    {
+     "id": "T3",
+     "name": "Submission review turnaround and pending queue",
+     "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
+     "count": 51,
+     "before": 68,
+     "change": -25,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "Could you please shorten the review period to 2 days? Currently, the review takes 5 days, which causes several issues with our submissions, i got 20+ rejected in just 1 day because of that. \n\n​High Initial Views: Videos have high view count",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-26",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553542732281282612"
+      },
+      {
+       "text": "Yoo guys you must do any thing with the review turnaround time bec i have been 3 days now and 100 is pending \nAnd most of tiktok profiles run by the same way the same Simpsons videos \nSo when ofc i submit a lead and you guys be late they po",
+       "who": "RAYAN",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-21",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551444451057082429"
+      },
+      {
+       "text": "We’re working to bring the review turnaround back to 48 hours or less. we’ve already hired a new Verifier to help speed things up, and we’ll be closely monitoring the queue over the next couple of days and taking further action if needed. t",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551085942822150235"
+      }
+     ]
+    },
+    {
+     "id": "T11",
+     "name": "Support tickets and staff contact",
+     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
+     "count": 38,
+     "before": 57,
+     "change": -33,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "Why can't I create a ticket?",
+       "who": "Leo_",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-06-06",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
+      },
+      {
+       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🌐・community-and-support",
+       "date": "2025-09-22",
+       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
+      }
+     ]
+    },
+    {
+     "id": "T12",
+     "name": "New projects, announcements and roles",
+     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
+     "count": 24,
+     "before": 28,
+     "change": -14,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "We need more task we have been doing this current task for 3 years now",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-19",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
+      },
+      {
+       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
+       "who": "Vanny",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-16",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
+      },
+      {
+       "text": "I think it would be really cool to have a Gaming Creator Research Project where researchers submit gaming creators who consistently post gameplay, highlights, tutorials, funny moments, esports content, and other gaming-related videos across",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "📫・feedback > Gaming Creator Research Project",
+       "date": "2026-07-14",
+       "url": "https://discord.com/channels/992805709978812476/1526462227484377088/1526463877540216845"
+      }
+     ]
+    },
+    {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 20,
+     "before": 411,
+     "change": -95,
+     "trend": "fading",
+     "quotes": []
+    },
+    {
+     "id": "T10",
+     "name": "Platform bugs, outages and account access",
+     "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
+     "count": 19,
+     "before": 26,
+     "change": -27,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "Hi everyone! The issue affecting account access has now been fixed. Thanks for your patience while our team worked on it! \nIf you're still having trouble accessing your account, kindly open a ticket via <#993626038007505026> and we'll be mo",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-08-14",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1537778444300197898"
+      },
+      {
+       "text": "Hey! thanks for the help last time. I am fully unbanned now. 400 credits is still there and all my 100+ submissions and also more for approval. Hopefully I got it right this time. Thanks again and to the support team! 😁",
+       "who": "Argus",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704"
+      },
+      {
+       "text": "Hi, sorry for tagging. I like to open a ticket. But when I create a ticket, the ticket bot throw an error message that says, `\"Cannot Create Ticket. An error has occurred while creating the ticket. Please contact the owner of the bot.\"`",
+       "who": "Maulana",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527012091951714304"
+      }
+     ]
+    },
+    {
+     "id": "T2",
+     "name": "Welcome messages and new member onboarding",
+     "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
+     "count": 18,
+     "before": 24,
+     "change": -25,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "how do I get credits? I already sent like 3-4 Submissions and still have 0 credits",
+       "who": "WikuKo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-02-23",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1475459364385980448"
+      },
+      {
+       "text": "For all new members, we have a comprehensive FAQ channels that you can check out <:Love:1188684983573946428> \n- <#1416774057575321621> \n   - Your guide to the Viral Tasks website.\n- <#1416774205793501227> \n   - All about the Movie Clip Rese",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2025-12-13",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449318475586600960"
+      },
+      {
+       "text": "We pay you to complete simple research tasks, create content, and more! No experience needed. Follow the steps below to get started (and earn your first $ in just a few mins):\n\n<:one_1:1257796660688457738>Join Viral Tasks by going to [viral",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "✅・getting-started",
+       "date": "2025-08-04",
+       "url": "https://discord.com/channels/992805709978812476/992813558712770620/1401721497122377829"
+      }
+     ]
+    },
+    {
+     "id": "T7",
+     "name": "Payout methods, credits value and rewards",
+     "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
+     "count": 17,
+     "before": 23,
+     "change": -26,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "Hi! 500 credits = $5",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-03",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1545024485567238264"
+      },
+      {
+       "text": "hi guys can i ask someone here about the earning ? its says i can collect it when its 300 but on my payout tab it says i need 500",
+       "who": "k4zu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527688823725756658"
+      },
+      {
+       "text": "There is no maximum! We will pay you for every approved submission you do, and whatever your earnings are. You earned it! 🩷",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-04-27",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1498290351255978105"
+      }
+     ]
+    },
+    {
+     "id": "T5",
+     "name": "Task and project rules and how to submit",
+     "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
+     "count": 12,
+     "before": 35,
+     "change": -66,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "A lot of messages have been sliding into my DMs, and I can’t reply to everyone 😭 So I’ll just drop my personal tips and tricks here instead! 🫶🏻\n\nFor the past 10 months, these are the techniques I’ve learned and observed:\n\n1. Focus on one ty",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-31",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1543924718506352721"
+      },
+      {
+       "text": "X submission run through in simple explanation hehe\n\n- Copy x profile link\n- Paste here https://ilo.so/twitter-id\n- Copy x user id generated from the link (numbers only)\n- Run the x user id through duplicate check\n- If passed duplicate chec",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538232580376236143"
+      },
+      {
+       "text": "1. Find an X account that posts recycled movie or TV clips. The videos must be vertical, and the account must be unofficial, English-speaking, active, and posting actual scenes—not reactions, commentary, trailers, or reposts.\n\n2. Check the ",
+       "who": "Lalabels_823",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538227012705976331"
+      }
+     ]
+    },
+    {
+     "id": "T13",
+     "name": "Scams, spam and trust concerns",
+     "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
+     "count": 9,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "I kinda feel guilty.. i mean the youtube accounts we provide get banned or demonetized right? We're basically destroying their work 🫠",
+       "who": "Daytime",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1466076837724557550"
+      },
+      {
+       "text": "\"A lot of people think this website is fake and it's enough to annoy them..😂\n\n -By the way, thank you very much, VT team 💗🫶🏻",
+       "who": "𝙆𝙄𝙉𝘿",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-01-27",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1465518830393753757"
+      },
+      {
+       "text": "But it seems sketchy, because I don't see how you profit from this",
+       "who": "Deleted User",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-04",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1457379594993664257"
+      }
+     ]
+    },
+    {
+     "id": "T9",
+     "name": "Giveaways, events and surveys",
+     "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
+     "count": 8,
+     "before": 22,
+     "change": -64,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "First person to draw a potato and send it here gets 100 🥔",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2023-04-05",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1093286371059318895"
+      },
+      {
+       "text": "But it registered as xerneas for some reason",
+       "who": "LostInSpace™",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2022-10-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1035501897198604378"
+      }
+     ]
+    },
+    {
+     "id": "T4",
+     "name": "Rejections, approval rates and verifier quality",
+     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
+     "count": 5,
+     "before": 28,
+     "change": -82,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-10-02",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+      },
+      {
+       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
+       "who": "BlckDck",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
+      }
+     ]
+    },
+    {
+     "id": "T8",
+     "name": "Earnings and income expectations",
+     "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
+     "count": 5,
+     "before": 8,
+     "change": -38,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "1 month with Viral Tasks 🩷 Thank you, VT!",
+       "who": "seriezz",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-11",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1548001942121357354"
+      },
+      {
+       "text": "been with viral task since 2025 ,and its really a decent way to make some grocery money",
+       "who": "Andrew",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-25",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1541652612657451089"
+      },
+      {
+       "text": "My setup is finally done, for about $2000. 🥳 things might have happened in the past but i am back! THANKYOUSOMUCH VT for this project! 🫶",
+       "who": "Setshujin!",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-08-20",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846"
+      }
+     ]
+    },
+    {
+     "id": "T14",
+     "name": "Off-topic: school, sports, games and personal life",
+     "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks.",
+     "count": 0,
+     "before": 3,
+     "change": -100,
+     "trend": "steady",
+     "quotes": []
+    }
+   ],
+   "support": {
+    "questions": 80,
+    "by_type": {
+     "faq": {
+      "count": 56,
+      "share": 70,
+      "unanswered": 14
+     },
+     "account": {
+      "count": 23,
+      "share": 29,
+      "unanswered": 26
+     },
+     "judgment": {
+      "count": 1,
+      "share": 1,
+      "unanswered": 0
+     }
+    },
+    "answered_by": {
+     "staff": {
+      "count": 60,
+      "share": 75
+     },
+     "unanswered": {
+      "count": 14,
+      "share": 18
+     },
+     "community": {
+      "count": 6,
+      "share": 8
+     }
+    },
+    "median_wait_min": 33,
+    "median_wait_day_min": 55,
+    "median_wait_overnight_min": 18,
+    "overnight_share": 36
+   }
+  },
+  "90d": {
+   "pulse": {
+    "messages": {
+     "value": 2516,
+     "change": 64
+    },
+    "active_members": {
+     "value": 1247,
+     "change": 153
+    },
+    "new_members": {
+     "value": 1169,
+     "change": 181
+    },
+    "questions": {
+     "value": 275,
+     "change": 13
+    }
+   },
+   "themes": [
+    {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 1301,
+     "before": 534,
+     "change": 144,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T6",
+     "name": "Payout timing and delays",
+     "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
+     "count": 193,
+     "before": 200,
+     "change": -4,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "Payout received thank <@1434472667276251259> 🤩",
+       "who": "Daxxje",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-24",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
+      },
+      {
+       "text": "Ah gotcha. We process payouts every Wednesday by the end of day CST - once processing begins, it could take about 1-2 business days to hit your wallet.",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-18",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550483637248462880"
+      },
+      {
+       "text": "if you have submitted it late Wednesday it might have not been included in this week's batch",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550197101298720930"
+      }
+     ]
+    },
+    {
+     "id": "T1",
+     "name": "Casual chit-chat and greetings",
+     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
+     "count": 158,
+     "before": 176,
+     "change": -10,
+     "trend": "steady",
+     "quotes": []
+    },
+    {
+     "id": "T3",
+     "name": "Submission review turnaround and pending queue",
+     "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
+     "count": 157,
+     "before": 117,
+     "change": 34,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Could you please shorten the review period to 2 days? Currently, the review takes 5 days, which causes several issues with our submissions, i got 20+ rejected in just 1 day because of that. \n\n​High Initial Views: Videos have high view count",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-26",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553542732281282612"
+      },
+      {
+       "text": "Yoo guys you must do any thing with the review turnaround time bec i have been 3 days now and 100 is pending \nAnd most of tiktok profiles run by the same way the same Simpsons videos \nSo when ofc i submit a lead and you guys be late they po",
+       "who": "RAYAN",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-21",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551444451057082429"
+      },
+      {
+       "text": "We’re working to bring the review turnaround back to 48 hours or less. we’ve already hired a new Verifier to help speed things up, and we’ll be closely monitoring the queue over the next couple of days and taking further action if needed. t",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551085942822150235"
+      }
+     ]
+    },
+    {
+     "id": "T11",
+     "name": "Support tickets and staff contact",
+     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
+     "count": 140,
+     "before": 99,
+     "change": 41,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Why can't I create a ticket?",
+       "who": "Leo_",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-06-06",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
+      },
+      {
+       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🌐・community-and-support",
+       "date": "2025-09-22",
+       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
+      }
+     ]
+    },
+    {
+     "id": "T2",
+     "name": "Welcome messages and new member onboarding",
+     "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
+     "count": 90,
+     "before": 94,
+     "change": -4,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "how do I get credits? I already sent like 3-4 Submissions and still have 0 credits",
+       "who": "WikuKo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-02-23",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1475459364385980448"
+      },
+      {
+       "text": "For all new members, we have a comprehensive FAQ channels that you can check out <:Love:1188684983573946428> \n- <#1416774057575321621> \n   - Your guide to the Viral Tasks website.\n- <#1416774205793501227> \n   - All about the Movie Clip Rese",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2025-12-13",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449318475586600960"
+      },
+      {
+       "text": "We pay you to complete simple research tasks, create content, and more! No experience needed. Follow the steps below to get started (and earn your first $ in just a few mins):\n\n<:one_1:1257796660688457738>Join Viral Tasks by going to [viral",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "✅・getting-started",
+       "date": "2025-08-04",
+       "url": "https://discord.com/channels/992805709978812476/992813558712770620/1401721497122377829"
+      }
+     ]
+    },
+    {
+     "id": "T10",
+     "name": "Platform bugs, outages and account access",
+     "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
+     "count": 72,
+     "before": 27,
+     "change": 167,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi everyone! The issue affecting account access has now been fixed. Thanks for your patience while our team worked on it! \nIf you're still having trouble accessing your account, kindly open a ticket via <#993626038007505026> and we'll be mo",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-08-14",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1537778444300197898"
+      },
+      {
+       "text": "Hey! thanks for the help last time. I am fully unbanned now. 400 credits is still there and all my 100+ submissions and also more for approval. Hopefully I got it right this time. Thanks again and to the support team! 😁",
+       "who": "Argus",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704"
+      },
+      {
+       "text": "Hi, sorry for tagging. I like to open a ticket. But when I create a ticket, the ticket bot throw an error message that says, `\"Cannot Create Ticket. An error has occurred while creating the ticket. Please contact the owner of the bot.\"`",
+       "who": "Maulana",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527012091951714304"
+      }
+     ]
+    },
+    {
+     "id": "T5",
+     "name": "Task and project rules and how to submit",
+     "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
+     "count": 63,
+     "before": 63,
+     "change": 0,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "A lot of messages have been sliding into my DMs, and I can’t reply to everyone 😭 So I’ll just drop my personal tips and tricks here instead! 🫶🏻\n\nFor the past 10 months, these are the techniques I’ve learned and observed:\n\n1. Focus on one ty",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-31",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1543924718506352721"
+      },
+      {
+       "text": "X submission run through in simple explanation hehe\n\n- Copy x profile link\n- Paste here https://ilo.so/twitter-id\n- Copy x user id generated from the link (numbers only)\n- Run the x user id through duplicate check\n- If passed duplicate chec",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538232580376236143"
+      },
+      {
+       "text": "1. Find an X account that posts recycled movie or TV clips. The videos must be vertical, and the account must be unofficial, English-speaking, active, and posting actual scenes—not reactions, commentary, trailers, or reposts.\n\n2. Check the ",
+       "who": "Lalabels_823",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538227012705976331"
+      }
+     ]
+    },
+    {
+     "id": "T9",
+     "name": "Giveaways, events and surveys",
+     "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
+     "count": 62,
+     "before": 16,
+     "change": 288,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "First person to draw a potato and send it here gets 100 🥔",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2023-04-05",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1093286371059318895"
+      },
+      {
+       "text": "But it registered as xerneas for some reason",
+       "who": "LostInSpace™",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2022-10-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1035501897198604378"
+      }
+     ]
+    },
+    {
+     "id": "T7",
+     "name": "Payout methods, credits value and rewards",
+     "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
+     "count": 61,
+     "before": 10,
+     "change": 510,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi! 500 credits = $5",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-03",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1545024485567238264"
+      },
+      {
+       "text": "hi guys can i ask someone here about the earning ? its says i can collect it when its 300 but on my payout tab it says i need 500",
+       "who": "k4zu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527688823725756658"
+      }
+     ]
+    },
+    {
+     "id": "T12",
+     "name": "New projects, announcements and roles",
+     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
+     "count": 58,
+     "before": 91,
+     "change": -36,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "We need more task we have been doing this current task for 3 years now",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-19",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
+      },
+      {
+       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
+       "who": "Vanny",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-16",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
+      },
+      {
+       "text": "I think it would be really cool to have a Gaming Creator Research Project where researchers submit gaming creators who consistently post gameplay, highlights, tutorials, funny moments, esports content, and other gaming-related videos across",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "📫・feedback > Gaming Creator Research Project",
+       "date": "2026-07-14",
+       "url": "https://discord.com/channels/992805709978812476/1526462227484377088/1526463877540216845"
+      }
+     ]
+    },
+    {
+     "id": "T4",
+     "name": "Rejections, approval rates and verifier quality",
+     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
+     "count": 55,
+     "before": 52,
+     "change": 6,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-10-02",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+      },
+      {
+       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
+       "who": "BlckDck",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
+      },
+      {
+       "text": "Why do i have so many rejections? Can anyone plss recheck my submission plss\n\n1.The reason given for the rejection was that the video wasn't available upon verification, but when I checked the example video URL, the video was still there it",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-07",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+      }
+     ]
+    },
+    {
+     "id": "T8",
+     "name": "Earnings and income expectations",
+     "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
+     "count": 13,
+     "before": 34,
+     "change": -62,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "1 month with Viral Tasks 🩷 Thank you, VT!",
+       "who": "seriezz",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-11",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1548001942121357354"
+      },
+      {
+       "text": "been with viral task since 2025 ,and its really a decent way to make some grocery money",
+       "who": "Andrew",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-25",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1541652612657451089"
+      },
+      {
+       "text": "My setup is finally done, for about $2000. 🥳 things might have happened in the past but i am back! THANKYOUSOMUCH VT for this project! 🫶",
+       "who": "Setshujin!",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-08-20",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846"
+      }
+     ]
+    },
+    {
+     "id": "T13",
+     "name": "Scams, spam and trust concerns",
+     "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
+     "count": 11,
+     "before": 13,
+     "change": -15,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "I kinda feel guilty.. i mean the youtube accounts we provide get banned or demonetized right? We're basically destroying their work 🫠",
+       "who": "Daytime",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1466076837724557550"
+      },
+      {
+       "text": "\"A lot of people think this website is fake and it's enough to annoy them..😂\n\n -By the way, thank you very much, VT team 💗🫶🏻",
+       "who": "𝙆𝙄𝙉𝘿",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-01-27",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1465518830393753757"
+      },
+      {
+       "text": "But it seems sketchy, because I don't see how you profit from this",
+       "who": "Deleted User",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-04",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1457379594993664257"
+      }
+     ]
+    },
+    {
+     "id": "T14",
+     "name": "Off-topic: school, sports, games and personal life",
+     "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks.",
+     "count": 3,
+     "before": 9,
+     "change": -67,
+     "trend": "fading",
+     "quotes": []
+    }
+   ],
+   "support": {
+    "questions": 275,
+    "by_type": {
+     "faq": {
+      "count": 201,
+      "share": 73,
+      "unanswered": 13
+     },
+     "account": {
+      "count": 62,
+      "share": 23,
+      "unanswered": 39
+     },
+     "judgment": {
+      "count": 12,
+      "share": 4,
+      "unanswered": 17
+     }
+    },
+    "answered_by": {
+     "unanswered": {
+      "count": 53,
+      "share": 19
+     },
+     "community": {
+      "count": 28,
+      "share": 10
+     },
+     "staff": {
+      "count": 194,
+      "share": 71
+     }
+    },
+    "median_wait_min": 31,
+    "median_wait_day_min": 30,
+    "median_wait_overnight_min": 33,
+    "overnight_share": 36
+   }
+  },
+  "1y": {
+   "pulse": {
+    "messages": {
+     "value": 10975,
+     "change": 528
+    },
+    "active_members": {
+     "value": 2662,
+     "change": 685
+    },
+    "new_members": {
+     "value": 2613,
+     "change": 692
+    },
+    "questions": {
+     "value": 1447,
+     "change": 852
+    }
+   },
+   "themes": [
+    {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 3579,
+     "before": 607,
+     "change": 490,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T1",
+     "name": "Casual chit-chat and greetings",
+     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
+     "count": 1479,
+     "before": 332,
+     "change": 345,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T6",
+     "name": "Payout timing and delays",
+     "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
+     "count": 1012,
+     "before": 15,
+     "change": 6647,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Payout received thank <@1434472667276251259> 🤩",
+       "who": "Daxxje",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-24",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
+      },
+      {
+       "text": "Ah gotcha. We process payouts every Wednesday by the end of day CST - once processing begins, it could take about 1-2 business days to hit your wallet.",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-18",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550483637248462880"
+      },
+      {
+       "text": "if you have submitted it late Wednesday it might have not been included in this week's batch",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550197101298720930"
+      }
+     ]
+    },
+    {
+     "id": "T2",
+     "name": "Welcome messages and new member onboarding",
+     "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
+     "count": 1001,
+     "before": 217,
+     "change": 361,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "how do I get credits? I already sent like 3-4 Submissions and still have 0 credits",
+       "who": "WikuKo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-02-23",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1475459364385980448"
+      },
+      {
+       "text": "For all new members, we have a comprehensive FAQ channels that you can check out <:Love:1188684983573946428> \n- <#1416774057575321621> \n   - Your guide to the Viral Tasks website.\n- <#1416774205793501227> \n   - All about the Movie Clip Rese",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2025-12-13",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449318475586600960"
+      }
+     ]
+    },
+    {
+     "id": "T3",
+     "name": "Submission review turnaround and pending queue",
+     "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
+     "count": 612,
+     "before": 71,
+     "change": 762,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Could you please shorten the review period to 2 days? Currently, the review takes 5 days, which causes several issues with our submissions, i got 20+ rejected in just 1 day because of that. \n\n​High Initial Views: Videos have high view count",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-26",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553542732281282612"
+      },
+      {
+       "text": "Yoo guys you must do any thing with the review turnaround time bec i have been 3 days now and 100 is pending \nAnd most of tiktok profiles run by the same way the same Simpsons videos \nSo when ofc i submit a lead and you guys be late they po",
+       "who": "RAYAN",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-21",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551444451057082429"
+      },
+      {
+       "text": "We’re working to bring the review turnaround back to 48 hours or less. we’ve already hired a new Verifier to help speed things up, and we’ll be closely monitoring the queue over the next couple of days and taking further action if needed. t",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551085942822150235"
+      }
+     ]
+    },
+    {
+     "id": "T5",
+     "name": "Task and project rules and how to submit",
+     "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
+     "count": 523,
+     "before": 89,
+     "change": 488,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "A lot of messages have been sliding into my DMs, and I can’t reply to everyone 😭 So I’ll just drop my personal tips and tricks here instead! 🫶🏻\n\nFor the past 10 months, these are the techniques I’ve learned and observed:\n\n1. Focus on one ty",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-31",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1543924718506352721"
+      },
+      {
+       "text": "X submission run through in simple explanation hehe\n\n- Copy x profile link\n- Paste here https://ilo.so/twitter-id\n- Copy x user id generated from the link (numbers only)\n- Run the x user id through duplicate check\n- If passed duplicate chec",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538232580376236143"
+      },
+      {
+       "text": "1. Find an X account that posts recycled movie or TV clips. The videos must be vertical, and the account must be unofficial, English-speaking, active, and posting actual scenes—not reactions, commentary, trailers, or reposts.\n\n2. Check the ",
+       "who": "Lalabels_823",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538227012705976331"
+      }
+     ]
+    },
+    {
+     "id": "T11",
+     "name": "Support tickets and staff contact",
+     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
+     "count": 508,
+     "before": 67,
+     "change": 658,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Why can't I create a ticket?",
+       "who": "Leo_",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-06-06",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
+      },
+      {
+       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🌐・community-and-support",
+       "date": "2025-09-22",
+       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
+      }
+     ]
+    },
+    {
+     "id": "T12",
+     "name": "New projects, announcements and roles",
+     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
+     "count": 466,
+     "before": 74,
+     "change": 530,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "We need more task we have been doing this current task for 3 years now",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-19",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
+      },
+      {
+       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
+       "who": "Vanny",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-16",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
+      },
+      {
+       "text": "I think it would be really cool to have a Gaming Creator Research Project where researchers submit gaming creators who consistently post gameplay, highlights, tutorials, funny moments, esports content, and other gaming-related videos across",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "📫・feedback > Gaming Creator Research Project",
+       "date": "2026-07-14",
+       "url": "https://discord.com/channels/992805709978812476/1526462227484377088/1526463877540216845"
+      }
+     ]
+    },
+    {
+     "id": "T4",
+     "name": "Rejections, approval rates and verifier quality",
+     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
+     "count": 448,
+     "before": 57,
+     "change": 686,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-10-02",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+      },
+      {
+       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
+       "who": "BlckDck",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
+      },
+      {
+       "text": "Why do i have so many rejections? Can anyone plss recheck my submission plss\n\n1.The reason given for the rejection was that the video wasn't available upon verification, but when I checked the example video URL, the video was still there it",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-07",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+      }
+     ]
+    },
+    {
+     "id": "T7",
+     "name": "Payout methods, credits value and rewards",
+     "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
+     "count": 283,
+     "before": 72,
+     "change": 293,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi! 500 credits = $5",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-03",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1545024485567238264"
+      },
+      {
+       "text": "hi guys can i ask someone here about the earning ? its says i can collect it when its 300 but on my payout tab it says i need 500",
+       "who": "k4zu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527688823725756658"
+      },
+      {
+       "text": "There is no maximum! We will pay you for every approved submission you do, and whatever your earnings are. You earned it! 🩷",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-04-27",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1498290351255978105"
+      }
+     ]
+    },
+    {
+     "id": "T8",
+     "name": "Earnings and income expectations",
+     "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
+     "count": 280,
+     "before": 28,
+     "change": 900,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "1 month with Viral Tasks 🩷 Thank you, VT!",
+       "who": "seriezz",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-11",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1548001942121357354"
+      },
+      {
+       "text": "been with viral task since 2025 ,and its really a decent way to make some grocery money",
+       "who": "Andrew",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-25",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1541652612657451089"
+      },
+      {
+       "text": "My setup is finally done, for about $2000. 🥳 things might have happened in the past but i am back! THANKYOUSOMUCH VT for this project! 🫶",
+       "who": "Setshujin!",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-08-20",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846"
+      }
+     ]
+    },
+    {
+     "id": "T10",
+     "name": "Platform bugs, outages and account access",
+     "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
+     "count": 272,
+     "before": 17,
+     "change": 1500,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi everyone! The issue affecting account access has now been fixed. Thanks for your patience while our team worked on it! \nIf you're still having trouble accessing your account, kindly open a ticket via <#993626038007505026> and we'll be mo",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-08-14",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1537778444300197898"
+      },
+      {
+       "text": "Hey! thanks for the help last time. I am fully unbanned now. 400 credits is still there and all my 100+ submissions and also more for approval. Hopefully I got it right this time. Thanks again and to the support team! 😁",
+       "who": "Argus",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704"
+      },
+      {
+       "text": "Hi, sorry for tagging. I like to open a ticket. But when I create a ticket, the ticket bot throw an error message that says, `\"Cannot Create Ticket. An error has occurred while creating the ticket. Please contact the owner of the bot.\"`",
+       "who": "Maulana",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527012091951714304"
+      }
+     ]
+    },
+    {
+     "id": "T9",
+     "name": "Giveaways, events and surveys",
+     "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
+     "count": 136,
+     "before": 54,
+     "change": 152,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "First person to draw a potato and send it here gets 100 🥔",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2023-04-05",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1093286371059318895"
+      },
+      {
+       "text": "But it registered as xerneas for some reason",
+       "who": "LostInSpace™",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2022-10-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1035501897198604378"
+      }
+     ]
+    },
+    {
+     "id": "T13",
+     "name": "Scams, spam and trust concerns",
+     "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
+     "count": 124,
+     "before": 14,
+     "change": 786,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "I kinda feel guilty.. i mean the youtube accounts we provide get banned or demonetized right? We're basically destroying their work 🫠",
+       "who": "Daytime",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1466076837724557550"
+      },
+      {
+       "text": "\"A lot of people think this website is fake and it's enough to annoy them..😂\n\n -By the way, thank you very much, VT team 💗🫶🏻",
+       "who": "𝙆𝙄𝙉𝘿",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-01-27",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1465518830393753757"
+      },
+      {
+       "text": "But it seems sketchy, because I don't see how you profit from this",
+       "who": "Deleted User",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-04",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1457379594993664257"
+      }
+     ]
+    },
+    {
+     "id": "T14",
+     "name": "Off-topic: school, sports, games and personal life",
+     "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks.",
+     "count": 47,
+     "before": 33,
+     "change": 42,
+     "trend": "rising",
+     "quotes": []
+    }
+   ],
+   "support": {
+    "questions": 1447,
+    "by_type": {
+     "faq": {
+      "count": 1116,
+      "share": 77,
+      "unanswered": 19
+     },
+     "account": {
+      "count": 267,
+      "share": 18,
+      "unanswered": 26
+     },
+     "judgment": {
+      "count": 64,
+      "share": 4,
+      "unanswered": 33
+     }
+    },
+    "answered_by": {
+     "staff": {
+      "count": 844,
+      "share": 58
+     },
+     "community": {
+      "count": 300,
+      "share": 21
+     },
+     "unanswered": {
+      "count": 303,
+      "share": 21
+     }
+    },
+    "median_wait_min": 17,
+    "median_wait_day_min": 18,
+    "median_wait_overnight_min": 17,
+    "overnight_share": 38
+   }
+  },
+  "all": {
+   "pulse": {
+    "messages": {
+     "value": 41167,
+     "change": 100
+    },
+    "active_members": {
+     "value": 3053,
+     "change": 100
+    },
+    "new_members": {
+     "value": 3053,
+     "change": 100
+    },
+    "questions": {
+     "value": 2161,
+     "change": 100
+    }
+   },
+   "themes": [
+    {
+     "id": "T1",
+     "name": "Casual chit-chat and greetings",
+     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
+     "count": 20632,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 5507,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T14",
+     "name": "Off-topic: school, sports, games and personal life",
+     "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks.",
+     "count": 5191,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": []
+    },
+    {
+     "id": "T2",
+     "name": "Welcome messages and new member onboarding",
+     "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
+     "count": 1360,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "how do I get credits? I already sent like 3-4 Submissions and still have 0 credits",
+       "who": "WikuKo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-02-23",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1475459364385980448"
+      },
+      {
+       "text": "For all new members, we have a comprehensive FAQ channels that you can check out <:Love:1188684983573946428> \n- <#1416774057575321621> \n   - Your guide to the Viral Tasks website.\n- <#1416774205793501227> \n   - All about the Movie Clip Rese",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2025-12-13",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449318475586600960"
+      },
+      {
+       "text": "We pay you to complete simple research tasks, create content, and more! No experience needed. Follow the steps below to get started (and earn your first $ in just a few mins):\n\n<:one_1:1257796660688457738>Join Viral Tasks by going to [viral",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "✅・getting-started",
+       "date": "2025-08-04",
+       "url": "https://discord.com/channels/992805709978812476/992813558712770620/1401721497122377829"
+      }
+     ]
+    },
+    {
+     "id": "T5",
+     "name": "Task and project rules and how to submit",
+     "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
+     "count": 1217,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "A lot of messages have been sliding into my DMs, and I can’t reply to everyone 😭 So I’ll just drop my personal tips and tricks here instead! 🫶🏻\n\nFor the past 10 months, these are the techniques I’ve learned and observed:\n\n1. Focus on one ty",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-31",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1543924718506352721"
+      },
+      {
+       "text": "X submission run through in simple explanation hehe\n\n- Copy x profile link\n- Paste here https://ilo.so/twitter-id\n- Copy x user id generated from the link (numbers only)\n- Run the x user id through duplicate check\n- If passed duplicate chec",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538232580376236143"
+      },
+      {
+       "text": "1. Find an X account that posts recycled movie or TV clips. The videos must be vertical, and the account must be unofficial, English-speaking, active, and posting actual scenes—not reactions, commentary, trailers, or reposts.\n\n2. Check the ",
+       "who": "Lalabels_823",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538227012705976331"
+      }
+     ]
+    },
+    {
+     "id": "T6",
+     "name": "Payout timing and delays",
+     "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
+     "count": 1089,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Payout received thank <@1434472667276251259> 🤩",
+       "who": "Daxxje",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-24",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
+      },
+      {
+       "text": "Ah gotcha. We process payouts every Wednesday by the end of day CST - once processing begins, it could take about 1-2 business days to hit your wallet.",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-18",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550483637248462880"
+      },
+      {
+       "text": "if you have submitted it late Wednesday it might have not been included in this week's batch",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550197101298720930"
+      }
+     ]
+    },
+    {
+     "id": "T12",
+     "name": "New projects, announcements and roles",
+     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
+     "count": 982,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "We need more task we have been doing this current task for 3 years now",
+       "who": "Malo",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-19",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
+      },
+      {
+       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
+       "who": "Vanny",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-16",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
+      },
+      {
+       "text": "I think it would be really cool to have a Gaming Creator Research Project where researchers submit gaming creators who consistently post gameplay, highlights, tutorials, funny moments, esports content, and other gaming-related videos across",
+       "who": "Lady Jamy",
+       "kind": "member",
+       "channel": "📫・feedback > Gaming Creator Research Project",
+       "date": "2026-07-14",
+       "url": "https://discord.com/channels/992805709978812476/1526462227484377088/1526463877540216845"
+      }
+     ]
+    },
+    {
+     "id": "T7",
+     "name": "Payout methods, credits value and rewards",
+     "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
+     "count": 909,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi! 500 credits = $5",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-03",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1545024485567238264"
+      },
+      {
+       "text": "hi guys can i ask someone here about the earning ? its says i can collect it when its 300 but on my payout tab it says i need 500",
+       "who": "k4zu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527688823725756658"
+      },
+      {
+       "text": "There is no maximum! We will pay you for every approved submission you do, and whatever your earnings are. You earned it! 🩷",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-04-27",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1498290351255978105"
+      }
+     ]
+    },
+    {
+     "id": "T3",
+     "name": "Submission review turnaround and pending queue",
+     "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
+     "count": 837,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Could you please shorten the review period to 2 days? Currently, the review takes 5 days, which causes several issues with our submissions, i got 20+ rejected in just 1 day because of that. \n\n​High Initial Views: Videos have high view count",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-26",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553542732281282612"
+      },
+      {
+       "text": "Yoo guys you must do any thing with the review turnaround time bec i have been 3 days now and 100 is pending \nAnd most of tiktok profiles run by the same way the same Simpsons videos \nSo when ofc i submit a lead and you guys be late they po",
+       "who": "RAYAN",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-21",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551444451057082429"
+      },
+      {
+       "text": "We’re working to bring the review turnaround back to 48 hours or less. we’ve already hired a new Verifier to help speed things up, and we’ll be closely monitoring the queue over the next couple of days and taking further action if needed. t",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551085942822150235"
+      }
+     ]
+    },
+    {
+     "id": "T8",
+     "name": "Earnings and income expectations",
+     "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
+     "count": 824,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "1 month with Viral Tasks 🩷 Thank you, VT!",
+       "who": "seriezz",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-09-11",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1548001942121357354"
+      },
+      {
+       "text": "been with viral task since 2025 ,and its really a decent way to make some grocery money",
+       "who": "Andrew",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-08-25",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1541652612657451089"
+      },
+      {
+       "text": "My setup is finally done, for about $2000. 🥳 things might have happened in the past but i am back! THANKYOUSOMUCH VT for this project! 🫶",
+       "who": "Setshujin!",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-08-20",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846"
+      }
+     ]
+    },
+    {
+     "id": "T11",
+     "name": "Support tickets and staff contact",
+     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
+     "count": 642,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Why can't I create a ticket?",
+       "who": "Leo_",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-06-06",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
+      },
+      {
+       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🌐・community-and-support",
+       "date": "2025-09-22",
+       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
+      }
+     ]
+    },
+    {
+     "id": "T4",
+     "name": "Rejections, approval rates and verifier quality",
+     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
+     "count": 622,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-10-02",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+      },
+      {
+       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
+       "who": "BlckDck",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
+      },
+      {
+       "text": "Why do i have so many rejections? Can anyone plss recheck my submission plss\n\n1.The reason given for the rejection was that the video wasn't available upon verification, but when I checked the example video URL, the video was still there it",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-07",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+      }
+     ]
+    },
+    {
+     "id": "T9",
+     "name": "Giveaways, events and surveys",
+     "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
+     "count": 551,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "First person to draw a potato and send it here gets 100 🥔",
+       "who": "dynamicskies",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2023-04-05",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1093286371059318895"
+      },
+      {
+       "text": "But it registered as xerneas for some reason",
+       "who": "LostInSpace™",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2022-10-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1035501897198604378"
+      }
+     ]
+    },
+    {
+     "id": "T10",
+     "name": "Platform bugs, outages and account access",
+     "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
+     "count": 381,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "Hi everyone! The issue affecting account access has now been fixed. Thanks for your patience while our team worked on it! \nIf you're still having trouble accessing your account, kindly open a ticket via <#993626038007505026> and we'll be mo",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-08-14",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1537778444300197898"
+      },
+      {
+       "text": "Hey! thanks for the help last time. I am fully unbanned now. 400 credits is still there and all my 100+ submissions and also more for approval. Hopefully I got it right this time. Thanks again and to the support team! 😁",
+       "who": "Argus",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704"
+      },
+      {
+       "text": "Hi, sorry for tagging. I like to open a ticket. But when I create a ticket, the ticket bot throw an error message that says, `\"Cannot Create Ticket. An error has occurred while creating the ticket. Please contact the owner of the bot.\"`",
+       "who": "Maulana",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-07-15",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527012091951714304"
+      }
+     ]
+    },
+    {
+     "id": "T13",
+     "name": "Scams, spam and trust concerns",
+     "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
+     "count": 218,
+     "before": 0,
+     "change": 100,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "I kinda feel guilty.. i mean the youtube accounts we provide get banned or demonetized right? We're basically destroying their work 🫠",
+       "who": "Daytime",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-28",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1466076837724557550"
+      },
+      {
+       "text": "\"A lot of people think this website is fake and it's enough to annoy them..😂\n\n -By the way, thank you very much, VT team 💗🫶🏻",
+       "who": "𝙆𝙄𝙉𝘿",
+       "kind": "member",
+       "channel": "💸・proofs",
+       "date": "2026-01-27",
+       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1465518830393753757"
+      },
+      {
+       "text": "But it seems sketchy, because I don't see how you profit from this",
+       "who": "Deleted User",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-01-04",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1457379594993664257"
+      }
+     ]
+    }
+   ],
+   "support": {
+    "questions": 2161,
+    "by_type": {
+     "faq": {
+      "count": 1729,
+      "share": 80,
+      "unanswered": 20
+     },
+     "account": {
+      "count": 358,
+      "share": 17,
+      "unanswered": 25
+     },
+     "judgment": {
+      "count": 74,
+      "share": 3,
+      "unanswered": 32
+     }
+    },
+    "answered_by": {
+     "staff": {
+      "count": 1188,
+      "share": 55
+     },
+     "unanswered": {
+      "count": 457,
+      "share": 21
+     },
+     "community": {
+      "count": 516,
+      "share": 24
+     }
+    },
+    "median_wait_min": 11,
+    "median_wait_day_min": 13,
+    "median_wait_overnight_min": 9,
+    "overnight_share": 43
+   }
+  }
+ },
+ "history": [
+  {
+   "month": "2022-07",
+   "messages": 3086,
+   "active_members": 31,
+   "themes": {
+    "T1": 1868,
+    "T2": 27,
+    "T3": 24,
+    "T4": 17,
+    "T5": 122,
+    "T7": 93,
+    "T8": 115,
+    "T9": 34,
+    "T10": 9,
+    "T11": 11,
+    "T12": 67,
+    "T13": 26,
+    "T14": 446,
+    "T15": 227
+   }
+  },
+  {
+   "month": "2022-08",
+   "messages": 9150,
+   "active_members": 36,
+   "themes": {
+    "T1": 6126,
+    "T2": 55,
+    "T3": 55,
+    "T4": 19,
+    "T5": 167,
+    "T6": 14,
+    "T7": 165,
+    "T8": 192,
+    "T9": 65,
+    "T10": 14,
+    "T11": 15,
+    "T12": 118,
+    "T13": 9,
+    "T14": 1737,
+    "T15": 399
+   }
+  },
+  {
+   "month": "2022-09",
+   "messages": 1998,
+   "active_members": 20,
+   "themes": {
+    "T1": 1475,
+    "T2": 19,
+    "T3": 4,
+    "T5": 1,
+    "T6": 9,
+    "T7": 53,
+    "T8": 8,
+    "T9": 14,
+    "T11": 3,
+    "T12": 24,
+    "T13": 12,
+    "T14": 289,
+    "T15": 87
+   }
+  },
+  {
+   "month": "2022-10",
+   "messages": 1506,
+   "active_members": 12,
+   "themes": {
+    "T1": 899,
+    "T2": 3,
+    "T5": 37,
+    "T6": 21,
+    "T7": 79,
+    "T8": 1,
+    "T9": 43,
+    "T10": 2,
+    "T11": 11,
+    "T12": 63,
+    "T13": 8,
+    "T14": 229,
+    "T15": 110
+   }
+  },
+  {
+   "month": "2022-11",
+   "messages": 147,
+   "active_members": 7,
+   "themes": {
+    "T1": 67,
+    "T7": 12,
+    "T11": 2,
+    "T12": 8,
+    "T14": 54,
+    "T15": 4
+   }
+  },
+  {
+   "month": "2022-12",
+   "messages": 84,
+   "active_members": 7,
+   "themes": {
+    "T1": 69,
+    "T12": 5,
+    "T14": 10
+   }
+  },
+  {
+   "month": "2023-01",
+   "messages": 82,
+   "active_members": 8,
+   "themes": {
+    "T1": 61,
+    "T11": 1,
+    "T12": 9,
+    "T14": 1,
+    "T15": 10
+   }
+  },
+  {
+   "month": "2023-02",
+   "messages": 31,
+   "active_members": 6,
+   "themes": {
+    "T1": 22,
+    "T12": 3,
+    "T15": 6
+   }
+  },
+  {
+   "month": "2023-03",
+   "messages": 163,
+   "active_members": 6,
+   "themes": {
+    "T1": 72,
+    "T12": 3,
+    "T14": 85,
+    "T15": 3
+   }
+  },
+  {
+   "month": "2023-04",
+   "messages": 9344,
+   "active_members": 9,
+   "themes": {
+    "T1": 7000,
+    "T2": 2,
+    "T6": 4,
+    "T7": 27,
+    "T8": 29,
+    "T9": 159,
+    "T10": 2,
+    "T11": 1,
+    "T12": 15,
+    "T13": 22,
+    "T14": 1913,
+    "T15": 170
+   }
+  },
+  {
+   "month": "2023-05",
+   "messages": 38,
+   "active_members": 6,
+   "themes": {
+    "T1": 33,
+    "T14": 3,
+    "T15": 2
+   }
+  },
+  {
+   "month": "2023-06",
+   "messages": 531,
+   "active_members": 7,
+   "themes": {
+    "T1": 263,
+    "T2": 2,
+    "T3": 8,
+    "T4": 2,
+    "T5": 16,
+    "T6": 3,
+    "T7": 7,
+    "T8": 42,
+    "T10": 9,
+    "T12": 4,
+    "T14": 138,
+    "T15": 37
+   }
+  },
+  {
+   "month": "2023-07",
+   "messages": 1088,
+   "active_members": 9,
+   "themes": {
+    "T1": 412,
+    "T2": 9,
+    "T3": 20,
+    "T4": 52,
+    "T5": 155,
+    "T6": 4,
+    "T7": 77,
+    "T8": 75,
+    "T9": 25,
+    "T10": 38,
+    "T11": 7,
+    "T12": 33,
+    "T13": 1,
+    "T14": 85,
+    "T15": 95
+   }
+  },
+  {
+   "month": "2023-08",
+   "messages": 177,
+   "active_members": 6,
+   "themes": {
+    "T1": 83,
+    "T2": 11,
+    "T4": 15,
+    "T5": 6,
+    "T7": 21,
+    "T8": 9,
+    "T12": 14,
+    "T14": 5,
+    "T15": 13
+   }
+  },
+  {
+   "month": "2023-09",
+   "messages": 155,
+   "active_members": 7,
+   "themes": {
+    "T1": 73,
+    "T2": 1,
+    "T3": 1,
+    "T4": 2,
+    "T5": 24,
+    "T7": 3,
+    "T8": 4,
+    "T9": 11,
+    "T10": 1,
+    "T12": 4,
+    "T14": 18,
+    "T15": 13
+   }
+  },
+  {
+   "month": "2023-10",
+   "messages": 68,
+   "active_members": 4,
+   "themes": {
+    "T1": 33,
+    "T2": 4,
+    "T4": 6,
+    "T5": 3,
+    "T7": 4,
+    "T9": 3,
+    "T11": 3,
+    "T15": 12
+   }
+  },
+  {
+   "month": "2023-11",
+   "messages": 152,
+   "active_members": 10,
+   "themes": {
+    "T1": 64,
+    "T2": 2,
+    "T5": 11,
+    "T8": 1,
+    "T9": 3,
+    "T10": 6,
+    "T11": 3,
+    "T12": 23,
+    "T13": 1,
+    "T14": 8,
+    "T15": 30
+   }
+  },
+  {
+   "month": "2023-12",
+   "messages": 22,
+   "active_members": 5,
+   "themes": {
+    "T1": 9,
+    "T2": 1,
+    "T3": 1,
+    "T5": 6,
+    "T7": 2,
+    "T15": 3
+   }
+  },
+  {
+   "month": "2024-01",
+   "messages": 133,
+   "active_members": 6,
+   "themes": {
+    "T1": 66,
+    "T3": 7,
+    "T8": 2,
+    "T9": 4,
+    "T12": 22,
+    "T14": 30,
+    "T15": 2
+   }
+  },
+  {
+   "month": "2024-02",
+   "messages": 40,
+   "active_members": 6,
+   "themes": {
+    "T1": 5,
+    "T3": 16,
+    "T6": 4,
+    "T8": 6,
+    "T11": 3,
+    "T15": 6
+   }
+  },
+  {
+   "month": "2024-03",
+   "messages": 245,
+   "active_members": 40,
+   "themes": {
+    "T1": 77,
+    "T2": 6,
+    "T3": 6,
+    "T4": 3,
+    "T5": 27,
+    "T7": 6,
+    "T8": 26,
+    "T10": 4,
+    "T11": 7,
+    "T12": 15,
+    "T13": 1,
+    "T14": 4,
+    "T15": 63
+   }
+  },
+  {
+   "month": "2024-04",
+   "messages": 43,
+   "active_members": 12,
+   "themes": {
+    "T1": 7,
+    "T3": 2,
+    "T4": 1,
+    "T5": 3,
+    "T6": 3,
+    "T7": 1,
+    "T8": 4,
+    "T10": 1,
+    "T12": 2,
+    "T15": 19
+   }
+  },
+  {
+   "month": "2024-05",
+   "messages": 0,
+   "active_members": 0,
+   "themes": {}
+  },
+  {
+   "month": "2024-06",
+   "messages": 4,
+   "active_members": 2,
+   "themes": {
+    "T1": 3,
+    "T12": 1
+   }
+  },
+  {
+   "month": "2024-07",
+   "messages": 148,
+   "active_members": 14,
+   "themes": {
+    "T1": 31,
+    "T3": 5,
+    "T5": 27,
+    "T7": 4,
+    "T8": 2,
+    "T10": 6,
+    "T12": 9,
+    "T14": 55,
+    "T15": 9
+   }
+  },
+  {
+   "month": "2024-08",
+   "messages": 10,
+   "active_members": 3,
+   "themes": {
+    "T1": 3,
+    "T3": 5,
+    "T14": 1,
+    "T15": 1
+   }
+  },
+  {
+   "month": "2024-09",
+   "messages": 0,
+   "active_members": 0,
+   "themes": {}
+  },
+  {
+   "month": "2024-10",
+   "messages": 1,
+   "active_members": 1,
+   "themes": {
+    "T15": 1
+   }
+  },
+  {
+   "month": "2024-11",
+   "messages": 1,
+   "active_members": 1,
+   "themes": {
+    "T15": 1
+   }
+  },
+  {
+   "month": "2024-12",
+   "messages": 1,
+   "active_members": 1,
+   "themes": {
+    "T1": 1
+   }
+  },
+  {
+   "month": "2025-01",
+   "messages": 0,
+   "active_members": 0,
+   "themes": {}
+  },
+  {
+   "month": "2025-02",
+   "messages": 60,
+   "active_members": 13,
+   "themes": {
+    "T1": 14,
+    "T2": 9,
+    "T3": 1,
+    "T5": 1,
+    "T9": 2,
+    "T12": 3,
+    "T13": 1,
+    "T15": 29
+   }
+  },
+  {
+   "month": "2025-03",
+   "messages": 139,
+   "active_members": 50,
+   "themes": {
+    "T1": 12,
+    "T2": 14,
+    "T3": 4,
+    "T5": 11,
+    "T7": 6,
+    "T9": 3,
+    "T10": 3,
+    "T11": 3,
+    "T12": 11,
+    "T13": 3,
+    "T15": 69
+   }
+  },
+  {
+   "month": "2025-04",
+   "messages": 19,
+   "active_members": 3,
+   "themes": {
+    "T1": 5,
+    "T5": 1,
+    "T12": 7,
+    "T15": 6
+   }
+  },
+  {
+   "month": "2025-05",
+   "messages": 3,
+   "active_members": 3,
+   "themes": {
+    "T1": 3
+   }
+  },
+  {
+   "month": "2025-06",
+   "messages": 3,
+   "active_members": 1,
+   "themes": {
+    "T3": 2,
+    "T15": 1
+   }
+  },
+  {
+   "month": "2025-07",
+   "messages": 3,
+   "active_members": 0,
+   "themes": {
+    "T15": 3
+   }
+  },
+  {
+   "month": "2025-08",
+   "messages": 126,
+   "active_members": 35,
+   "themes": {
+    "T1": 14,
+    "T2": 4,
+    "T3": 3,
+    "T4": 5,
+    "T5": 5,
+    "T6": 2,
+    "T7": 7,
+    "T8": 3,
+    "T9": 1,
+    "T10": 1,
+    "T11": 7,
+    "T12": 12,
+    "T15": 62
+   }
+  },
+  {
+   "month": "2025-09",
+   "messages": 726,
+   "active_members": 207,
+   "themes": {
+    "T1": 130,
+    "T2": 145,
+    "T3": 23,
+    "T4": 7,
+    "T5": 14,
+    "T6": 1,
+    "T7": 2,
+    "T8": 2,
+    "T9": 21,
+    "T10": 6,
+    "T11": 25,
+    "T12": 22,
+    "T13": 2,
+    "T14": 20,
+    "T15": 306
+   }
+  },
+  {
+   "month": "2025-10",
+   "messages": 2266,
+   "active_members": 274,
+   "themes": {
+    "T1": 422,
+    "T2": 224,
+    "T3": 116,
+    "T4": 132,
+    "T5": 184,
+    "T6": 112,
+    "T7": 153,
+    "T8": 67,
+    "T9": 35,
+    "T10": 32,
+    "T11": 114,
+    "T12": 74,
+    "T13": 53,
+    "T14": 18,
+    "T15": 530
+   }
+  },
+  {
+   "month": "2025-11",
+   "messages": 926,
+   "active_members": 164,
+   "themes": {
+    "T1": 89,
+    "T2": 103,
+    "T3": 36,
+    "T4": 55,
+    "T5": 28,
+    "T6": 103,
+    "T7": 29,
+    "T8": 32,
+    "T9": 28,
+    "T10": 34,
+    "T11": 40,
+    "T12": 44,
+    "T13": 13,
+    "T14": 16,
+    "T15": 216
+   }
+  },
+  {
+   "month": "2025-12",
+   "messages": 1056,
+   "active_members": 200,
+   "themes": {
+    "T1": 258,
+    "T2": 154,
+    "T3": 59,
+    "T4": 53,
+    "T5": 69,
+    "T6": 65,
+    "T7": 6,
+    "T8": 31,
+    "T9": 14,
+    "T10": 25,
+    "T11": 33,
+    "T12": 16,
+    "T15": 273
+   }
+  },
+  {
+   "month": "2026-01",
+   "messages": 833,
+   "active_members": 187,
+   "themes": {
+    "T1": 145,
+    "T2": 152,
+    "T3": 51,
+    "T4": 21,
+    "T5": 60,
+    "T6": 47,
+    "T7": 17,
+    "T8": 15,
+    "T9": 2,
+    "T10": 11,
+    "T11": 25,
+    "T12": 28,
+    "T13": 17,
+    "T14": 5,
+    "T15": 237
+   }
+  },
+  {
+   "month": "2026-02",
+   "messages": 1091,
+   "active_members": 183,
+   "themes": {
+    "T1": 169,
+    "T2": 108,
+    "T3": 57,
+    "T4": 54,
+    "T5": 60,
+    "T6": 140,
+    "T7": 34,
+    "T8": 44,
+    "T9": 6,
+    "T10": 45,
+    "T11": 28,
+    "T12": 52,
+    "T13": 11,
+    "T14": 7,
+    "T15": 211
+   }
+  },
+  {
+   "month": "2026-03",
+   "messages": 963,
+   "active_members": 167,
+   "themes": {
+    "T1": 152,
+    "T2": 73,
+    "T3": 37,
+    "T4": 61,
+    "T5": 36,
+    "T6": 149,
+    "T7": 21,
+    "T8": 58,
+    "T10": 12,
+    "T11": 44,
+    "T12": 56,
+    "T13": 12,
+    "T14": 1,
+    "T15": 251
+   }
+  },
+  {
+   "month": "2026-04",
+   "messages": 1073,
+   "active_members": 376,
+   "themes": {
+    "T1": 127,
+    "T2": 88,
+    "T3": 90,
+    "T4": 23,
+    "T5": 51,
+    "T6": 64,
+    "T7": 14,
+    "T8": 16,
+    "T10": 33,
+    "T11": 42,
+    "T12": 107,
+    "T13": 14,
+    "T14": 3,
+    "T15": 400
+   }
+  },
+  {
+   "month": "2026-05",
+   "messages": 468,
+   "active_members": 137,
+   "themes": {
+    "T1": 44,
+    "T2": 26,
+    "T3": 19,
+    "T4": 30,
+    "T5": 21,
+    "T6": 90,
+    "T7": 2,
+    "T8": 17,
+    "T9": 10,
+    "T10": 8,
+    "T11": 44,
+    "T12": 20,
+    "T13": 1,
+    "T14": 7,
+    "T15": 129
+   }
+  },
+  {
+   "month": "2026-06",
+   "messages": 343,
+   "active_members": 146,
+   "themes": {
+    "T1": 56,
+    "T2": 24,
+    "T3": 18,
+    "T4": 6,
+    "T5": 5,
+    "T6": 32,
+    "T7": 3,
+    "T8": 10,
+    "T9": 2,
+    "T10": 7,
+    "T11": 19,
+    "T12": 28,
+    "T15": 133
+   }
+  },
+  {
+   "month": "2026-07",
+   "messages": 1051,
+   "active_members": 618,
+   "themes": {
+    "T1": 51,
+    "T2": 47,
+    "T3": 35,
+    "T4": 18,
+    "T5": 19,
+    "T6": 79,
+    "T7": 18,
+    "T9": 26,
+    "T10": 25,
+    "T11": 50,
+    "T12": 8,
+    "T13": 2,
+    "T15": 653
+   }
+  },
+  {
+   "month": "2026-08",
+   "messages": 1089,
+   "active_members": 644,
+   "themes": {
+    "T1": 38,
+    "T2": 25,
+    "T3": 67,
+    "T4": 25,
+    "T5": 27,
+    "T6": 54,
+    "T7": 18,
+    "T8": 7,
+    "T9": 25,
+    "T10": 26,
+    "T11": 48,
+    "T12": 20,
+    "T14": 3,
+    "T15": 646
+   }
+  },
+  {
+   "month": "2026-09",
+   "messages": 426,
+   "active_members": 87,
+   "themes": {
+    "T1": 70,
+    "T2": 18,
+    "T3": 55,
+    "T4": 12,
+    "T5": 20,
+    "T6": 80,
+    "T7": 22,
+    "T8": 6,
+    "T9": 13,
+    "T10": 20,
+    "T11": 50,
+    "T12": 28,
+    "T13": 4,
+    "T15": 28
+   }
+  },
+  {
+   "month": "2026-10",
+   "messages": 55,
+   "active_members": 13,
+   "themes": {
+    "T1": 11,
+    "T2": 4,
+    "T3": 10,
+    "T4": 3,
+    "T6": 9,
+    "T7": 3,
+    "T9": 2,
+    "T10": 1,
+    "T11": 3,
+    "T12": 4,
+    "T13": 5
+   }
+  }
+ ],
+ "spike_months": [
+  "2022-07",
+  "2022-08",
+  "2022-09",
+  "2022-10",
+  "2023-04",
+  "2023-06",
+  "2023-07",
+  "2025-09"
+ ],
+ "heatmap_180d": [
+  [
+   63,
+   26,
+   19,
+   15,
+   10,
+   22,
+   16,
+   18,
+   64,
+   85,
+   141,
+   154
+  ],
+  [
+   72,
+   30,
+   23,
+   40,
+   25,
+   35,
+   47,
+   78,
+   83,
+   102,
+   71,
+   64
+  ],
+  [
+   38,
+   30,
+   26,
+   27,
+   39,
+   25,
+   38,
+   82,
+   66,
+   52,
+   62,
+   79
+  ],
+  [
+   62,
+   43,
+   24,
+   22,
+   52,
+   28,
+   29,
+   38,
+   43,
+   58,
+   76,
+   64
+  ],
+  [
+   63,
+   15,
+   21,
+   25,
+   22,
+   30,
+   18,
+   45,
+   52,
+   53,
+   74,
+   67
+  ],
+  [
+   56,
+   33,
+   15,
+   14,
+   22,
+   24,
+   34,
+   31,
+   55,
+   55,
+   74,
+   84
+  ],
+  [
+   77,
+   23,
+   31,
+   63,
+   132,
+   29,
+   39,
+   48,
+   75,
+   67,
+   50,
+   29
+  ]
+ ],
+ "product_90d": [
+  {
+   "area": "Payouts",
+   "mentions": 203,
+   "negative": 9,
+   "positive": 41,
+   "neutral": 50
+  },
+  {
+   "area": "Submission review",
+   "mentions": 142,
+   "negative": 49,
+   "positive": 4,
+   "neutral": 47
+  },
+  {
+   "area": "Tasks & projects",
+   "mentions": 78,
+   "negative": 4,
+   "positive": 6,
+   "neutral": 90
+  },
+  {
+   "area": "Website & app",
+   "mentions": 58,
+   "negative": 55,
+   "positive": 3,
+   "neutral": 42
+  },
+  {
+   "area": "Account & verification",
+   "mentions": 25,
+   "negative": 40,
+   "positive": 4,
+   "neutral": 56
+  }
+ ],
+ "product_1y": [
+  {
+   "area": "Payouts",
+   "mentions": 1078,
+   "negative": 14,
+   "positive": 19,
+   "neutral": 67
+  },
+  {
+   "area": "Submission review",
+   "mentions": 859,
+   "negative": 42,
+   "positive": 4,
+   "neutral": 54
+  },
+  {
+   "area": "Tasks & projects",
+   "mentions": 798,
+   "negative": 7,
+   "positive": 4,
+   "neutral": 89
+  },
+  {
+   "area": "Website & app",
+   "mentions": 188,
+   "negative": 49,
+   "positive": 2,
+   "neutral": 49
+  },
+  {
+   "area": "Account & verification",
+   "mentions": 116,
+   "negative": 30,
+   "positive": 2,
+   "neutral": 68
+  }
+ ],
+ "people": {
+  "most_active": [
+   {
+    "name": "sqdadv",
+    "active_days": 8,
+    "messages": 12
+   },
+   {
+    "name": "Gabzu",
+    "active_days": 8,
+    "messages": 10
+   },
+   {
+    "name": "shebi",
+    "active_days": 7,
+    "messages": 7
+   },
+   {
+    "name": "BlckDck",
+    "active_days": 5,
+    "messages": 9
+   },
+   {
+    "name": "Wael",
+    "active_days": 4,
+    "messages": 13
+   },
+   {
+    "name": "Malo",
+    "active_days": 4,
+    "messages": 5
+   },
+   {
+    "name": "Jhazziii",
+    "active_days": 4,
+    "messages": 5
+   },
+   {
+    "name": "tina",
+    "active_days": 4,
+    "messages": 4
+   }
+  ],
+  "helpers": [
+   {
+    "name": "Malo",
+    "answers": 4
+   },
+   {
+    "name": "Lady Jamy",
+    "answers": 3
+   },
+   {
+    "name": "lex24",
+    "answers": 3
+   },
+   {
+    "name": "Nard",
+    "answers": 3
+   },
+   {
+    "name": "jul",
+    "answers": 2
+   },
+   {
+    "name": "tina",
+    "answers": 2
+   },
+   {
+    "name": "akositanggol",
+    "answers": 1
+   },
+   {
+    "name": "Jaja",
+    "answers": 1
+   }
+  ],
+  "newcomers": [
+   {
+    "name": "Wael",
+    "joined": "Sep 16",
+    "active_days": 4
+   },
+   {
+    "name": "Cristine",
+    "joined": "Sep 20",
+    "active_days": 3
+   },
+   {
+    "name": "quickhence💋",
+    "joined": "Sep 11",
+    "active_days": 2
+   },
+   {
+    "name": "queeniee",
+    "joined": "Sep 18",
+    "active_days": 2
+   },
+   {
+    "name": ".LUFFY",
+    "joined": "Sep 23",
+    "active_days": 2
+   },
+   {
+    "name": "Nate higgers fan",
+    "joined": "Sep 27",
+    "active_days": 2
+   },
+   {
+    "name": "Carter",
+    "joined": "Sep 28",
+    "active_days": 2
+   },
+   {
+    "name": "Duke",
+    "joined": "Oct 02",
+    "active_days": 2
+   }
+  ],
+  "gone_quiet": [
+   {
+    "name": "Andrew",
+    "active_days_before": 11,
+    "last_seen": "Sep 03"
+   },
+   {
+    "name": "Lady Jamy",
+    "active_days_before": 10,
+    "last_seen": "Aug 31"
+   },
+   {
+    "name": "jul",
+    "active_days_before": 10,
+    "last_seen": "Aug 07"
+   },
+   {
+    "name": "friasha",
+    "active_days_before": 9,
+    "last_seen": "Sep 13"
+   },
+   {
+    "name": "Deleted User",
+    "active_days_before": 8,
+    "last_seen": "Aug 19"
+   },
+   {
+    "name": "1",
+    "active_days_before": 7,
+    "last_seen": "Sep 13"
+   },
+   {
+    "name": "Akii",
+    "active_days_before": 7,
+    "last_seen": "Sep 11"
+   },
+   {
+    "name": "K",
+    "active_days_before": 7,
+    "last_seen": "Aug 25"
+   }
+  ]
+ },
+ "earners": {
+  "earners_total": 139,
+  "active_30d": 41,
+  "gave_feedback_90d": 26,
+  "feedback_items_90d": 50,
+  "themes_vs_everyone": [
+   {
+    "theme": "Payout timing and delays",
+    "earners": 12,
+    "everyone": 4
+   },
+   {
+    "theme": "Submission review turnaround and pending queue",
+    "earners": 12,
+    "everyone": 5
+   },
+   {
+    "theme": "Casual chit-chat and greetings",
+    "earners": 12,
+    "everyone": 6
+   },
+   {
+    "theme": "Payout methods, credits value and rewards",
+    "earners": 2,
+    "everyone": 2
+   },
+   {
+    "theme": "Welcome messages and new member onboarding",
+    "earners": 1,
+    "everyone": 2
+   }
+  ],
+  "feedback_quotes": [
+   {
+    "text": "Shorten review period to 2 days to reduce rejections",
+    "type": "request",
+    "date": "2026-09-26",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553542732281282612"
+   },
+   {
+    "text": "Drop verifier criteria and select verifiers directly",
+    "type": "request",
+    "date": "2026-09-27",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553874043470487654"
+   },
+   {
+    "text": "Hold a Labour Day event",
+    "type": "request",
+    "date": "2026-10-01",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555145176215715922"
+   },
+   {
+    "text": "Nearly 100 rejections in a week, tied to slow reviews",
+    "type": "complaint",
+    "date": "2026-10-02",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+   },
+   {
+    "text": "Submission review taking too long",
+    "type": "complaint",
+    "date": "2026-10-04",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556347950278647868"
+   }
+  ]
+ },
+ "channels": [
+  {
+   "channel": "💬・general-chat",
+   "messages": 320,
+   "change": -62,
+   "top_theme": "T1",
+   "unanswered": 16
+  },
+  {
+   "channel": "💸・proofs",
+   "messages": 41,
+   "change": 24,
+   "top_theme": "T6",
+   "unanswered": null
+  },
+  {
+   "channel": "🚨・announcements",
+   "messages": 6,
+   "change": -40,
+   "top_theme": "T15",
+   "unanswered": null
+  },
+  {
+   "channel": "🎬・movie-clip-research-project",
+   "messages": 0,
+   "change": -100,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎉・events",
+   "messages": 0,
+   "change": -100,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "📫・feedback > Gaming Creator Research Project",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "📫・feedback > Monthly Check-In Survey",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "📫・feedback > FACEBOOK SUBMISSIONS",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎫・support",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "📫・feedback > 💬What should we explain better?",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  }
+ ],
+ "errors": [],
+ "recurring_questions": [
+  {
+   "label": "When will my payout arrive? Payout delays and processing/pending status",
+   "count": 253,
+   "first": "2025-10-09",
+   "last": "2026-10-03",
+   "months": 13,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556020399127396402"
+  },
+  {
+   "label": "How long does submission review take? Pending or slow reviews",
+   "count": 151,
+   "first": "2025-10-08",
+   "last": "2026-10-07",
+   "months": 13,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1557185302844547094"
+  },
+  {
+   "label": "How do I get started and how does the platform work?",
+   "count": 77,
+   "first": "2025-10-12",
+   "last": "2026-10-02",
+   "months": 13,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555548929569853531"
+  },
+  {
+   "label": "New projects, Clips project and beta invitations",
+   "count": 71,
+   "first": "2025-10-14",
+   "last": "2026-09-20",
+   "months": 11,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268384920838336"
+  },
+  {
+   "label": "Support tickets, DMs and asking staff for help",
+   "count": 59,
+   "first": "2025-10-10",
+   "last": "2026-09-28",
+   "months": 11,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554097049107173387"
+  },
+  {
+   "label": "Finding new leads, accounts or clips without duplicates",
+   "count": 55,
+   "first": "2025-10-14",
+   "last": "2026-09-29",
+   "months": 10,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554454950421995601"
+  },
+  {
+   "label": "Discord connection problems and website not loading",
+   "count": 55,
+   "first": "2025-10-15",
+   "last": "2026-10-02",
+   "months": 12,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555467020605198409"
+  },
+  {
+   "label": "Why were my submissions rejected? Rejection reasons and how to avoid them",
+   "count": 53,
+   "first": "2025-10-08",
+   "last": "2026-09-07",
+   "months": 12,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+  },
+  {
+   "label": "Payout methods: crypto, gift cards, non-PayPal options",
+   "count": 41,
+   "first": "2025-10-09",
+   "last": "2026-09-20",
+   "months": 9,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268307141664833"
+  },
+  {
+   "label": "Becoming a verifier or reviewer, and their pay",
+   "count": 37,
+   "first": "2025-10-20",
+   "last": "2026-10-04",
+   "months": 10,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556360341334659075"
+  },
+  {
+   "label": "Credit value, minimum withdrawal and earnings per approval",
+   "count": 36,
+   "first": "2025-10-14",
+   "last": "2026-09-17",
+   "months": 10,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550198510886981775"
+  },
+  {
+   "label": "Account bans, suspensions and appeals",
+   "count": 34,
+   "first": "2025-10-30",
+   "last": "2026-08-27",
+   "months": 8,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1542510514825986069"
+  }
+ ],
+ "feedback": {
+  "request": [
+   {
+    "label": "Add crypto as a payout option",
+    "count": 15,
+    "first": "2025-10-09",
+    "last": "2026-09-20",
+    "months": 6,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268307141664833",
+    "type": "request"
+   },
+   {
+    "label": "Add payout or reward options for members without PayPal",
+    "count": 13,
+    "first": "2025-10-12",
+    "last": "2026-09-02",
+    "months": 7,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539999851276931092",
+    "type": "request"
+   },
+   {
+    "label": "More tasks and new projects needed",
+    "count": 11,
+    "first": "2025-10-18",
+    "last": "2026-09-18",
+    "months": 7,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550401773460652073",
+    "type": "request"
+   },
+   {
+    "label": "Speed up submission reviews and add more reviewers",
+    "count": 9,
+    "first": "2025-11-01",
+    "last": "2026-09-06",
+    "months": 5,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546011142361710742",
+    "type": "request"
+   },
+   {
+    "label": "Fix payout timing and communicate payout delays",
+    "count": 6,
+    "first": "2025-10-28",
+    "last": "2026-07-09",
+    "months": 5,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1524642830054850621",
+    "type": "request"
+   },
+   {
+    "label": "Add dark mode",
+    "count": 5,
+    "first": "2026-08-19",
+    "last": "2026-09-07",
+    "months": 2,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546544898553942169",
+    "type": "request"
+   }
+  ],
+  "complaint": [
+   {
+    "label": "Submission reviews are too slow, with long pending queues",
+    "count": 77,
+    "first": "2025-10-27",
+    "last": "2026-10-04",
+    "months": 13,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556347950278647868",
+    "type": "complaint"
+   },
+   {
+    "label": "Leads wrongly rejected, often with no reason or inconsistently",
+    "count": 45,
+    "first": "2025-10-08",
+    "last": "2026-09-28",
+    "months": 11,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554006182748758108",
+    "type": "complaint"
+   },
+   {
+    "label": "Payouts are delayed or slow to arrive",
+    "count": 18,
+    "first": "2025-10-20",
+    "last": "2026-07-30",
+    "months": 8,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1532469152416137419",
+    "type": "complaint"
+   },
+   {
+    "label": "Too many duplicates and few leads left to find",
+    "count": 11,
+    "first": "2025-10-16",
+    "last": "2026-04-02",
+    "months": 6,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1489252235039739935",
+    "type": "complaint"
+   },
+   {
+    "label": "New website design is too bright and less usable",
+    "count": 5,
+    "first": "2026-08-18",
+    "last": "2026-08-20",
+    "months": 1,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539859051146518548",
+    "type": "complaint"
+   },
+   {
+    "label": "Clips wrongly rejected as over-edited",
+    "count": 5,
+    "first": "2025-11-13",
+    "last": "2026-05-10",
+    "months": 3,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1502927559883493476",
+    "type": "complaint"
+   }
+  ],
+  "bug": [
+   {
+    "label": "Website down, not loading, or server error",
+    "count": 22,
+    "first": "2025-10-20",
+    "last": "2026-09-26",
+    "months": 10,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1553539224337260657",
+    "type": "bug"
+   },
+   {
+    "label": "Discord account connect button stuck or not working",
+    "count": 14,
+    "first": "2026-03-13",
+    "last": "2026-08-19",
+    "months": 5,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539482433806671954",
+    "type": "bug"
+   },
+   {
+    "label": "Support ticket creation fails or blocked",
+    "count": 12,
+    "first": "2026-04-07",
+    "last": "2026-09-18",
+    "months": 5,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550326335510028319",
+    "type": "bug"
+   },
+   {
+    "label": "Duplicate check errors or conflicting results on submission",
+    "count": 7,
+    "first": "2026-03-29",
+    "last": "2026-09-16",
+    "months": 4,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1549791763995037698",
+    "type": "bug"
+   },
+   {
+    "label": "Website page cannot be scrolled",
+    "count": 6,
+    "first": "2025-11-11",
+    "last": "2025-11-11",
+    "months": 1,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1437761104477425745",
+    "type": "bug"
+   },
+   {
+    "label": "Slow loading or long delay opening View Details",
+    "count": 2,
+    "first": "2025-12-13",
+    "last": "2025-12-13",
+    "months": 1,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449456255583125504",
+    "type": "bug"
+   }
+  ],
+  "praise": [
+   {
+    "label": "Thanks and praise for payouts received",
+    "count": 9,
+    "first": "2025-10-15",
+    "last": "2026-09-24",
+    "months": 5,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1429258097482010646",
+    "type": "praise"
+   },
+   {
+    "label": "Faster submission reviews and turnaround",
+    "count": 6,
+    "first": "2025-11-09",
+    "last": "2026-08-04",
+    "months": 4,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1534157892087709828",
+    "type": "praise"
+   },
+   {
+    "label": "Earnings used for purchases or big results",
+    "count": 5,
+    "first": "2026-04-01",
+    "last": "2026-08-20",
+    "months": 2,
+    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846",
+    "type": "praise"
+   },
+   {
+    "label": "Responsive staff, support, and team praise",
+    "count": 4,
+    "first": "2026-03-09",
+    "last": "2026-07-17",
+    "months": 4,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704",
+    "type": "praise"
+   },
+   {
+    "label": "Platform is great, easy, and recommended",
+    "count": 3,
+    "first": "2025-12-16",
+    "last": "2026-06-10",
+    "months": 3,
+    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1514335264510709931",
+    "type": "praise"
+   },
+   {
+    "label": "Payouts arriving early or quickly",
+    "count": 2,
+    "first": "2025-12-02",
+    "last": "2025-12-23",
+    "months": 1,
+    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1452813621590626379",
+    "type": "praise"
+   }
+  ]
+ },
+ "tldr": {
+  "summary": "Over the last 30 days the community talked mostly about payout timing, which held steady at 68 mentions, and casual chit-chat, which roughly doubled to 74. Activity dropped sharply against the prior 30 days: messages fell 59%, active members fell 82%, new members fell 94%, and questions fell 27% to 80. Review turnaround complaints (51 mentions, down from 68) still show up in strong terms, with members citing 3 to 5 day waits and large pending queues, and some ask for more projects because of duplicate work. On support, 18% of questions went unanswered, and account questions were the weakest area at 26% unanswered. Median wait was 55 minutes in the daytime versus 18 overnight, so the team should look at daytime coverage, account-question handling, review speed, and one report of members being unable to create a ticket.",
+  "mood": "mixed",
+  "mood_reason": "Review delay and payout worries alongside thanks and friendly chatter",
+  "spikes": {
+   "2022-07": "Early chit-chat and off-topic surge",
+   "2022-08": "Peak casual and off-topic chatter",
+   "2022-09": "Chatter tapering after peak",
+   "2022-10": "Chatter continuing to cool",
+   "2023-04": "Largest chit-chat burst",
+   "2023-06": "Chatter plus earnings expectations talk",
+   "2023-07": "Chatter plus how-to-submit questions",
+   "2025-09": "Onboarding wave, mixed uncategorized talk"
+  }
+ }
+}
