@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-10T22:23:45+00:00",
+ "generated_at": "2026-10-11T22:24:45+00:00",
  "data_through": "Oct 11, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41197,
@@ -3287,20 +3287,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
-   "messages": 0,
-   "change": -100,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
-   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎫・support",
    "messages": 0,
    "change": null,
@@ -3322,7 +3308,21 @@
    "unanswered": null
   },
   {
+   "channel": "📫・feedback > Monthly Check-In Survey",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
    "channel": "🎬・movie-clip-research-project",
+   "messages": 0,
+   "change": -100,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎉・events",
    "messages": 0,
    "change": -100,
    "top_theme": null,
@@ -3336,7 +3336,7 @@
    "unanswered": null
   },
   {
-   "channel": "📫・feedback > Monthly Check-In Survey",
+   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3344,126 +3344,127 @@
   }
  ],
  "errors": [],
+ "grouped_at": "2026-10-11T22:24:45+00:00",
  "recurring_questions": [
   {
-   "label": "When will my payout arrive? Payout delays and processing/pending status",
-   "count": 253,
-   "first": "2025-10-09",
-   "last": "2026-10-03",
+   "label": "When will my payout arrive or be processed?",
+   "count": 243,
+   "first": "2025-10-11",
+   "last": "2026-10-08",
    "months": 13,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556020399127396402"
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1557783714140913805"
   },
   {
-   "label": "How long does submission review take? Pending or slow reviews",
-   "count": 151,
-   "first": "2025-10-08",
-   "last": "2026-10-07",
+   "label": "How long do submissions take to be reviewed or approved?",
+   "count": 143,
+   "first": "2025-10-11",
+   "last": "2026-10-08",
    "months": 13,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1557185302844547094"
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1557610151530209355"
   },
   {
-   "label": "How do I get started and how does the platform work?",
-   "count": 77,
-   "first": "2025-10-12",
-   "last": "2026-10-02",
-   "months": 13,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555548929569853531"
-  },
-  {
-   "label": "New projects, Clips project and beta invitations",
-   "count": 71,
+   "label": "New projects, Clips project and clipper applications",
+   "count": 94,
    "first": "2025-10-14",
    "last": "2026-09-20",
    "months": 11,
    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268384920838336"
   },
   {
-   "label": "Support tickets, DMs and asking staff for help",
-   "count": 59,
-   "first": "2025-10-10",
-   "last": "2026-09-28",
-   "months": 11,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554097049107173387"
+   "label": "How to get started and how the platform works",
+   "count": 71,
+   "first": "2025-10-12",
+   "last": "2026-10-02",
+   "months": 13,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555548929569853531"
   },
   {
-   "label": "Finding new leads, accounts or clips without duplicates",
-   "count": 55,
+   "label": "Why submissions were rejected and approval rate worries",
+   "count": 62,
+   "first": "2025-10-12",
+   "last": "2026-09-07",
+   "months": 12,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539798341444042834"
+  },
+  {
+   "label": "Tips for finding new leads and handling duplicate errors",
+   "count": 49,
    "first": "2025-10-14",
    "last": "2026-09-29",
    "months": 10,
    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554454950421995601"
   },
   {
-   "label": "Discord connection problems and website not loading",
-   "count": 55,
-   "first": "2025-10-15",
-   "last": "2026-10-02",
+   "label": "Support tickets and asking staff for help",
+   "count": 47,
+   "first": "2025-10-12",
+   "last": "2026-10-10",
    "months": 12,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555467020605198409"
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1558408673628389497"
   },
   {
-   "label": "Why were my submissions rejected? Rejection reasons and how to avoid them",
-   "count": 53,
-   "first": "2025-10-08",
-   "last": "2026-09-07",
+   "label": "Credit value in dollars and how much members earn",
+   "count": 46,
+   "first": "2025-10-14",
+   "last": "2026-09-17",
    "months": 12,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1438201972435189781"
   },
   {
-   "label": "Payout methods: crypto, gift cards, non-PayPal options",
-   "count": 41,
-   "first": "2025-10-09",
+   "label": "Payout methods: PayPal only, crypto, gift cards, alternatives",
+   "count": 43,
+   "first": "2025-10-12",
    "last": "2026-09-20",
-   "months": 9,
+   "months": 10,
    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268307141664833"
   },
   {
+   "label": "Account bans, suspensions and appeals",
+   "count": 38,
+   "first": "2025-10-30",
+   "last": "2026-10-10",
+   "months": 9,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1542022284511019119"
+  },
+  {
    "label": "Becoming a verifier or reviewer, and their pay",
-   "count": 37,
+   "count": 35,
    "first": "2025-10-20",
    "last": "2026-10-04",
-   "months": 10,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1556360341334659075"
-  },
-  {
-   "label": "Credit value, minimum withdrawal and earnings per approval",
-   "count": 36,
-   "first": "2025-10-14",
-   "last": "2026-09-17",
-   "months": 10,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550198510886981775"
-  },
-  {
-   "label": "Account bans, suspensions and appeals",
-   "count": 34,
-   "first": "2025-10-30",
-   "last": "2026-08-27",
    "months": 8,
-   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1542510514825986069"
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1431293218116472973"
+  },
+  {
+   "label": "Cannot connect Discord account to the website",
+   "count": 30,
+   "first": "2025-10-15",
+   "last": "2026-10-02",
+   "months": 10,
+   "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555467020605198409"
   }
  ],
  "feedback": {
   "request": [
    {
     "label": "Add crypto as a payout option",
-    "count": 15,
-    "first": "2025-10-09",
+    "count": 14,
+    "first": "2025-10-12",
     "last": "2026-09-20",
     "months": 6,
     "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551268307141664833",
     "type": "request"
    },
    {
-    "label": "Add payout or reward options for members without PayPal",
+    "label": "Non-PayPal payout, withdrawal, or gift card options",
     "count": 13,
     "first": "2025-10-12",
     "last": "2026-09-02",
     "months": 7,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539999851276931092",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1544798041331073035",
     "type": "request"
    },
    {
-    "label": "More tasks and new projects needed",
+    "label": "More tasks or new projects needed",
     "count": 11,
     "first": "2025-10-18",
     "last": "2026-09-18",
@@ -3472,7 +3473,7 @@
     "type": "request"
    },
    {
-    "label": "Speed up submission reviews and add more reviewers",
+    "label": "Speed up submission reviews or add reviewers",
     "count": 9,
     "first": "2025-11-01",
     "last": "2026-09-06",
@@ -3481,16 +3482,16 @@
     "type": "request"
    },
    {
-    "label": "Fix payout timing and communicate payout delays",
-    "count": 6,
+    "label": "Payout timing, schedule, and delay communication",
+    "count": 7,
     "first": "2025-10-28",
-    "last": "2026-07-09",
-    "months": 5,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1524642830054850621",
+    "last": "2026-09-04",
+    "months": 6,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1545434575134658650",
     "type": "request"
    },
    {
-    "label": "Add dark mode",
+    "label": "Add dark mode to the website",
     "count": 5,
     "first": "2026-08-19",
     "last": "2026-09-07",
@@ -3501,7 +3502,7 @@
   ],
   "complaint": [
    {
-    "label": "Submission reviews are too slow, with long pending queues",
+    "label": "Submission reviews are too slow; submissions stay pending for days",
     "count": 77,
     "first": "2025-10-27",
     "last": "2026-10-04",
@@ -3510,26 +3511,26 @@
     "type": "complaint"
    },
    {
-    "label": "Leads wrongly rejected, often with no reason or inconsistently",
-    "count": 45,
-    "first": "2025-10-08",
+    "label": "Verifiers reject too many valid submissions, often with no reason",
+    "count": 47,
+    "first": "2025-10-21",
     "last": "2026-09-28",
     "months": 11,
     "url": "https://discord.com/channels/992805709978812476/992805710419197982/1554006182748758108",
     "type": "complaint"
    },
    {
-    "label": "Payouts are delayed or slow to arrive",
-    "count": 18,
+    "label": "Payouts are delayed or have problems",
+    "count": 20,
     "first": "2025-10-20",
     "last": "2026-07-30",
     "months": 8,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1532469152416137419",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1476806241572356187",
     "type": "complaint"
    },
    {
-    "label": "Too many duplicates and few leads left to find",
-    "count": 11,
+    "label": "Too many duplicates and not enough leads or projects available",
+    "count": 12,
     "first": "2025-10-16",
     "last": "2026-04-02",
     "months": 6,
@@ -3537,28 +3538,28 @@
     "type": "complaint"
    },
    {
-    "label": "New website design is too bright and less usable",
-    "count": 5,
-    "first": "2026-08-18",
+    "label": "New website design is too bright or confusing",
+    "count": 7,
+    "first": "2026-01-19",
     "last": "2026-08-20",
-    "months": 1,
+    "months": 2,
     "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539859051146518548",
     "type": "complaint"
    },
    {
-    "label": "Clips wrongly rejected as over-edited",
-    "count": 5,
-    "first": "2025-11-13",
-    "last": "2026-05-10",
+    "label": "PayPal or payment methods unavailable in member's country",
+    "count": 4,
+    "first": "2025-10-22",
+    "last": "2026-03-09",
     "months": 3,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1502927559883493476",
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1480570233625378950",
     "type": "complaint"
    }
   ],
   "bug": [
    {
-    "label": "Website down, not loading, or server error",
-    "count": 22,
+    "label": "Website down, not loading, or showing server errors",
+    "count": 23,
     "first": "2025-10-20",
     "last": "2026-09-26",
     "months": 10,
@@ -3566,7 +3567,7 @@
     "type": "bug"
    },
    {
-    "label": "Discord account connect button stuck or not working",
+    "label": "Discord connect button stuck on Connecting or not working",
     "count": 14,
     "first": "2026-03-13",
     "last": "2026-08-19",
@@ -3575,16 +3576,16 @@
     "type": "bug"
    },
    {
-    "label": "Support ticket creation fails or blocked",
-    "count": 12,
+    "label": "Support ticket creation fails or ticket bot errors",
+    "count": 13,
     "first": "2026-04-07",
-    "last": "2026-09-18",
-    "months": 5,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550326335510028319",
+    "last": "2026-10-10",
+    "months": 6,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1558408673628389497",
     "type": "bug"
    },
    {
-    "label": "Duplicate check errors or conflicting results on submission",
+    "label": "Duplicate check errors or conflicting results when submitting",
     "count": 7,
     "first": "2026-03-29",
     "last": "2026-09-16",
@@ -3602,27 +3603,27 @@
     "type": "bug"
    },
    {
-    "label": "Slow loading or long delay opening View Details",
-    "count": 2,
-    "first": "2025-12-13",
-    "last": "2025-12-13",
-    "months": 1,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1449456255583125504",
+    "label": "Login problems and accounts not recognized after login",
+    "count": 4,
+    "first": "2026-02-12",
+    "last": "2026-08-18",
+    "months": 3,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539220019123060817",
     "type": "bug"
    }
   ],
   "praise": [
    {
-    "label": "Thanks and praise for payouts received",
-    "count": 9,
+    "label": "Payouts received and appreciated (including early or fast payouts)",
+    "count": 12,
     "first": "2025-10-15",
-    "last": "2026-09-24",
-    "months": 5,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1429258097482010646",
+    "last": "2026-10-08",
+    "months": 6,
+    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1557837151570362409",
     "type": "praise"
    },
    {
-    "label": "Faster submission reviews and turnaround",
+    "label": "Review speed is fast and improved",
     "count": 6,
     "first": "2025-11-09",
     "last": "2026-08-04",
@@ -3632,56 +3633,55 @@
    },
    {
     "label": "Earnings used for purchases or big results",
-    "count": 5,
-    "first": "2026-04-01",
+    "count": 6,
+    "first": "2025-11-04",
     "last": "2026-08-20",
-    "months": 2,
-    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1540023618132770846",
+    "months": 3,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1435331090335268905",
     "type": "praise"
    },
    {
-    "label": "Responsive staff, support, and team praise",
+    "label": "General praise for the platform and team",
     "count": 4,
-    "first": "2026-03-09",
-    "last": "2026-07-17",
-    "months": 4,
-    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704",
-    "type": "praise"
-   },
-   {
-    "label": "Platform is great, easy, and recommended",
-    "count": 3,
     "first": "2025-12-16",
     "last": "2026-06-10",
-    "months": 3,
+    "months": 4,
     "url": "https://discord.com/channels/992805709978812476/992931086441123990/1514335264510709931",
     "type": "praise"
    },
    {
-    "label": "Payouts arriving early or quickly",
+    "label": "Support and staff are responsive and helpful",
+    "count": 3,
+    "first": "2026-04-21",
+    "last": "2026-07-17",
+    "months": 3,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1527705887911706704",
+    "type": "praise"
+   },
+   {
+    "label": "Verifiers approving more submissions, accurate approval interface",
     "count": 2,
-    "first": "2025-12-02",
-    "last": "2025-12-23",
-    "months": 1,
-    "url": "https://discord.com/channels/992805709978812476/992931086441123990/1452813621590626379",
+    "first": "2025-11-05",
+    "last": "2026-03-31",
+    "months": 2,
+    "url": "https://discord.com/channels/992805709978812476/992805710419197982/1488414667259773031",
     "type": "praise"
    }
   ]
  },
- "grouped_at": null,
  "tldr": {
-  "summary": "Over the last 30 days, activity fell sharply: messages dropped 60%, active members 82% and new members 94%. Casual chit-chat more than doubled to 77 messages and is now the largest theme, while payout timing, review turnaround and support-ticket talk each declined but remain the main concerns. Members asked 81 questions, down 31%, and staff answered 75% of them. 17% went unanswered, and about 27% of account questions got no reply. Median first-response wait was 53 minutes, and daytime (100 min) was much slower than overnight (25 min), so daytime coverage is worth checking. Some members still complain about the roughly 5-day review time, a lack of new projects and duplicate work, and one asked why they couldn't create a ticket.",
+  "summary": "Over the last 30 days the community was much smaller and quieter: messages fell 60% to 364, active members fell 82% to 74, and new members fell 94% to 21. Casual chit-chat roughly doubled to 77 messages and is now the largest theme, while payout timing (58), review turnaround (52) and support ticket talk (37) all declined but still make up most of the practical discussion. Members continue to ask for shorter review times, with some reporting 3-5 day waits and rejections piling up, and others want more projects because they keep getting duplicate work. Of 81 questions, 17% went unanswered, account questions had the highest unanswered rate (about 27%), and daytime median wait was 100 minutes versus 25 overnight, so the team should look at daytime support coverage and review queue speed.",
   "mood": "mixed",
-  "mood_reason": "Thanks for payouts and fixes, but review delays and task shortages persist",
+  "mood_reason": "Fewer payout complaints, but review delays and slow daytime replies persist",
   "spikes": {
-   "2022-07": "Casual chit-chat surge",
-   "2022-08": "Peak chit-chat and off-topic talk",
-   "2022-09": "Chit-chat remained elevated",
-   "2022-10": "Chit-chat tapering off",
-   "2023-04": "Largest chit-chat burst",
-   "2023-06": "Chit-chat plus earnings talk",
+   "2022-07": "Chit-chat and off-topic surge",
+   "2022-08": "Peak chit-chat and off-topic activity",
+   "2022-09": "Chit-chat and off-topic continuing",
+   "2022-10": "Chit-chat tapering, off-topic chatter",
+   "2023-04": "Large chit-chat and off-topic burst",
+   "2023-06": "Chit-chat plus earnings discussion",
    "2023-07": "Chit-chat and task rules questions",
-   "2025-09": "Uncategorized chatter and onboarding wave"
+   "2025-09": "Uncategorized chatter and new member onboarding"
   }
  }
 }
