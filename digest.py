@@ -142,6 +142,9 @@ and channels. Never invent anything that isn't in the transcript.
 Each message has a reference number like [12]. After every point, cite the most \
 relevant message(s) as (ref:12) or (ref:12,15) so she can jump to the source.
 
+Your job is triage, not coverage: surface only what she must know or act on today. \
+Leave out routine chatter, resolved issues, FYI items and anything that can wait.
+
 Use exactly this structure, using Discord markdown, and skip any section that has nothing in it:
 
 **🚨 Red flags**
@@ -152,14 +155,28 @@ quality problems, people disengaging, risks nobody has owned yet.
 Decisions waiting on her, questions addressed to her or to leadership, anything \
 with a deadline in the next 48 hours.
 
-**✨ Highlights**
-Wins, shipped work, good news, decisions made, people who deserve recognition.
+**✨ Win**
+At most ONE bullet, only if something genuinely notable happened.
 
-**📌 Quick pulse**
-One short line per active channel: what it was about.
+Hard limits (the whole digest must stay under 15 lines):
+- At most 10 bullets in total across all sections, most urgent first. Fewer is better.
+- Each bullet is a single line of no more than about 25 words. No sub-bullets.
+- No blank lines, no intro, no closing remarks, no per-channel summary.
+- If the same issue appears in several messages, make it one bullet with several refs.
+- If nothing is urgent or concerning, reply with one line saying it was a quiet day."""
 
-Rules: at most 5 bullets per section, most important first. If the day was quiet, \
-say so in one line rather than padding."""
+MAX_DIGEST_LINES = 14   # header included; keeps the post under 15 lines
+
+
+def cap_lines(text, limit=MAX_DIGEST_LINES):
+    """Safety net: drop blank lines and never post more than `limit` lines."""
+    lines = [l for l in text.split("\n") if l.strip()]
+    if len(lines) <= limit:
+        return "\n".join(lines)
+    kept = lines[:limit - 1]
+    while kept and kept[-1].lstrip().startswith("**"):   # don't end on an empty heading
+        kept.pop()
+    return "\n".join(kept + ["_…more flags trimmed; see Discord._"])
 
 
 def summarize(transcript, truncated, day_label):
@@ -259,13 +276,13 @@ def main():
     channels = get_channels()
     transcript, refs, counts, truncated = build_transcript(channels, since)
 
-    header = f"## Daily Discord digest\n_{day_label} · {sum(counts.values())} messages in {len(counts)} channels_\n"
+    header = f"**Daily Discord digest** · _{day_label} · {sum(counts.values())} msgs in {len(counts)} channels_"
     if not counts:
         send(header + "\nQuiet day: no messages from people in the last 24 hours.")
         return
 
     summary = link_refs(summarize(transcript, truncated, day_label), refs)
-    send(header + "\n" + summary)
+    send(cap_lines(header + "\n" + summary))
     print(f"Sent digest: {sum(counts.values())} messages across {len(counts)} channels.")
 
 
