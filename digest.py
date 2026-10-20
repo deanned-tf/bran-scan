@@ -139,24 +139,31 @@ based on the last 24 hours of their team's Discord server. She is busy and reads
 this on her phone first thing in the morning. Be direct and specific; name people \
 and channels. Never invent anything that isn't in the transcript.
 
-Each message has a reference number like [12]. After every point, cite the most \
-relevant message(s) as (ref:12) or (ref:12,15) so she can jump to the source.
+Each message has a reference number like [12]. Put the citation at the very END of \
+each bullet, as (ref:12) or (ref:12,15), never in the middle of a sentence.
 
 Your job is triage, not coverage: surface only what she must know or act on today. \
 Leave out routine chatter, resolved issues, FYI items and anything that can wait.
 
 Use exactly this structure, using Discord markdown, and skip any section that has nothing in it:
 
-**🚨 Red flags**
+**Red flags**
 Conflict, frustration, blockers going unanswered, missed deadlines, client or \
 quality problems, people disengaging, risks nobody has owned yet.
 
-**⏰ Urgent / needs you**
+**Urgent / needs you**
 Decisions waiting on her, questions addressed to her or to leadership, anything \
 with a deadline in the next 48 hours.
 
-**✨ Win**
+**Win**
 At most ONE bullet, only if something genuinely notable happened.
+
+Bullet style:
+- Start every bullet with ONE emoji that fits its topic (e.g. 💸 payouts, 🐛 bugs, \
+🎫 tickets, ⏳ waiting, 🙋 question for her, 🎉 win), then a space, then the text.
+- The emoji IS the bullet: no "-" or "•" in front of it.
+- No emojis anywhere else: not in headings, not mid-sentence, not at the end.
+- No arrows or symbols like ↗ or →; write plain sentences.
 
 Hard limits (the whole digest must stay under 15 lines):
 - At most 10 bullets in total across all sections, most urgent first. Fewer is better.
@@ -192,13 +199,43 @@ def summarize(transcript, truncated, day_label):
     return "".join(b.text for b in resp.content if b.type == "text").strip()
 
 
+EMOJI_RE = re.compile(
+    "[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\u2190-\u21FF\uFE0F\u200D]+")
+
+
+def tidy_line(line):
+    """Emoji only as the bullet: drop '-'/'•' before it and any emoji or arrow later in the line."""
+    if line.lstrip().startswith("**"):                     # section heading: plain text, no emoji
+        return re.sub(r"\*\*\s+", "**", re.sub(r"\s{2,}", " ", EMOJI_RE.sub("", line))).strip()
+    m = re.match(r"^(\s*)(?:[-*•]\s+)?", line)
+    indent, rest = m.group(1), line[m.end():]
+    lead = EMOJI_RE.match(rest)
+    if lead:
+        head, body = lead.group(0), rest[lead.end():]
+    else:
+        head, body = "", rest
+    body = re.sub(r"\s{2,}", " ", EMOJI_RE.sub("", body)).strip()
+    if lead:
+        return f"{indent}{head} {body}"
+    return f"{indent}- {body}" if re.match(r"^\s*[-*•]\s+", line) else f"{indent}{body}"
+
+
 def link_refs(text, refs):
-    """Turn (ref:12,15) into clickable Discord links."""
-    def repl(match):
-        nums = [int(n) for n in re.findall(r"\d+", match.group(1))]
-        links = [f"[↗]({refs[n]})" for n in nums if n in refs]
-        return " ".join(links)
-    return re.sub(r"\(ref:\s*([\d,\s]+)\)", repl, text)
+    """Gather every (ref:..) in a line into ONE link at the end of that line."""
+    out = []
+    for line in text.split("\n"):
+        nums = []
+        for grp in re.findall(r"\(ref:\s*([\d,\s]+)\)", line):
+            nums += [int(n) for n in re.findall(r"\d+", grp) if int(n) in refs]
+        line = re.sub(r"\s*\(ref:\s*[\d,\s]+\)", "", line)
+        line = tidy_line(line).rstrip(" .,;") + ("." if nums and not line.rstrip().endswith(("?", "!", ".")) else "")
+        nums = list(dict.fromkeys(nums))
+        if nums:
+            line += f" [view]({refs[nums[0]]})"
+            if len(nums) > 1:
+                line += f" (+{len(nums) - 1} more)"
+        out.append(line)
+    return "\n".join(out)
 
 
 # ---------- Send it ----------
