@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-10-21T22:36:55+00:00",
- "data_through": "Oct 22, 2026",
+ "generated_at": "2026-10-22T22:35:18+00:00",
+ "data_through": "Oct 23, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41329,
+ "total_messages": 41334,
  "themes_list": [
   {
    "id": "T1",
@@ -84,20 +84,20 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 318,
-     "change": -32
+     "value": 319,
+     "change": -29
     },
     "active_members": {
-     "value": 65,
-     "change": -31
-    },
-    "new_members": {
-     "value": 19,
+     "value": 64,
      "change": -30
     },
+    "new_members": {
+     "value": 17,
+     "change": -39
+    },
     "questions": {
-     "value": 92,
-     "change": 2
+     "value": 91,
+     "change": -1
     }
    },
    "themes": [
@@ -105,11 +105,19 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 88,
+     "count": 90,
      "before": 101,
-     "change": -13,
+     "change": -11,
      "trend": "steady",
      "quotes": [
+      {
+       "text": "just sent the processing req! timeline is still by EOW 🚀",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-10-22",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1562866615609991250"
+      },
       {
        "text": "When will the payout current batch be processed? <@243459342215544869> <@1434472667276251259>",
        "who": "Cristine",
@@ -125,14 +133,6 @@
        "channel": "💬・general-chat",
        "date": "2026-10-18",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1561276209382293595"
-      },
-      {
-       "text": "Payout received thank <@1434472667276251259> 🤩",
-       "who": "Daxxje",
-       "kind": "member",
-       "channel": "💸・proofs",
-       "date": "2026-09-24",
-       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
       }
      ]
     },
@@ -141,8 +141,8 @@
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
      "count": 56,
-     "before": 56,
-     "change": 0,
+     "before": 57,
+     "change": -2,
      "trend": "steady",
      "quotes": []
     },
@@ -212,9 +212,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 21,
-     "before": 56,
-     "change": -62,
+     "count": 18,
+     "before": 59,
+     "change": -69,
      "trend": "fading",
      "quotes": [
       {
@@ -441,9 +441,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 6,
+     "count": 8,
      "before": 31,
-     "change": -81,
+     "change": -74,
      "trend": "fading",
      "quotes": []
     },
@@ -521,7 +521,7 @@
     }
    ],
    "support": {
-    "questions": 92,
+    "questions": 91,
     "by_type": {
      "faq": {
       "count": 52,
@@ -529,9 +529,9 @@
       "unanswered": 6
      },
      "account": {
-      "count": 36,
-      "share": 39,
-      "unanswered": 19
+      "count": 35,
+      "share": 38,
+      "unanswered": 17
      },
      "judgment": {
       "count": 4,
@@ -542,11 +542,11 @@
     "answered_by": {
      "staff": {
       "count": 79,
-      "share": 86
+      "share": 87
      },
      "unanswered": {
-      "count": 10,
-      "share": 11
+      "count": 9,
+      "share": 10
      },
      "community": {
       "count": 3,
@@ -562,20 +562,20 @@
   "90d": {
    "pulse": {
     "messages": {
-     "value": 1831,
-     "change": -10
+     "value": 1827,
+     "change": -8
     },
     "active_members": {
-     "value": 738,
-     "change": -20
+     "value": 734,
+     "change": -19
     },
     "new_members": {
-     "value": 651,
-     "change": -24
+     "value": 648,
+     "change": -23
     },
     "questions": {
-     "value": 279,
-     "change": 16
+     "value": 280,
+     "change": 19
     }
    },
    "themes": [
@@ -583,9 +583,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 701,
-     "before": 1021,
-     "change": -31,
+     "count": 703,
+     "before": 998,
+     "change": -30,
      "trend": "fading",
      "quotes": []
     },
@@ -594,10 +594,18 @@
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
      "count": 227,
-     "before": 205,
-     "change": 11,
+     "before": 207,
+     "change": 10,
      "trend": "steady",
      "quotes": [
+      {
+       "text": "just sent the processing req! timeline is still by EOW 🚀",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-10-22",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1562866615609991250"
+      },
       {
        "text": "When will the payout current batch be processed? <@243459342215544869> <@1434472667276251259>",
        "who": "Cristine",
@@ -613,14 +621,6 @@
        "channel": "💬・general-chat",
        "date": "2026-10-18",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1561276209382293595"
-      },
-      {
-       "text": "Payout received thank <@1434472667276251259> 🤩",
-       "who": "Daxxje",
-       "kind": "member",
-       "channel": "💸・proofs",
-       "date": "2026-09-24",
-       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
       }
      ]
     },
@@ -629,8 +629,8 @@
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
      "count": 153,
-     "before": 83,
-     "change": 84,
+     "before": 68,
+     "change": 125,
      "trend": "rising",
      "quotes": [
       {
@@ -663,9 +663,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 140,
-     "before": 176,
-     "change": -20,
+     "count": 141,
+     "before": 175,
+     "change": -19,
      "trend": "steady",
      "quotes": []
     },
@@ -674,8 +674,8 @@
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
      "count": 118,
-     "before": 112,
-     "change": 5,
+     "before": 110,
+     "change": 7,
      "trend": "steady",
      "quotes": [
       {
@@ -790,8 +790,8 @@
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
      "count": 52,
-     "before": 113,
-     "change": -54,
+     "before": 106,
+     "change": -51,
      "trend": "fading",
      "quotes": [
       {
@@ -860,8 +860,8 @@
      "name": "Task and project rules and how to submit",
      "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
      "count": 49,
-     "before": 47,
-     "change": 4,
+     "before": 45,
+     "change": 9,
      "trend": "steady",
      "quotes": [
       {
@@ -894,10 +894,10 @@
      "id": "T9",
      "name": "Giveaways, events and surveys",
      "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
-     "count": 47,
-     "before": 31,
-     "change": 52,
-     "trend": "rising",
+     "count": 43,
+     "before": 35,
+     "change": 23,
+     "trend": "steady",
      "quotes": [
       {
        "text": "First person to draw a potato and send it here gets 100 🥔",
@@ -999,10 +999,10 @@
     }
    ],
    "support": {
-    "questions": 279,
+    "questions": 280,
     "by_type": {
      "faq": {
-      "count": 189,
+      "count": 190,
       "share": 68,
       "unanswered": 13
      },
@@ -1023,7 +1023,7 @@
       "share": 18
      },
      "staff": {
-      "count": 204,
+      "count": 205,
       "share": 73
      },
      "community": {
@@ -1032,7 +1032,7 @@
      }
     },
     "median_wait_min": 53,
-    "median_wait_day_min": 69,
+    "median_wait_day_min": 71,
     "median_wait_overnight_min": 37,
     "overnight_share": 35
    }
@@ -1040,20 +1040,20 @@
   "1y": {
    "pulse": {
     "messages": {
-     "value": 9906,
-     "change": 233
+     "value": 9893,
+     "change": 230
     },
     "active_members": {
-     "value": 2554,
-     "change": 443
+     "value": 2551,
+     "change": 440
     },
     "new_members": {
-     "value": 2492,
-     "change": 444
+     "value": 2490,
+     "change": 441
     },
     "questions": {
-     "value": 1326,
-     "change": 303
+     "value": 1325,
+     "change": 300
     }
    },
    "themes": [
@@ -1061,9 +1061,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 3304,
-     "before": 884,
-     "change": 274,
+     "count": 3298,
+     "before": 892,
+     "change": 270,
      "trend": "rising",
      "quotes": []
     },
@@ -1071,7 +1071,7 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 1274,
+     "count": 1275,
      "before": 558,
      "change": 128,
      "trend": "rising",
@@ -1081,11 +1081,19 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 1007,
-     "before": 87,
-     "change": 1057,
+     "count": 1008,
+     "before": 88,
+     "change": 1045,
      "trend": "rising",
      "quotes": [
+      {
+       "text": "just sent the processing req! timeline is still by EOW 🚀",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-10-22",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1562866615609991250"
+      },
       {
        "text": "When will the payout current batch be processed? <@243459342215544869> <@1434472667276251259>",
        "who": "Cristine",
@@ -1101,14 +1109,6 @@
        "channel": "💬・general-chat",
        "date": "2026-10-18",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1561276209382293595"
-      },
-      {
-       "text": "Payout received thank <@1434472667276251259> 🤩",
-       "who": "Daxxje",
-       "kind": "member",
-       "channel": "💸・proofs",
-       "date": "2026-09-24",
-       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
       }
      ]
     },
@@ -1116,9 +1116,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 873,
-     "before": 346,
-     "change": 152,
+     "count": 871,
+     "before": 348,
+     "change": 150,
      "trend": "rising",
      "quotes": [
       {
@@ -1178,9 +1178,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 451,
-     "before": 132,
-     "change": 242,
+     "count": 450,
+     "before": 133,
+     "change": 238,
      "trend": "rising",
      "quotes": [
       {
@@ -1380,9 +1380,9 @@
      "id": "T7",
      "name": "Payout methods, credits value and rewards",
      "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
-     "count": 209,
-     "before": 151,
-     "change": 38,
+     "count": 205,
+     "before": 155,
+     "change": 32,
      "trend": "rising",
      "quotes": [
       {
@@ -1442,9 +1442,9 @@
      "id": "T13",
      "name": "Scams, spam and trust concerns",
      "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
-     "count": 91,
-     "before": 49,
-     "change": 86,
+     "count": 89,
+     "before": 51,
+     "change": 75,
      "trend": "rising",
      "quotes": [
       {
@@ -1485,7 +1485,7 @@
     }
    ],
    "support": {
-    "questions": 1326,
+    "questions": 1325,
     "by_type": {
      "faq": {
       "count": 996,
@@ -1493,7 +1493,7 @@
       "unanswered": 19
      },
      "account": {
-      "count": 273,
+      "count": 272,
       "share": 21,
       "unanswered": 25
      },
@@ -1504,10 +1504,6 @@
      }
     },
     "answered_by": {
-     "community": {
-      "count": 229,
-      "share": 17
-     },
      "staff": {
       "count": 823,
       "share": 62
@@ -1515,6 +1511,10 @@
      "unanswered": {
       "count": 274,
       "share": 21
+     },
+     "community": {
+      "count": 228,
+      "share": 17
      }
     },
     "median_wait_min": 24,
@@ -1526,7 +1526,7 @@
   "all": {
    "pulse": {
     "messages": {
-     "value": 41329,
+     "value": 41334,
      "change": 100
     },
     "active_members": {
@@ -1538,7 +1538,7 @@
      "change": 100
     },
     "questions": {
-     "value": 2217,
+     "value": 2218,
      "change": 100
     }
    },
@@ -1547,7 +1547,7 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 20653,
+     "count": 20654,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1557,7 +1557,7 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 5509,
+     "count": 5511,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1647,11 +1647,19 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 1156,
+     "count": 1158,
      "before": 0,
      "change": 100,
      "trend": "rising",
      "quotes": [
+      {
+       "text": "just sent the processing req! timeline is still by EOW 🚀",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-10-22",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1562866615609991250"
+      },
       {
        "text": "When will the payout current batch be processed? <@243459342215544869> <@1434472667276251259>",
        "who": "Cristine",
@@ -1667,14 +1675,6 @@
        "channel": "💬・general-chat",
        "date": "2026-10-18",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1561276209382293595"
-      },
-      {
-       "text": "Payout received thank <@1434472667276251259> 🤩",
-       "who": "Daxxje",
-       "kind": "member",
-       "channel": "💸・proofs",
-       "date": "2026-09-24",
-       "url": "https://discord.com/channels/992805709978812476/992931086441123990/1552686019755909150"
       }
      ]
     },
@@ -1979,10 +1979,10 @@
     }
    ],
    "support": {
-    "questions": 2217,
+    "questions": 2218,
     "by_type": {
      "faq": {
-      "count": 1758,
+      "count": 1759,
       "share": 79,
       "unanswered": 20
      },
@@ -1999,7 +1999,7 @@
     },
     "answered_by": {
      "staff": {
-      "count": 1238,
+      "count": 1239,
       "share": 56
      },
      "unanswered": {
@@ -2818,14 +2818,14 @@
   },
   {
    "month": "2026-10",
-   "messages": 217,
-   "active_members": 48,
+   "messages": 222,
+   "active_members": 49,
    "themes": {
-    "T1": 32,
+    "T1": 33,
     "T2": 5,
     "T3": 21,
     "T4": 12,
-    "T6": 76,
+    "T6": 78,
     "T7": 8,
     "T8": 9,
     "T9": 2,
@@ -2833,7 +2833,7 @@
     "T11": 11,
     "T12": 26,
     "T13": 7,
-    "T15": 2
+    "T15": 4
    }
   }
  ],
@@ -2901,11 +2901,11 @@
    37,
    42,
    53,
-   74,
-   68
+   75,
+   70
   ],
   [
-   61,
+   63,
    13,
    20,
    30,
@@ -2922,18 +2922,18 @@
    64,
    35,
    13,
-   13,
-   21,
+   12,
+   17,
+   19,
+   25,
    22,
-   27,
-   29,
-   43,
-   57,
-   82,
-   83
+   32,
+   53,
+   81,
+   67
   ],
   [
-   77,
+   76,
    24,
    29,
    64,
@@ -2950,10 +2950,10 @@
  "product_90d": [
   {
    "area": "Payouts",
-   "mentions": 223,
+   "mentions": 222,
    "negative": 13,
-   "positive": 34,
-   "neutral": 53
+   "positive": 33,
+   "neutral": 54
   },
   {
    "area": "Submission review",
@@ -2987,10 +2987,10 @@
  "product_1y": [
   {
    "area": "Payouts",
-   "mentions": 994,
-   "negative": 16,
+   "mentions": 990,
+   "negative": 15,
    "positive": 21,
-   "neutral": 63
+   "neutral": 64
   },
   {
    "area": "Submission review",
@@ -3236,10 +3236,10 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 288,
-   "change": -27,
+   "messages": 289,
+   "change": -24,
    "top_theme": "T6",
-   "unanswered": 7
+   "unanswered": 5
   },
   {
    "channel": "💸・proofs",
@@ -3256,20 +3256,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
-   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "📫・feedback > 💬What should we explain better?",
    "messages": 0,
    "change": null,
@@ -3277,9 +3263,16 @@
    "unanswered": null
   },
   {
-   "channel": "📫・feedback > Monthly Check-In Survey",
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎉・events",
+   "messages": 0,
+   "change": -100,
    "top_theme": null,
    "unanswered": null
   },
@@ -3291,9 +3284,9 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
    "messages": 0,
-   "change": -100,
+   "change": null,
    "top_theme": null,
    "unanswered": null
   }
@@ -3625,18 +3618,18 @@
  },
  "grouped_at": "2026-10-19T22:36:18+00:00",
  "tldr": {
-  "summary": "Activity fell about 32% to 318 messages, with active members down 31% to 65 and new members down 30% to 19, though questions held steady at 92. Payout timing and delays remained the main topic (88 messages, down from 101), alongside complaints that the 5-to-7-day review window is causing mass rejections and hurting approval rates. Requests for more projects and announcements rose, as did scam and spam concerns (11 messages, up from none). The team should look at account-related questions, where 19 of 36 went unanswered, and at daytime response times (median 181 min versus 65 overnight), and should also consider the review window and a user's report that they can't create a ticket.",
+  "summary": "Activity fell over the last 30 days: 319 messages (down 29%), 64 active members (down 30%) and 17 new members (down 39%), while questions held flat at 91. Payout timing remained the main topic with 90 messages, and review turnaround and rejections came up repeatedly, with members complaining that 5-7 day reviews are causing mass rejections. Support-ticket talk dropped sharply (18 vs 59), but one member said they could not create a ticket, and 17 of 35 account questions went unanswered, with a median wait of 148 minutes (longer by day than overnight). The team should check that ticket creation works, cover unanswered account questions, respond on the review window, and watch the new scam and spam mentions (11 vs 0).",
   "mood": "frustrated",
-  "mood_reason": "Payout delays and 5-day review rejections dominate complaints",
+  "mood_reason": "Payout delays and slow reviews dominate; rejections blamed on review window",
   "spikes": {
-   "2022-07": "Chit-chat surge, early growth",
-   "2022-08": "Peak casual chat activity",
-   "2022-09": "Casual chat tapering off",
-   "2022-10": "Smaller chit-chat and off-topic wave",
-   "2023-04": "Massive greetings and casual chat burst",
-   "2023-06": "Casual chat and earnings talk",
-   "2023-07": "Task rules and submission questions",
-   "2025-09": "New member influx, onboarding"
+   "2022-07": "Early community chatter surge",
+   "2022-08": "Peak casual and off-topic chat",
+   "2022-09": "Chatter tapering after August peak",
+   "2022-10": "Smaller lingering social activity",
+   "2023-04": "Largest chit-chat burst, likely event",
+   "2023-06": "Off-topic chat and earnings talk",
+   "2023-07": "Chatter plus task rules questions",
+   "2025-09": "Uncategorized chatter and new member welcomes"
   }
  }
 }
