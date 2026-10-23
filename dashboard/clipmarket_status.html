@@ -1,0 +1,220 @@
+<title>ClipMarket Server Status</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: status sheet read top-down: four headline counts, two 14-day strips, then the two people tables side by side. */
+:root {
+  --ground: #EEF1F4; --panel: #FFFFFF; --ink: #121821; --ink-2: #48525F; --ink-3: #6C7684;
+  --rule: #DCE1E7; --wash: #F4F6F8;
+  --accent: #0F6E8C; --accent-soft: #DDEFF4; --accent-2: #B5502A;
+  --up: #1E7A4F; --down: #B23A2E;
+  --display: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
+  --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
+  --up: #5CC58F; --down: #EE7D70; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
+  --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
+  --up: #5CC58F; --down: #EE7D70; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 var(--body); }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
+h1 { font: 700 clamp(24px, 4vw, 32px)/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.eyebrow { font: 600 12px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+.stamp { font: 400 13px/1.4 var(--mono); color: var(--ink-3); margin: 0; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule);
+  border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.kpi { background: var(--panel); padding: 18px 20px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.kpi .label { font: 600 12px/1.3 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.kpi .value { font: 600 34px/1 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.kpi .sub { font-size: 13px; color: var(--ink-2); }
+.delta { font: 500 12px/1 var(--mono); padding: 3px 6px; border-radius: 4px; white-space: nowrap; }
+.delta.down { color: var(--down); background: color-mix(in srgb, var(--down) 12%, transparent); }
+.delta.up { color: var(--up); background: color-mix(in srgb, var(--up) 12%, transparent); }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px 16px; min-width: 0; display: grid; gap: 12px; align-content: start; }
+.panel h2 { font: 600 17px/1.25 var(--display); margin: 0; }
+.panel .note { font-size: 13px; color: var(--ink-3); margin: 0; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font: 400 10px var(--mono); fill: var(--ink-3); }
+.chart .val { fill: var(--ink-2); font-weight: 500; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { font: 600 11px/1.2 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
+  text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+td { padding: 7px 8px; border-bottom: 1px solid var(--rule); font-size: 14px; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th.n, td.n { text-align: right; }
+td.rank { font: 400 12px var(--mono); color: var(--ink-3); width: 1%; }
+td.name { font-weight: 600; max-width: 180px; overflow: hidden; text-overflow: ellipsis; }
+td.muted, .muted { color: var(--ink-3); }
+.track { display: inline-block; width: 48px; margin-left: 8px; text-align: left; vertical-align: middle; line-height: 0; }
+.bar { display: inline-block; height: 6px; border-radius: 3px; background: var(--accent); opacity: 0.85; }
+.pill { font: 600 11px/1 var(--body); padding: 4px 7px; border-radius: 999px; letter-spacing: 0.02em; }
+.pill.team { background: var(--accent-soft); color: var(--accent); }
+.pill.rev { background: color-mix(in srgb, var(--accent-2) 14%, transparent); color: var(--accent-2); }
+.pill.quiet { background: var(--wash); color: var(--ink-3); }
+footer { font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
+footer p { margin: 0; max-width: 90ch; }
+@media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid2 { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .kpi .value { font-size: 28px; } .kpi { padding: 14px; } .panel { padding: 14px; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Bran-Scan · Discord</p>
+      <h1>ClipMarket server status</h1>
+    </div>
+    <p class="stamp" id="stamp"></p>
+  </header>
+
+  <section class="kpis" aria-label="Headline counts">
+    <div class="kpi"><span class="label">Total members</span><span class="value" id="k-total"></span><span class="sub" id="k-total-sub"></span></div>
+    <div class="kpi"><span class="label">New members, last 14 days</span><span class="value" id="k-new"></span><span class="sub" id="k-new-sub"></span></div>
+    <div class="kpi"><span class="label">Members who posted, 30 days</span><span class="value" id="k-active"></span><span class="sub" id="k-active-sub"></span></div>
+    <div class="kpi"><span class="label">Messages, 30 days</span><span class="value" id="k-msgs"></span><span class="sub" id="k-msgs-sub"></span></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel"><h2>New members per day</h2><div class="chart" id="c-joins"></div><p class="note" id="c-joins-note"></p></div>
+    <div class="panel"><h2>Messages per day</h2><div class="chart" id="c-msgs"></div><p class="note">From members, the team and reviewers. Bots are left out.</p></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>Most active members</h2>
+      <p class="note">Ranked by messages in the last 30 days. Excludes the team and reviewers.</p>
+      <div class="tablewrap"><table id="t-members"><thead><tr><th>#</th><th>Member</th><th class="n">30 days</th><th class="n">14 days</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="panel">
+      <h2>Team and reviewers</h2>
+      <p class="note">Everyone with the Clipmarket Team or Reviewer role, ranked by messages in the last 30 days.</p>
+      <div class="tablewrap"><table id="t-team"><thead><tr><th>Name</th><th>Role</th><th class="n">30 days</th><th class="n">14 days</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Counts come straight from Discord, with no AI involved. Messages cover every channel and thread Bran-Scan can read; about 15 private spaces, mostly closed tickets, aren't included. Total members excludes bots.</p>
+    <p id="f-online"></p>
+  </footer>
+</div>
+
+<script id="stats" type="application/json">__STATS__</script>
+<script>
+(function () {
+  var d = JSON.parse(document.getElementById('stats').textContent);
+  var fmt = function (n) { return n.toLocaleString('en-US'); };
+  var $ = function (id) { return document.getElementById(id); };
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var short = function (iso) { var p = iso.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]); };
+
+  var gen = new Date(d.generated_at);
+  var manila = new Date(gen.getTime() + 8 * 3600 * 1000);
+  var hh = manila.getUTCHours(), mm = String(manila.getUTCMinutes()).padStart(2, '0');
+  var ampm = hh >= 12 ? 'PM' : 'AM'; hh = hh % 12 || 12;
+  $('stamp').textContent = 'Snapshot ' + MON[manila.getUTCMonth()] + ' ' + manila.getUTCDate() + ', ' + manila.getUTCFullYear() + ', ' + hh + ':' + mm + ' ' + ampm + ' Manila';
+
+  $('k-total').textContent = fmt(d.members_total);
+  $('k-total-sub').textContent = fmt(d.online_now) + ' online at snapshot';
+  $('k-new').textContent = fmt(d.new_members_14d);
+  var prev = d.new_members_prev_14d, pct = prev ? Math.round((d.new_members_14d - prev) / prev * 100) : 0;
+  var sub = $('k-new-sub');
+  var chip = document.createElement('span');
+  chip.className = 'delta ' + (pct < 0 ? 'down' : 'up');
+  chip.textContent = (pct > 0 ? '+' : '') + pct + '%';
+  sub.appendChild(chip);
+  sub.appendChild(document.createTextNode(' vs ' + fmt(prev) + ' the 14 days before'));
+  $('k-active').textContent = fmt(d.active_members_30d);
+  $('k-active-sub').textContent = Math.round(d.active_members_30d / d.members_total * 100) + '% of members · ' + fmt(d.active_members_14d) + ' in the last 14 days';
+  $('k-msgs').textContent = fmt(d.messages_30d);
+  $('k-msgs-sub').textContent = 'About ' + fmt(Math.round(d.messages_30d / 30)) + ' a day';
+
+  var avg = Math.round(d.joins_by_day.slice(0, -1).reduce(function (s, x) { return s + x.joins; }, 0) / (d.joins_by_day.length - 1));
+  $('c-joins-note').textContent = 'About ' + avg + ' a day. The last bar is today so far.';
+  $('f-online').textContent = 'Discord reports ' + fmt(d.members_reported_by_discord) + ' members including bots.';
+
+  function niceMax(v) {
+    var steps = [10, 20, 25, 40, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];
+    for (var i = 0; i < steps.length; i++) if (steps[i] >= v) return steps[i];
+    return Math.ceil(v / 1000) * 1000;
+  }
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function bars(target, rows, key) {
+    var W = 520, H = 200, L = 36, R = 8, T = 18, B = 26;
+    var max = niceMax(Math.max.apply(null, rows.map(function (r) { return r[key]; })));
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': target.previousElementSibling.textContent });
+    var y = function (v) { return T + (H - T - B) * (1 - v / max); };
+    for (var i = 0; i <= 4; i++) {
+      var v = max * i / 4, yy = y(v);
+      svg.appendChild(el('line', { x1: L, x2: W - R, y1: yy, y2: yy, stroke: 'var(--rule)', 'stroke-width': 1 }));
+      svg.appendChild(el('text', { x: L - 6, y: yy + 3, 'text-anchor': 'end' }, fmt(v)));
+    }
+    var n = rows.length, slot = (W - L - R) / n, bw = slot * 0.62;
+    var peak = rows.reduce(function (a, r, i) { return r[key] > rows[a][key] ? i : a; }, 0);
+    rows.forEach(function (r, i) {
+      var x = L + i * slot + (slot - bw) / 2, last = i === n - 1;
+      svg.appendChild(el('rect', { x: x, y: y(r[key]), width: bw, height: Math.max(0, y(0) - y(r[key])), rx: 2,
+        fill: 'var(--accent)', 'fill-opacity': last ? 0.35 : 0.85 }));
+      if (i === peak || last) svg.appendChild(el('text', { x: x + bw / 2, y: y(r[key]) - 5, 'text-anchor': 'middle', class: 'val' }, fmt(r[key])));
+      if (i % 2 === 1 || last) svg.appendChild(el('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, last ? 'Today' : short(r.day)));
+    });
+    target.appendChild(svg);
+  }
+  bars($('c-joins'), d.joins_by_day, 'joins');
+  bars($('c-msgs'), d.messages_by_day, 'messages');
+
+  function td(text, cls) { var c = document.createElement('td'); if (cls) c.className = cls; if (text != null) c.textContent = text; return c; }
+  function lastActive(s) { return s ? short(s) : '—'; }
+
+  var top = d.top_members, maxM = top.length ? top[0].msgs_30d : 1, tb = document.querySelector('#t-members tbody');
+  top.forEach(function (r, i) {
+    var tr = document.createElement('tr');
+    tr.appendChild(td(String(i + 1), 'rank'));
+    var nm = td(r.name, 'name'); nm.title = r.name; tr.appendChild(nm);
+    var c = td(fmt(r.msgs_30d), 'n');
+    var b = document.createElement('span'); b.className = 'bar'; b.style.width = Math.max(4, Math.round(48 * r.msgs_30d / maxM)) + 'px';
+    var tk = document.createElement('span'); tk.className = 'track'; tk.appendChild(b);
+    c.appendChild(tk); tr.appendChild(c);
+    tr.appendChild(td(fmt(r.msgs_14d), 'n'));
+    tr.appendChild(td(lastActive(r.last_active), 'muted'));
+    tb.appendChild(tr);
+  });
+
+  var tt = document.querySelector('#t-team tbody');
+  d.team.forEach(function (r) {
+    var tr = document.createElement('tr');
+    var nm = td(r.name, 'name'); nm.title = r.name; tr.appendChild(nm);
+    var rc = td(null), p = document.createElement('span');
+    p.className = 'pill ' + (r.kind === 'staff' ? 'team' : 'rev'); p.textContent = r.kind === 'staff' ? 'Team' : 'Reviewer';
+    rc.appendChild(p); tr.appendChild(rc);
+    if (r.msgs_30d === 0) {
+      var q = td(null, 'n'); q.colSpan = 2; var s = document.createElement('span'); s.className = 'pill quiet'; s.textContent = 'No messages';
+      q.appendChild(s); tr.appendChild(q);
+    } else {
+      tr.appendChild(td(fmt(r.msgs_30d), 'n'));
+      tr.appendChild(td(fmt(r.msgs_14d), 'n'));
+    }
+    tr.appendChild(td(lastActive(r.last_active), 'muted'));
+    tt.appendChild(tr);
+  });
+})();
+</script>
