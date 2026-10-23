@@ -30,6 +30,7 @@ SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "").strip()  # and/or a 
 # Optional
 CHANNEL_IDS = [c.strip() for c in os.environ.get("CHANNEL_IDS", "").split(",") if c.strip()]
 EXCLUDE_CHANNEL_IDS = {c.strip() for c in os.environ.get("EXCLUDE_CHANNEL_IDS", "").split(",") if c.strip()}
+DIGEST_LABEL = os.environ.get("DIGEST_LABEL", "").strip() or "Daily Discord digest"
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "24"))
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 LOCAL_TZ_OFFSET = float(os.environ.get("LOCAL_TZ_OFFSET_HOURS", "8"))  # Manila = +8
@@ -313,7 +314,7 @@ def main():
     channels = get_channels()
     transcript, refs, counts, truncated = build_transcript(channels, since)
 
-    header = f"**Daily Discord digest** · _{day_label} · {sum(counts.values())} msgs in {len(counts)} channels_"
+    header = f"**{DIGEST_LABEL}** · _{day_label} · {sum(counts.values())} msgs in {len(counts)} channels_"
     if not counts:
         send(header + "\nQuiet day: no messages from people in the last 24 hours.")
         return
