@@ -27,10 +27,11 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m community.server_stats
+      - run: python -m community.build_cm_status data/clipmarket/site_embed.html --full
       - name: Save to the repo
         run: |
           git config user.name "bran-scan"
           git config user.email "bran-scan@users.noreply.github.com"
-          git add data/clipmarket/server_stats.json
+          git add data/clipmarket/server_stats.json data/clipmarket/site_embed.html
           git commit -m "ClipMarket server status $(date -u +%Y-%m-%d)" || echo "No changes"
           git pull --rebase origin main && git push
