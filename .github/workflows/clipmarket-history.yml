@@ -34,6 +34,8 @@ jobs:
       DATA_DIR: data/clipmarket
       STAFF_ROLES: "Clipmarket Team,🔒"
       MOD_ROLES: "Reviewer,Server Moderator,Helper"
+      COMMUNITY_NAME: ClipMarket
+      COMMUNITY_DESC: "ClipMarket is a platform where clippers post short clips of TV and movie pilots for paid campaigns; the ClipMarket team and reviewers run it"
       BATCH_ID: ${{ inputs.batch_id }}
     steps:
       - uses: actions/checkout@v4

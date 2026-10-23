@@ -12,6 +12,7 @@ from datetime import datetime, timedelta, timezone
 
 from community.discord_api import Discord, author_kind
 from community.run import fetch
+from community import health
 
 MANILA = timezone(timedelta(hours=8))
 WINDOW_DAYS = 30
@@ -110,6 +111,8 @@ def main():
         "team": [row(a) for a in team_ids],
         "member_list_readable": members_ok,
     }
+    out["health"] = health.compute(per_channel, roles, lambda m: author_kind(m, roles, staff_names), members,
+                                   dc.guild_id, now, os.environ.get("DATA_DIR", "data"))
     d = os.environ.get("DATA_DIR", "data")
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, "server_stats.json"), "w") as f:
