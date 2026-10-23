@@ -1,0 +1,829 @@
+{
+ "members_readable": true,
+ "roles": [
+  {
+   "name": "🔒",
+   "members": 10,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "502861476844011520",
+     "username": "seekgg"
+    },
+    {
+     "id": "536991182035746816",
+     "username": "Wick"
+    },
+    {
+     "id": "557628352828014614",
+     "username": "Ticket Tool"
+    },
+    {
+     "id": "678344927997853742",
+     "username": "Sapphire"
+    },
+    {
+     "id": "749296756847804456",
+     "username": "dynamicskies"
+    },
+    {
+     "id": "788815391211913227",
+     "username": "pavanpandya"
+    },
+    {
+     "id": "873934253468024852",
+     "username": "Invite Management"
+    },
+    {
+     "id": "1007618244183597066",
+     "username": "Mava"
+    },
+    {
+     "id": "1434472667276251259",
+     "username": "seeksenshi"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    }
+   ]
+  },
+  {
+   "name": "Bot Perms",
+   "members": 2,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "530082442967646230",
+     "username": "Giveaway Boat"
+    },
+    {
+     "id": "700508404904624238",
+     "username": "Woof"
+    }
+   ]
+  },
+  {
+   "name": "Clipmarket Team",
+   "members": 6,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "502861476844011520",
+     "username": "seekgg"
+    },
+    {
+     "id": "749296756847804456",
+     "username": "dynamicskies"
+    },
+    {
+     "id": "788815391211913227",
+     "username": "pavanpandya"
+    },
+    {
+     "id": "822454408477671474",
+     "username": "deanned"
+    },
+    {
+     "id": "1434472667276251259",
+     "username": "seeksenshi"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    }
+   ]
+  },
+  {
+   "name": "Server Moderator",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "——————————",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Helper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "——————————",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Master Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Elite Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Diamond Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Platinum Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Gold Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Silver Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Bronze Clipper",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Newbie",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "——————————",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "VIP",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Member",
+   "members": 2898,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Member copy",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Event Pings",
+   "members": 1242,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "News Pings",
+   "members": 1096,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "NA",
+   "members": 436,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "SA",
+   "members": 253,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "EU",
+   "members": 356,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "OCEANIA",
+   "members": 133,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "ASIA",
+   "members": 1157,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "AFRICA",
+   "members": 297,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "——————————",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "BOTS",
+   "members": 7,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "530082442967646230",
+     "username": "Giveaway Boat"
+    },
+    {
+     "id": "536991182035746816",
+     "username": "Wick"
+    },
+    {
+     "id": "557628352828014614",
+     "username": "Ticket Tool"
+    },
+    {
+     "id": "678344927997853742",
+     "username": "Sapphire"
+    },
+    {
+     "id": "700508404904624238",
+     "username": "Woof"
+    },
+    {
+     "id": "873934253468024852",
+     "username": "Invite Management"
+    },
+    {
+     "id": "1007618244183597066",
+     "username": "Mava"
+    }
+   ]
+  },
+  {
+   "name": "new role",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "new role",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Wick",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "536991182035746816",
+     "username": "Wick"
+    }
+   ]
+  },
+  {
+   "name": "Sapphire",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "678344927997853742",
+     "username": "Sapphire"
+    }
+   ]
+  },
+  {
+   "name": "Ticket Tool",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "557628352828014614",
+     "username": "Ticket Tool"
+    }
+   ]
+  },
+  {
+   "name": "Invite Management",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "873934253468024852",
+     "username": "Invite Management"
+    }
+   ]
+  },
+  {
+   "name": "Server Booster",
+   "members": 4,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "502861476844011520",
+     "username": "seekgg"
+    },
+    {
+     "id": "749296756847804456",
+     "username": "dynamicskies"
+    },
+    {
+     "id": "1443200767426170900",
+     "username": "67synexx"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    }
+   ]
+  },
+  {
+   "name": "Reviewer",
+   "members": 5,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "243459342215544869",
+     "username": "propofeel"
+    },
+    {
+     "id": "724784798958092379",
+     "username": "frank257."
+    },
+    {
+     "id": "869505401756975125",
+     "username": "sikelstix"
+    },
+    {
+     "id": "894220265637167205",
+     "username": "potatochipxx"
+    },
+    {
+     "id": "1146238730189951046",
+     "username": "agrona1"
+    }
+   ]
+  },
+  {
+   "name": "Mava",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "1007618244183597066",
+     "username": "Mava"
+    }
+   ]
+  },
+  {
+   "name": "Member 2",
+   "members": 9,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "502321548116623361",
+     "username": "sumitbarjatiya"
+    },
+    {
+     "id": "864160337828642826",
+     "username": "wholelottanothing"
+    },
+    {
+     "id": "879900028561408001",
+     "username": "acidr0t."
+    },
+    {
+     "id": "1043592902590337225",
+     "username": "damianwtf"
+    },
+    {
+     "id": "1279490398120837251",
+     "username": "donotdisturb_1."
+    },
+    {
+     "id": "1283984624690794526",
+     "username": "movieeeeeeees_43060"
+    },
+    {
+     "id": "1450158708754485439",
+     "username": "auraaziz"
+    },
+    {
+     "id": "1462940817944613046",
+     "username": "goodboy_68677"
+    },
+    {
+     "id": "1541522262773989501",
+     "username": "jonab0345"
+    }
+   ]
+  },
+  {
+   "name": "Legend // Lvl 50",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Elite // Lvl 40",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Trending // Lvl 30",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Viral // Lvl 20",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Editor // Lvl 15",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  },
+  {
+   "name": "Cutter // Lvl 10",
+   "members": 3,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "748768959943147540",
+     "username": "zxccvbn_5"
+    },
+    {
+     "id": "1496066671180517491",
+     "username": "timado8902"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    }
+   ]
+  },
+  {
+   "name": "Clipper // Lvl 5",
+   "members": 14,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "243459342215544869",
+     "username": "propofeel"
+    },
+    {
+     "id": "286431166066720779",
+     "username": "doladel"
+    },
+    {
+     "id": "423074595961307136",
+     "username": "ariasho_"
+    },
+    {
+     "id": "735850441056976977",
+     "username": "myst666"
+    },
+    {
+     "id": "748768959943147540",
+     "username": "zxccvbn_5"
+    },
+    {
+     "id": "1002972186304315432",
+     "username": "sajin3846"
+    },
+    {
+     "id": "1330490581448785994",
+     "username": "radgh67"
+    },
+    {
+     "id": "1374051584282988644",
+     "username": "youshsjas_"
+    },
+    {
+     "id": "1375399948291407925",
+     "username": "raijinyr"
+    },
+    {
+     "id": "1383280344320704563",
+     "username": "wayaa.zix"
+    },
+    {
+     "id": "1434472667276251259",
+     "username": "seeksenshi"
+    },
+    {
+     "id": "1496066671180517491",
+     "username": "timado8902"
+    },
+    {
+     "id": "1513201638691700766",
+     "username": "saintset1"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    }
+   ]
+  },
+  {
+   "name": "Fresh Cut // Lvl 1",
+   "members": 57,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "174748486510706688",
+     "username": "kirbyrh"
+    },
+    {
+     "id": "243459342215544869",
+     "username": "propofeel"
+    },
+    {
+     "id": "286431166066720779",
+     "username": "doladel"
+    },
+    {
+     "id": "353787847716634624",
+     "username": "sanria_"
+    },
+    {
+     "id": "423074595961307136",
+     "username": "ariasho_"
+    },
+    {
+     "id": "460418423076290562",
+     "username": "7xyzox"
+    },
+    {
+     "id": "502861476844011520",
+     "username": "seekgg"
+    },
+    {
+     "id": "529263596950257665",
+     "username": "sage032503"
+    },
+    {
+     "id": "548988732129280003",
+     "username": "heyferb"
+    },
+    {
+     "id": "594325148182773760",
+     "username": "choki3391"
+    },
+    {
+     "id": "728824869386453003",
+     "username": "ariszy"
+    },
+    {
+     "id": "735850441056976977",
+     "username": "myst666"
+    },
+    {
+     "id": "748768959943147540",
+     "username": "zxccvbn_5"
+    },
+    {
+     "id": "754930562657157170",
+     "username": "m4anga"
+    },
+    {
+     "id": "832792445300768789",
+     "username": "akashsishwal"
+    },
+    {
+     "id": "833613021213097984",
+     "username": "joshflackoz"
+    },
+    {
+     "id": "856765045656518686",
+     "username": "krishna_br"
+    },
+    {
+     "id": "866236750426800148",
+     "username": "fritz8574"
+    },
+    {
+     "id": "888795269053939763",
+     "username": "acesulek"
+    },
+    {
+     "id": "894220265637167205",
+     "username": "potatochipxx"
+    },
+    {
+     "id": "912588628734140497",
+     "username": "ayxshh"
+    },
+    {
+     "id": "923442004740943872",
+     "username": "yielyielyiel6677"
+    },
+    {
+     "id": "1002972186304315432",
+     "username": "sajin3846"
+    },
+    {
+     "id": "1062747092642168903",
+     "username": "imagin_3"
+    },
+    {
+     "id": "1146238730189951046",
+     "username": "agrona1"
+    },
+    {
+     "id": "1159703110399295558",
+     "username": "deonnahqx"
+    },
+    {
+     "id": "1198630920828239953",
+     "username": "kaedeharakaheru_57970"
+    },
+    {
+     "id": "1236004257166266479",
+     "username": "kykyvzen"
+    },
+    {
+     "id": "1287356405279621152",
+     "username": "sharda_2008"
+    },
+    {
+     "id": "1312094717521170494",
+     "username": "andreixcl.pn"
+    },
+    {
+     "id": "1316093706142748685",
+     "username": "yaa6si_"
+    },
+    {
+     "id": "1330490581448785994",
+     "username": "radgh67"
+    },
+    {
+     "id": "1374051584282988644",
+     "username": "youshsjas_"
+    },
+    {
+     "id": "1375399948291407925",
+     "username": "raijinyr"
+    },
+    {
+     "id": "1383280344320704563",
+     "username": "wayaa.zix"
+    },
+    {
+     "id": "1385337441166299139",
+     "username": "vaibhavsingh0508"
+    },
+    {
+     "id": "1395057664735707350",
+     "username": "pranjalsinghh_66136"
+    },
+    {
+     "id": "1410517624915234928",
+     "username": "yasashi_.__99227"
+    },
+    {
+     "id": "1410585625589055540",
+     "username": "crfayaz"
+    },
+    {
+     "id": "1423738647357816862",
+     "username": "sans08979"
+    },
+    {
+     "id": "1434472667276251259",
+     "username": "seeksenshi"
+    },
+    {
+     "id": "1446113404183122074",
+     "username": "shalom0844"
+    },
+    {
+     "id": "1461554063706689769",
+     "username": "nosaj0306"
+    },
+    {
+     "id": "1485223790807089265",
+     "username": "pika1."
+    },
+    {
+     "id": "1492666412458704988",
+     "username": "izuumii_09"
+    },
+    {
+     "id": "1494616304714514462",
+     "username": "akashvaani_op"
+    },
+    {
+     "id": "1496066671180517491",
+     "username": "timado8902"
+    },
+    {
+     "id": "1499759179475456041",
+     "username": "mitchuya"
+    },
+    {
+     "id": "1513201638691700766",
+     "username": "saintset1"
+    },
+    {
+     "id": "1526281780867366962",
+     "username": "chadscale"
+    },
+    {
+     "id": "1530195259164852476",
+     "username": "hulk02036"
+    },
+    {
+     "id": "1539954962560323629",
+     "username": "princenagpal_21960"
+    },
+    {
+     "id": "1546974207752151103",
+     "username": "videshgupta"
+    },
+    {
+     "id": "1551534471243767900",
+     "username": "renalyn261"
+    },
+    {
+     "id": "1551840186483212417",
+     "username": "xxviii0652"
+    },
+    {
+     "id": "1552736904238342296",
+     "username": "khoraydayxx"
+    },
+    {
+     "id": "1553338993645457430",
+     "username": "arifdigital."
+    }
+   ]
+  },
+  {
+   "name": "Woof",
+   "members": 1,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "700508404904624238",
+     "username": "Woof"
+    }
+   ]
+  },
+  {
+   "name": "Giveaway Boat",
+   "members": 1,
+   "admin_like": true,
+   "holders": [
+    {
+     "id": "530082442967646230",
+     "username": "Giveaway Boat"
+    }
+   ]
+  },
+  {
+   "name": "Bran Scan",
+   "members": 1,
+   "admin_like": false,
+   "holders": [
+    {
+     "id": "1557288059576262686",
+     "username": "Bran Scan"
+    }
+   ]
+  },
+  {
+   "name": "@everyone",
+   "members": 0,
+   "admin_like": false,
+   "holders": []
+  }
+ ]
+}
