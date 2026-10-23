@@ -1,11 +1,11 @@
 {
  "server": "Clipmarket",
- "generated_at": "2026-10-23T03:05:44+00:00",
+ "generated_at": "2026-10-23T03:11:17+00:00",
  "members_total": 2959,
  "members_reported_by_discord": 2967,
- "online_now": 156,
+ "online_now": 153,
  "new_members_14d": 244,
- "new_members_prev_14d": 316,
+ "new_members_prev_14d": 315,
  "joins_by_day": [
   {
    "day": "2026-10-10",
@@ -321,7 +321,7 @@
    "last_active": "2026-09-28"
   },
   {
-   "name": "Pavan  Pandya",
+   "name": "deanned",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -329,7 +329,7 @@
    "last_active": null
   },
   {
-   "name": "deanned",
+   "name": "Pavan  Pandya",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -789,6 +789,45 @@
      "when": "2026-10-22T19:52+08:00",
      "excerpt": "[link]",
      "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562795680131579975"
+    }
+   ],
+   "reports_7d": 5,
+   "reports_no_team_reply": 5,
+   "reports_list": [
+    {
+     "q": "Is racist language toward members allowed in this server?",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:35+08:00",
+     "status": "no reply",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562791432169988107"
+    },
+    {
+     "q": "Asks moderators to calm down arguing members",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:22+08:00",
+     "status": "no reply",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562788157362151465"
+    },
+    {
+     "q": "Asks mods to kick a disruptive member",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:03+08:00",
+     "status": "no reply",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562783433393045595"
+    },
+    {
+     "q": "Please take action on my reported issue",
+     "channel": "general-chat",
+     "asked": "2026-10-20T00:57+08:00",
+     "status": "someone replied",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1561785369601769613"
+    },
+    {
+     "q": "Requesting bans for self-referral and edited analytics",
+     "channel": "general-chat",
+     "asked": "2026-10-19T17:45+08:00",
+     "status": "no reply",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1561676633604366340"
     }
    ]
   }
