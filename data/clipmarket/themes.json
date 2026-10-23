@@ -1,0 +1,87 @@
+[
+ {
+  "id": "T1",
+  "name": "Greetings and casual chit-chat",
+  "description": "Hellos, 'wsp', 'yo' chains, check-ins on how people are doing, compliments, and small talk with no task content."
+ },
+ {
+  "id": "T2",
+  "name": "Memes, GIFs, banter and off-topic jokes",
+  "description": "Klipy/Tenor GIF links, emoji spam, inside jokes, teasing, flirting, and Tagalog/Bisaya banter among members."
+ },
+ {
+  "id": "T3",
+  "name": "New campaign requests and refill asks",
+  "description": "Members asking when the next campaign drops, begging for budget refills or new pilots (V2–V6), and pinging staff for drops."
+ },
+ {
+  "id": "T4",
+  "name": "Campaign launches and announcements",
+  "description": "Official posts about live campaigns, budgets and CPM, bonuses, brief updates, FAQ entries, and teasers of upcoming launches."
+ },
+ {
+  "id": "T5",
+  "name": "Campaign budget depletion and saturation",
+  "description": "Complaints and discussion about budgets running out quickly, people 'eating the budget', botting suspicions, and max-win caps."
+ },
+ {
+  "id": "T6",
+  "name": "Getting started and how ClipMarket works",
+  "description": "Newcomers asking how to start, join campaigns, find briefs and source footage, whether it's real or legit, and what clipping means."
+ },
+ {
+  "id": "T7",
+  "name": "Clip rules, submission requirements and brief questions",
+  "description": "Questions on posting the same clip across platforms, minimal edits, watermarks, captions, clip codes, analytics videos, late submissions, and multi-pilot rules."
+ },
+ {
+  "id": "T8",
+  "name": "View thresholds, engagement rate and Tier 1 audience",
+  "description": "Discussion of the 5k/10k minimum views, 1% engagement rate, shares/saves counting, and proportional payouts for under 50% Tier 1 audience."
+ },
+ {
+  "id": "T9",
+  "name": "Review queue and rejections",
+  "description": "Questions about how long clip review takes, disputes over rejections, requests for re-review, and reasons for rejected submissions."
+ },
+ {
+  "id": "T10",
+  "name": "Payout requests, locking and timing",
+  "description": "Early payout requests, payout locking, processing schedules (MWF, up to 7 days), payout review delays, and whether payouts are still owed after budget ends."
+ },
+ {
+  "id": "T11",
+  "name": "Withdrawal methods and account verification",
+  "description": "PayPal, bank transfer, GCash, crypto, Whop, minimum withdrawal, identity verification stuck under review, country selection, and age limits."
+ },
+ {
+  "id": "T12",
+  "name": "Support tickets and requests for mod attention",
+  "description": "Members pinging staff to check tickets, DMs, or help, and staff directing people to open tickets in the right channel."
+ },
+ {
+  "id": "T13",
+  "name": "Platform bugs and view tracking issues",
+  "description": "Views not updating, missing estimated earnings, missing shares/saves, account connection problems, website maintenance, and scraper delays."
+ },
+ {
+  "id": "T14",
+  "name": "Social account issues and platform restrictions",
+  "description": "Instagram/TikTok/YouTube restrictions, account warm-up, deleted videos, analytics not showing, connecting handles, and proxy or account management."
+ },
+ {
+  "id": "T15",
+  "name": "Content strategy and going viral tips",
+  "description": "Advice on hooks, fonts, editing, which platform performs best, posting frequency, originality, audio, and which campaigns are easiest to clip."
+ },
+ {
+  "id": "T16",
+  "name": "Giveaways, fraud, moderation and server rules",
+  "description": "Nitro drops and reaction events, bans of bots and scammers, self-referral and fake analytics accusations, language rules, referral program, and channel-use reminders."
+ },
+ {
+  "id": "T17",
+  "name": "Other",
+  "description": "Messages that fit none of the other themes, including fragments, unclear replies, and stray pings."
+ }
+]
