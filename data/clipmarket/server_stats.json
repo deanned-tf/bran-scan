@@ -1,11 +1,11 @@
 {
  "server": "Clipmarket",
- "generated_at": "2026-10-23T01:59:22+00:00",
- "members_total": 2958,
- "members_reported_by_discord": 2966,
- "online_now": 170,
- "new_members_14d": 245,
- "new_members_prev_14d": 315,
+ "generated_at": "2026-10-23T03:05:44+00:00",
+ "members_total": 2959,
+ "members_reported_by_discord": 2967,
+ "online_now": 156,
+ "new_members_14d": 244,
+ "new_members_prev_14d": 316,
  "joins_by_day": [
   {
    "day": "2026-10-10",
@@ -61,7 +61,7 @@
   },
   {
    "day": "2026-10-23",
-   "joins": 6
+   "joins": 7
   }
  ],
  "messages_by_day": [
@@ -122,15 +122,15 @@
    "messages": 217
   }
  ],
- "active_members_30d": 798,
- "active_members_14d": 384,
- "messages_30d": 11353,
+ "active_members_30d": 795,
+ "active_members_14d": 382,
+ "messages_30d": 11350,
  "top_members": [
   {
    "name": "Janwek",
    "kind": "member",
    "msgs_30d": 1062,
-   "msgs_14d": 376,
+   "msgs_14d": 370,
    "top_channel": "general-chat",
    "last_active": "2026-10-23"
   },
@@ -146,7 +146,7 @@
    "name": "Jade",
    "kind": "member",
    "msgs_30d": 616,
-   "msgs_14d": 299,
+   "msgs_14d": 296,
    "top_channel": "general-chat",
    "last_active": "2026-10-22"
   },
@@ -154,7 +154,7 @@
    "name": "radghh",
    "kind": "member",
    "msgs_30d": 569,
-   "msgs_14d": 172,
+   "msgs_14d": 171,
    "top_channel": "general-chat",
    "last_active": "2026-10-22"
   },
@@ -178,7 +178,7 @@
    "name": "Entrepreneur",
    "kind": "member",
    "msgs_30d": 310,
-   "msgs_14d": 117,
+   "msgs_14d": 103,
    "top_channel": "general-chat",
    "last_active": "2026-10-22"
   },
@@ -252,7 +252,7 @@
    "name": "clipfather",
    "kind": "staff",
    "msgs_30d": 1045,
-   "msgs_14d": 647,
+   "msgs_14d": 628,
    "top_channel": "general-chat",
    "last_active": "2026-10-22"
   },
@@ -305,14 +305,6 @@
    "last_active": "2026-10-13"
   },
   {
-   "name": "frank257.",
-   "kind": "mod",
-   "msgs_30d": 1,
-   "msgs_14d": 0,
-   "top_channel": "welcome",
-   "last_active": "2026-09-28"
-  },
-  {
    "name": "𝗄𝗈𝗆𝗈𝗋𝖾𝖻𝗂",
    "kind": "mod",
    "msgs_30d": 1,
@@ -321,12 +313,12 @@
    "last_active": "2026-09-26"
   },
   {
-   "name": "deanned",
-   "kind": "staff",
-   "msgs_30d": 0,
+   "name": "frank257.",
+   "kind": "mod",
+   "msgs_30d": 1,
    "msgs_14d": 0,
-   "top_channel": null,
-   "last_active": null
+   "top_channel": "welcome",
+   "last_active": "2026-09-28"
   },
   {
    "name": "Pavan  Pandya",
@@ -335,7 +327,470 @@
    "msgs_14d": 0,
    "top_channel": null,
    "last_active": null
+  },
+  {
+   "name": "deanned",
+   "kind": "staff",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
   }
  ],
- "member_list_readable": true
+ "member_list_readable": true,
+ "health": {
+  "support": {
+   "weeks": [
+    {
+     "questions": 206,
+     "team_answered_pct": 51,
+     "anyone_answered_pct": 66,
+     "unanswered_pct": 34,
+     "median_team_reply_min": 7,
+     "within_1h_pct": 46,
+     "start": "2026-10-16",
+     "end": "2026-10-23"
+    },
+    {
+     "questions": 311,
+     "team_answered_pct": 38,
+     "anyone_answered_pct": 62,
+     "unanswered_pct": 38,
+     "median_team_reply_min": 4,
+     "within_1h_pct": 34,
+     "start": "2026-10-09",
+     "end": "2026-10-16"
+    },
+    {
+     "questions": 311,
+     "team_answered_pct": 36,
+     "anyone_answered_pct": 70,
+     "unanswered_pct": 30,
+     "median_team_reply_min": 6,
+     "within_1h_pct": 28,
+     "start": "2026-10-02",
+     "end": "2026-10-09"
+    },
+    {
+     "questions": 314,
+     "team_answered_pct": 46,
+     "anyone_answered_pct": 70,
+     "unanswered_pct": 30,
+     "median_team_reply_min": 6,
+     "within_1h_pct": 42,
+     "start": "2026-09-25",
+     "end": "2026-10-02"
+    }
+   ],
+   "unanswered_7d": 71,
+   "unanswered_list": [
+    {
+     "q": "Asking staff to check their support ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-22T22:41+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562838329794367549"
+    },
+    {
+     "q": "Please check my direct messages",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-22T20:39+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562807662004142191"
+    },
+    {
+     "q": "Is racist language toward members allowed in this server?",
+     "type": "judgment",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:35+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562791432169988107"
+    },
+    {
+     "q": "Asks moderators to calm down arguing members",
+     "type": "judgment",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:22+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562788157362151465"
+    },
+    {
+     "q": "Asks mods to kick a disruptive member",
+     "type": "judgment",
+     "channel": "general-chat",
+     "asked": "2026-10-22T19:03+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562783433393045595"
+    },
+    {
+     "q": "Asks who manages the server",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-22T18:36+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562776676054868070"
+    },
+    {
+     "q": "Are payouts made 5 days after a campaign ends?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-22T13:35+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562700972608720917"
+    },
+    {
+     "q": "Asks staff to check their open ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-22T08:48+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562628627731054656"
+    },
+    {
+     "q": "Has the new campaign dropped yet?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-22T01:43+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562521654196834479"
+    },
+    {
+     "q": "Is the next giveaway a campaign drop?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-22T01:42+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562521419655417887"
+    },
+    {
+     "q": "Asking others for unspecified help",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-22T01:38+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562520527459975221"
+    },
+    {
+     "q": "Please check my ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T22:05+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562466930005115072"
+    },
+    {
+     "q": "Please look at my ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T21:30+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562458087749722154"
+    },
+    {
+     "q": "What are you posting?",
+     "type": "faq",
+     "channel": "filipino-chat",
+     "asked": "2026-10-21T15:27+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1562366710000918559"
+    },
+    {
+     "q": "What is the rate?",
+     "type": "faq",
+     "channel": "filipino-chat",
+     "asked": "2026-10-21T15:25+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1562366269246799893"
+    },
+    {
+     "q": "Is the split 60/40?",
+     "type": "faq",
+     "channel": "filipino-chat",
+     "asked": "2026-10-21T15:24+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1562365980389154817"
+    },
+    {
+     "q": "When is the next campaign coming?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-21T14:07+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562346532332769301"
+    },
+    {
+     "q": "Please check my support ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T11:02+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562300118055649432"
+    },
+    {
+     "q": "Verification pending since 15th Oct despite raising a ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T06:15+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562227805813739631"
+    },
+    {
+     "q": "Any news on the new campaign?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-21T05:55+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562222636539453471"
+    },
+    {
+     "q": "Is there any news on new campaign yet?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-21T04:54+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562207512860688525"
+    },
+    {
+     "q": "Unable to withdraw money due to pending verification",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T02:24+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562169767358631937"
+    },
+    {
+     "q": "Identity verification pending since 15th Oct, need help",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-21T02:24+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562169574999326893"
+    },
+    {
+     "q": "Asks staff to check a post in another channel",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T22:08+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562105134807257180"
+    },
+    {
+     "q": "Asks staff to check a post in another channel",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T21:20+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562093170362290269"
+    },
+    {
+     "q": "When is the next campaign dropping?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-10-20T18:43+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562053676061827103"
+    },
+    {
+     "q": "Pinging staff to look at ticket channel",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T17:54+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562041396834340925"
+    },
+    {
+     "q": "Asking staff to check their support ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T16:28+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562019558670204931"
+    },
+    {
+     "q": "Identity verification still pending since the 15th",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T15:06+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1561998930605113415"
+    },
+    {
+     "q": "Asking staff to check their support ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-10-20T06:33+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1561869818955563161"
+    }
+   ],
+   "waiting_under_12h": 4,
+   "labels_through": "2026-10-23T02:01:05"
+  },
+  "coverage": [
+   {
+    "hour": 0,
+    "member_msgs": 514,
+    "team_msgs": 191,
+    "questions": 73,
+    "team_answered_pct": 58
+   },
+   {
+    "hour": 1,
+    "member_msgs": 784,
+    "team_msgs": 326,
+    "questions": 94,
+    "team_answered_pct": 35
+   },
+   {
+    "hour": 2,
+    "member_msgs": 567,
+    "team_msgs": 196,
+    "questions": 78,
+    "team_answered_pct": 67
+   },
+   {
+    "hour": 3,
+    "member_msgs": 446,
+    "team_msgs": 240,
+    "questions": 63,
+    "team_answered_pct": 48
+   },
+   {
+    "hour": 4,
+    "member_msgs": 156,
+    "team_msgs": 70,
+    "questions": 27,
+    "team_answered_pct": 48
+   },
+   {
+    "hour": 5,
+    "member_msgs": 118,
+    "team_msgs": 62,
+    "questions": 27,
+    "team_answered_pct": 67
+   },
+   {
+    "hour": 6,
+    "member_msgs": 154,
+    "team_msgs": 53,
+    "questions": 24,
+    "team_answered_pct": 42
+   },
+   {
+    "hour": 7,
+    "member_msgs": 157,
+    "team_msgs": 57,
+    "questions": 26,
+    "team_answered_pct": 54
+   },
+   {
+    "hour": 8,
+    "member_msgs": 140,
+    "team_msgs": 25,
+    "questions": 20,
+    "team_answered_pct": 30
+   },
+   {
+    "hour": 9,
+    "member_msgs": 221,
+    "team_msgs": 69,
+    "questions": 26,
+    "team_answered_pct": 27
+   },
+   {
+    "hour": 10,
+    "member_msgs": 153,
+    "team_msgs": 42,
+    "questions": 19,
+    "team_answered_pct": 21
+   },
+   {
+    "hour": 11,
+    "member_msgs": 117,
+    "team_msgs": 18,
+    "questions": 33,
+    "team_answered_pct": 39
+   },
+   {
+    "hour": 12,
+    "member_msgs": 181,
+    "team_msgs": 11,
+    "questions": 31,
+    "team_answered_pct": 29
+   },
+   {
+    "hour": 13,
+    "member_msgs": 210,
+    "team_msgs": 41,
+    "questions": 32,
+    "team_answered_pct": 25
+   },
+   {
+    "hour": 14,
+    "member_msgs": 238,
+    "team_msgs": 3,
+    "questions": 36,
+    "team_answered_pct": 19
+   },
+   {
+    "hour": 15,
+    "member_msgs": 205,
+    "team_msgs": 1,
+    "questions": 27,
+    "team_answered_pct": 19
+   },
+   {
+    "hour": 16,
+    "member_msgs": 252,
+    "team_msgs": 15,
+    "questions": 42,
+    "team_answered_pct": 33
+   },
+   {
+    "hour": 17,
+    "member_msgs": 632,
+    "team_msgs": 57,
+    "questions": 63,
+    "team_answered_pct": 44
+   },
+   {
+    "hour": 18,
+    "member_msgs": 507,
+    "team_msgs": 89,
+    "questions": 78,
+    "team_answered_pct": 35
+   },
+   {
+    "hour": 19,
+    "member_msgs": 712,
+    "team_msgs": 142,
+    "questions": 64,
+    "team_answered_pct": 58
+   },
+   {
+    "hour": 20,
+    "member_msgs": 906,
+    "team_msgs": 129,
+    "questions": 93,
+    "team_answered_pct": 33
+   },
+   {
+    "hour": 21,
+    "member_msgs": 731,
+    "team_msgs": 186,
+    "questions": 95,
+    "team_answered_pct": 58
+   },
+   {
+    "hour": 22,
+    "member_msgs": 539,
+    "team_msgs": 77,
+    "questions": 69,
+    "team_answered_pct": 25
+   },
+   {
+    "hour": 23,
+    "member_msgs": 474,
+    "team_msgs": 136,
+    "questions": 65,
+    "team_answered_pct": 49
+   }
+  ],
+  "safety": {
+   "flags_7d": 1,
+   "weekly": [
+    1,
+    2,
+    1,
+    0
+   ],
+   "by_reason_7d": {
+    "Link from a new account": 1
+   },
+   "list": [
+    {
+     "reasons": [
+      "Link from a new account"
+     ],
+     "channel": "general-chat",
+     "author": "Dio",
+     "when": "2026-10-22T19:52+08:00",
+     "excerpt": "[link]",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1562795680131579975"
+    }
+   ]
+  }
+ }
 }
