@@ -1,0 +1,341 @@
+{
+ "server": "Clipmarket",
+ "generated_at": "2026-10-23T01:59:22+00:00",
+ "members_total": 2958,
+ "members_reported_by_discord": 2966,
+ "online_now": 170,
+ "new_members_14d": 245,
+ "new_members_prev_14d": 315,
+ "joins_by_day": [
+  {
+   "day": "2026-10-10",
+   "joins": 20
+  },
+  {
+   "day": "2026-10-11",
+   "joins": 11
+  },
+  {
+   "day": "2026-10-12",
+   "joins": 17
+  },
+  {
+   "day": "2026-10-13",
+   "joins": 12
+  },
+  {
+   "day": "2026-10-14",
+   "joins": 13
+  },
+  {
+   "day": "2026-10-15",
+   "joins": 20
+  },
+  {
+   "day": "2026-10-16",
+   "joins": 37
+  },
+  {
+   "day": "2026-10-17",
+   "joins": 23
+  },
+  {
+   "day": "2026-10-18",
+   "joins": 14
+  },
+  {
+   "day": "2026-10-19",
+   "joins": 17
+  },
+  {
+   "day": "2026-10-20",
+   "joins": 14
+  },
+  {
+   "day": "2026-10-21",
+   "joins": 15
+  },
+  {
+   "day": "2026-10-22",
+   "joins": 20
+  },
+  {
+   "day": "2026-10-23",
+   "joins": 6
+  }
+ ],
+ "messages_by_day": [
+  {
+   "day": "2026-10-10",
+   "messages": 563
+  },
+  {
+   "day": "2026-10-11",
+   "messages": 557
+  },
+  {
+   "day": "2026-10-12",
+   "messages": 238
+  },
+  {
+   "day": "2026-10-13",
+   "messages": 574
+  },
+  {
+   "day": "2026-10-14",
+   "messages": 481
+  },
+  {
+   "day": "2026-10-15",
+   "messages": 262
+  },
+  {
+   "day": "2026-10-16",
+   "messages": 181
+  },
+  {
+   "day": "2026-10-17",
+   "messages": 393
+  },
+  {
+   "day": "2026-10-18",
+   "messages": 261
+  },
+  {
+   "day": "2026-10-19",
+   "messages": 117
+  },
+  {
+   "day": "2026-10-20",
+   "messages": 263
+  },
+  {
+   "day": "2026-10-21",
+   "messages": 258
+  },
+  {
+   "day": "2026-10-22",
+   "messages": 892
+  },
+  {
+   "day": "2026-10-23",
+   "messages": 217
+  }
+ ],
+ "active_members_30d": 798,
+ "active_members_14d": 384,
+ "messages_30d": 11353,
+ "top_members": [
+  {
+   "name": "Janwek",
+   "kind": "member",
+   "msgs_30d": 1062,
+   "msgs_14d": 376,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-23"
+  },
+  {
+   "name": "Rayui",
+   "kind": "member",
+   "msgs_30d": 645,
+   "msgs_14d": 273,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Jade",
+   "kind": "member",
+   "msgs_30d": 616,
+   "msgs_14d": 299,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "radghh",
+   "kind": "member",
+   "msgs_30d": 569,
+   "msgs_14d": 172,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Raijin",
+   "kind": "member",
+   "msgs_30d": 411,
+   "msgs_14d": 247,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-23"
+  },
+  {
+   "name": "coco",
+   "kind": "member",
+   "msgs_30d": 337,
+   "msgs_14d": 241,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Entrepreneur",
+   "kind": "member",
+   "msgs_30d": 310,
+   "msgs_14d": 117,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "ariasho_",
+   "kind": "member",
+   "msgs_30d": 230,
+   "msgs_14d": 146,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Yaseen",
+   "kind": "member",
+   "msgs_30d": 229,
+   "msgs_14d": 36,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-21"
+  },
+  {
+   "name": "Adel",
+   "kind": "member",
+   "msgs_30d": 223,
+   "msgs_14d": 157,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "John Doe",
+   "kind": "member",
+   "msgs_30d": 221,
+   "msgs_14d": 73,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-21"
+  },
+  {
+   "name": "yiel",
+   "kind": "member",
+   "msgs_30d": 207,
+   "msgs_14d": 92,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-21"
+  },
+  {
+   "name": "Son",
+   "kind": "member",
+   "msgs_30d": 205,
+   "msgs_14d": 68,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "SAINT",
+   "kind": "member",
+   "msgs_30d": 171,
+   "msgs_14d": 117,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "mystogan",
+   "kind": "member",
+   "msgs_30d": 169,
+   "msgs_14d": 159,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-23"
+  }
+ ],
+ "team": [
+  {
+   "name": "clipfather",
+   "kind": "staff",
+   "msgs_30d": 1045,
+   "msgs_14d": 647,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Senshi",
+   "kind": "staff",
+   "msgs_30d": 680,
+   "msgs_14d": 416,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "Xerster",
+   "kind": "mod",
+   "msgs_30d": 441,
+   "msgs_14d": 186,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "seek",
+   "kind": "staff",
+   "msgs_30d": 42,
+   "msgs_14d": 24,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-22"
+  },
+  {
+   "name": "HEHE",
+   "kind": "mod",
+   "msgs_30d": 20,
+   "msgs_14d": 20,
+   "top_channel": "review-questions",
+   "last_active": "2026-10-21"
+  },
+  {
+   "name": "potatochips",
+   "kind": "mod",
+   "msgs_30d": 5,
+   "msgs_14d": 5,
+   "top_channel": "general-chat",
+   "last_active": "2026-10-19"
+  },
+  {
+   "name": "dynamicskies",
+   "kind": "staff",
+   "msgs_30d": 1,
+   "msgs_14d": 1,
+   "top_channel": "welcome",
+   "last_active": "2026-10-13"
+  },
+  {
+   "name": "frank257.",
+   "kind": "mod",
+   "msgs_30d": 1,
+   "msgs_14d": 0,
+   "top_channel": "welcome",
+   "last_active": "2026-09-28"
+  },
+  {
+   "name": "𝗄𝗈𝗆𝗈𝗋𝖾𝖻𝗂",
+   "kind": "mod",
+   "msgs_30d": 1,
+   "msgs_14d": 0,
+   "top_channel": "general-chat",
+   "last_active": "2026-09-26"
+  },
+  {
+   "name": "deanned",
+   "kind": "staff",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
+  },
+  {
+   "name": "Pavan  Pandya",
+   "kind": "staff",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
+  }
+ ],
+ "member_list_readable": true
+}
