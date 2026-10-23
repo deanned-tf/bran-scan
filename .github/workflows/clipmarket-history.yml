@@ -10,7 +10,7 @@ on:
         required: true
         default: count
         type: choice
-        options: [count, backfill, resume, roles]
+        options: [count, backfill, resume, roles, answers]
       batch_id:
         description: "For resume: the existing batch id"
         required: false
@@ -32,6 +32,8 @@ jobs:
       DISCORD_GUILD_ID: ${{ secrets.CM_GUILD_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       DATA_DIR: data/clipmarket
+      STAFF_ROLES: "Clipmarket Team,🔒"
+      MOD_ROLES: "Reviewer,Server Moderator,Helper"
       BATCH_ID: ${{ inputs.batch_id }}
     steps:
       - uses: actions/checkout@v4
@@ -43,7 +45,9 @@ jobs:
         run: python count_history.py
       - if: inputs.mode == 'roles'
         run: python -m community.dump_roles
-      - if: inputs.mode != 'count' && inputs.mode != 'roles'
+      - if: inputs.mode == 'answers'
+        run: python -m community.fetch_answers
+      - if: inputs.mode != 'count' && inputs.mode != 'roles' && inputs.mode != 'answers'
         run: python -m community.run ${{ inputs.mode }}
       - name: Save results to the repo
         if: always()
