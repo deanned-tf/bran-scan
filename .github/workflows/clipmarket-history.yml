@@ -10,7 +10,7 @@ on:
         required: true
         default: count
         type: choice
-        options: [count, backfill, resume, roles, answers]
+        options: [count, backfill, resume, roles, answers, stats]
       batch_id:
         description: "For resume: the existing batch id"
         required: false
@@ -47,7 +47,9 @@ jobs:
         run: python -m community.dump_roles
       - if: inputs.mode == 'answers'
         run: python -m community.fetch_answers
-      - if: inputs.mode != 'count' && inputs.mode != 'roles' && inputs.mode != 'answers'
+      - if: inputs.mode == 'stats'
+        run: python -m community.server_stats
+      - if: inputs.mode != 'count' && inputs.mode != 'roles' && inputs.mode != 'answers' && inputs.mode != 'stats'
         run: python -m community.run ${{ inputs.mode }}
       - name: Save results to the repo
         if: always()
