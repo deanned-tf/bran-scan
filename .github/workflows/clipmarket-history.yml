@@ -10,7 +10,7 @@ on:
         required: true
         default: count
         type: choice
-        options: [count, backfill, resume]
+        options: [count, backfill, resume, roles]
       batch_id:
         description: "For resume: the existing batch id"
         required: false
@@ -41,7 +41,9 @@ jobs:
       - run: pip install -r requirements.txt
       - if: inputs.mode == 'count'
         run: python count_history.py
-      - if: inputs.mode != 'count'
+      - if: inputs.mode == 'roles'
+        run: python -m community.dump_roles
+      - if: inputs.mode != 'count' && inputs.mode != 'roles'
         run: python -m community.run ${{ inputs.mode }}
       - name: Save results to the repo
         if: always()
