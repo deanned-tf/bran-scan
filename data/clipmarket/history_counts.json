@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-10-23T00:36:46+00:00",
+  "server_first_message": "2026-07-22",
+  "totals": {
+    "messages": 20192,
+    "from_people": 19951,
+    "from_bots": 241,
+    "channels_and_threads_counted": 29,
+    "not_readable": 30
+  },
+  "ticket_like_channels": {
+    "count": 1,
+    "messages": 1
+  },
+  "estimated_backfill_cost_usd": {
+    "Claude Haiku 5.5 (batch)": 0.24,
+    "Claude Sonnet 5.5 (batch)": 4.84
+  },
+  "by_month": {
+    "2026-07": 34,
+    "2026-08": 2336,
+    "2026-09": 8695,
+    "2026-10": 9127
+  },
+  "channels": [
+    {
+      "channel": "general-chat",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 15402,
+      "from_people": 15355,
+      "from_bots": 47,
+      "chars_from_people": 555103,
+      "first_message": "2026-07-22",
+      "last_message": "2026-10-22"
+    },
+    {
+      "channel": "welcome",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 3263,
+      "from_people": 3259,
+      "from_bots": 4,
+      "chars_from_people": 46,
+      "first_message": "2026-08-12",
+      "last_message": "2026-10-23"
+    },
+    {
+      "channel": "filipino-chat",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 1135,
+      "from_people": 1135,
+      "from_bots": 0,
+      "chars_from_people": 29962,
+      "first_message": "2026-09-30",
+      "last_message": "2026-10-22"
+    },
+    {
+      "channel": "commands",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 189,
+      "from_people": 17,
+      "from_bots": 172,
+      "chars_from_people": 297,
+      "first_message": "2026-08-12",
+      "last_message": "2026-10-21"
+    },
+    {
+      "channel": "flex",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": false,
+      "messages": 62,
+      "from_people": 62,
+      "from_bots": 0,
+      "chars_from_people": 3951,
+      "first_message": "2026-08-25",
+      "last_message": "2026-10-20"
+    },
+    {
+      "channel": "\ud83c\udfa5share-your-clips",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 50,
+      "from_people": 50,
+      "from_bots": 0,
+      "chars_from_people": 2658,
+      "first_message": "2026-08-31",
+      "last_message": "2026-10-22"
+    },
+    {
+      "channel": "announcements",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": false,
+      "messages": 29,
+      "from_people": 29,
+      "from_bots": 0,
+      "chars_from_people": 16913,
+      "first_message": "2026-08-21",
+      "last_message": "2026-10-16"
+    },
+    {
+      "channel": "campaign",
+      "category": "\ud83d\uddfa\ufe0f Active Campaigns",
+      "is_thread": false,
+      "messages": 14,
+      "from_people": 14,
+      "from_bots": 0,
+      "chars_from_people": 8097,
+      "first_message": "2026-08-18",
+      "last_message": "2026-10-21"
+    },
+    {
+      "channel": "discord-rules",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": false,
+      "messages": 13,
+      "from_people": 0,
+      "from_bots": 13,
+      "chars_from_people": 0,
+      "first_message": "2026-07-22",
+      "last_message": "2026-07-22"
+    },
+    {
+      "channel": "feedback",
+      "category": "\ud83d\udcac Community",
+      "is_thread": false,
+      "messages": 12,
+      "from_people": 12,
+      "from_bots": 0,
+      "chars_from_people": 2174,
+      "first_message": "2026-08-19",
+      "last_message": "2026-09-25"
+    },
+    {
+      "channel": "education",
+      "category": "\ud83d\uddfa\ufe0f Active Campaigns",
+      "is_thread": false,
+      "messages": 3,
+      "from_people": 2,
+      "from_bots": 1,
+      "chars_from_people": 3430,
+      "first_message": "2026-08-13",
+      "last_message": "2026-10-08"
+    },
+    {
+      "channel": "need-help\u30fb\ud83d\ude4b",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": false,
+      "messages": 2,
+      "from_people": 1,
+      "from_bots": 1,
+      "chars_from_people": 598,
+      "first_message": "2026-07-22",
+      "last_message": "2026-08-17"
+    },
+    {
+      "channel": "welcome\u30fb\ud83d\udc4b",
+      "category": "\ud83d\udc4b START HERE \u2b07\ufe0f",
+      "is_thread": false,
+      "messages": 2,
+      "from_people": 1,
+      "from_bots": 1,
+      "chars_from_people": 0,
+      "first_message": "2026-09-25",
+      "last_message": "2026-10-22"
+    },
+    {
+      "channel": "setup-account\u30fb\u2699\ufe0f",
+      "category": "\ud83d\udc4b START HERE \u2b07\ufe0f",
+      "is_thread": false,
+      "messages": 1,
+      "from_people": 0,
+      "from_bots": 1,
+      "chars_from_people": 0,
+      "first_message": "2026-08-12",
+      "last_message": "2026-08-12"
+    },
+    {
+      "channel": "content-rules",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": false,
+      "messages": 1,
+      "from_people": 0,
+      "from_bots": 1,
+      "chars_from_people": 0,
+      "first_message": "2026-08-10",
+      "last_message": "2026-08-10"
+    },
+    {
+      "channel": "faqs > Start here: key numbers and where to find answers",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 1714,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Getting started: how ClipMarket works",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 611,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Accounts: connecting, verifying, platforms",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 1742,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Submitting: wrong campaign, limits, duplicates",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 1185,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Review: statuses, 5k views, Action required, rejections",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 2152,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Earnings: 10k views, estimated payout, out of budget",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 1805,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Payouts: early payout, frozen amount, payout review",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 3552,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Withdrawals: PayPal, $10 minimum",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 2821,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Referrals: 5% and the 25% boost",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 630,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Content rules: crossposting, captions, codes, what is not allowed",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 2290,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Deleting posts and takedowns",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 445,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Bugs, view tracking, suspended accounts",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 567,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "faqs > Getting help: tickets and support",
+      "category": "\ud83d\udccc Clipmarket",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 705,
+      "first_message": "2026-10-02",
+      "last_message": "2026-10-02"
+    },
+    {
+      "channel": "setup-account\u30fb\u2699\ufe0f > Nikey777",
+      "category": "\ud83d\udc4b START HERE \u2b07\ufe0f",
+      "is_thread": true,
+      "messages": 1,
+      "from_people": 1,
+      "from_bots": 0,
+      "chars_from_people": 11,
+      "first_message": "2026-08-17",
+      "last_message": "2026-08-17"
+    }
+  ],
+  "runtime_minutes": 3.5
+}
