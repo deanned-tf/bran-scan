@@ -1,16 +1,16 @@
-<title>ClipMarket Server Status</title>
+<title>ClipMarket Community Health</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: status sheet read top-down: four headline counts, two 14-day strips, then the two people tables side by side. */
+/* Layout: health sheet read top-down: support and safety first (headline counts, then the lists a mod can act on), size and activity after. */
 :root {
   --ground: #EEF1F4; --panel: #FFFFFF; --ink: #121821; --ink-2: #48525F; --ink-3: #6C7684;
   --rule: #DCE1E7; --wash: #F4F6F8;
   --accent: #0F6E8C; --accent-soft: #DDEFF4; --accent-2: #B5502A;
-  --up: #1E7A4F; --down: #B23A2E;
+  --up: #1E7A4F; --down: #B23A2E; --warn: #9A5B00;
   --display: "Archivo", "Segoe UI", system-ui, sans-serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -18,15 +18,16 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
   --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
-  --up: #5CC58F; --down: #EE7D70; color-scheme: dark;
+  --up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
 } }
 :root[data-theme="dark"] {
   --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
   --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
-  --up: #5CC58F; --down: #EE7D70; color-scheme: dark;
+  --up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 var(--body); }
+a { color: var(--accent); }
 .wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 40px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: grid; gap: 20px; }
@@ -34,11 +35,14 @@ header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content:
 h1 { font: 700 clamp(24px, 4vw, 32px)/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
 .eyebrow { font: 600 12px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
 .stamp { font: 400 13px/1.4 var(--mono); color: var(--ink-3); margin: 0; }
+.sec { font: 600 13px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+  margin: 12px 0 -6px; padding-top: 14px; border-top: 1px solid var(--rule); }
 .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule);
   border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
 .kpi { background: var(--panel); padding: 18px 20px; display: grid; gap: 6px; align-content: start; min-width: 0; }
 .kpi .label { font: 600 12px/1.3 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
 .kpi .value { font: 600 34px/1 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.kpi .value small { font: 500 16px var(--body); color: var(--ink-3); margin-left: 2px; }
 .kpi .sub { font-size: 13px; color: var(--ink-2); }
 .delta { font: 500 12px/1 var(--mono); padding: 3px 6px; border-radius: 4px; white-space: nowrap; }
 .delta.down { color: var(--down); background: color-mix(in srgb, var(--down) 12%, transparent); }
@@ -50,6 +54,21 @@ h1 { font: 700 clamp(24px, 4vw, 32px)/1.1 var(--display); letter-spacing: -0.01e
 .chart svg { display: block; width: 100%; height: auto; }
 .chart text { font: 400 10px var(--mono); fill: var(--ink-3); }
 .chart .val { fill: var(--ink-2); font-weight: 500; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.heat { display: grid; grid-template-columns: 92px repeat(24, minmax(0, 1fr)); gap: 2px; align-items: center; font: 400 10px var(--mono); color: var(--ink-3); }
+.heat .rl { font: 500 12px var(--body); color: var(--ink-2); padding-right: 6px; }
+.heat .c { height: 22px; border-radius: 3px; background: var(--wash); }
+.heat .hl { text-align: center; }
+.items { list-style: none; margin: 0; padding: 0; display: grid; max-height: 420px; overflow-y: auto; }
+.items li { display: grid; grid-template-columns: 86px minmax(0, 1fr) auto; gap: 10px; align-items: baseline;
+  padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+.items li:last-child { border-bottom: 0; }
+.items .when { font: 400 12px var(--mono); color: var(--ink-3); white-space: nowrap; }
+.items .what { min-width: 0; }
+.items .meta { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+.items a { font-size: 13px; white-space: nowrap; }
+.empty { font-size: 14px; color: var(--ink-3); padding: 8px 0; margin: 0; }
 .tablewrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 th { font: 600 11px/1.2 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
@@ -62,13 +81,18 @@ td.name { font-weight: 600; max-width: 180px; overflow: hidden; text-overflow: e
 td.muted, .muted { color: var(--ink-3); }
 .track { display: inline-block; width: 48px; margin-left: 8px; text-align: left; vertical-align: middle; line-height: 0; }
 .bar { display: inline-block; height: 6px; border-radius: 3px; background: var(--accent); opacity: 0.85; }
-.pill { font: 600 11px/1 var(--body); padding: 4px 7px; border-radius: 999px; letter-spacing: 0.02em; }
+.pill { font: 600 11px/1 var(--body); padding: 4px 7px; border-radius: 999px; letter-spacing: 0.02em; white-space: nowrap; }
 .pill.team { background: var(--accent-soft); color: var(--accent); }
 .pill.rev { background: color-mix(in srgb, var(--accent-2) 14%, transparent); color: var(--accent-2); }
 .pill.quiet { background: var(--wash); color: var(--ink-3); }
+.pill.warn { background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--warn); }
+.pill.bad { background: color-mix(in srgb, var(--down) 12%, transparent); color: var(--down); }
+.pill.ok { background: color-mix(in srgb, var(--up) 12%, transparent); color: var(--up); }
 footer { font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
 footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid2 { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .heat { grid-template-columns: 64px repeat(24, minmax(0, 1fr)); } .heat .hl { font-size: 8px; }
+  .items li { grid-template-columns: minmax(0, 1fr) auto; } .items .when { grid-column: 1 / -1; } }
 @media (max-width: 420px) { .kpi .value { font-size: 28px; } .kpi { padding: 14px; } .panel { padding: 14px; } }
 </style>
 
@@ -76,11 +100,54 @@ footer p { margin: 0; max-width: 90ch; }
   <header>
     <div>
       <p class="eyebrow">Bran-Scan · Discord</p>
-      <h1>ClipMarket server status</h1>
+      <h1>ClipMarket community health</h1>
     </div>
     <p class="stamp" id="stamp"></p>
   </header>
 
+  <p class="sec">Are members getting answers?</p>
+  <section class="kpis" aria-label="Support and safety">
+    <div class="kpi"><span class="label">Answered by the team, 7 days</span><span class="value" id="h-team"></span><span class="sub" id="h-team-sub"></span></div>
+    <div class="kpi"><span class="label">Time to first team reply</span><span class="value" id="h-time"></span><span class="sub" id="h-time-sub"></span></div>
+    <div class="kpi"><span class="label">No reply from anyone, 7 days</span><span class="value" id="h-unans"></span><span class="sub" id="h-unans-sub"></span></div>
+    <div class="kpi"><span class="label">Reports to moderators, 7 days</span><span class="value" id="h-rep"></span><span class="sub" id="h-rep-sub"></span></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>Answer rate by week</h2>
+      <div class="legend"><span><i style="background:var(--accent)"></i>Team or reviewer replied</span><span><i style="background:var(--accent-soft)"></i>Only another member replied</span></div>
+      <div class="chart" id="c-weeks"></div>
+      <p class="note">Share of member questions in each 7-day window. The newest week is on the right.</p>
+    </div>
+    <div class="panel">
+      <h2>When members post vs when the team posts</h2>
+      <div class="heat" id="heat"></div>
+      <p class="note" id="heat-note"></p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Questions with no reply, last 7 days</h2>
+    <p class="note">Newest first. Questions under 12 hours old aren't listed yet. Open one in Discord to answer it.</p>
+    <ul class="items" id="l-unans"></ul>
+  </section>
+
+  <p class="sec">Is it safe?</p>
+  <section class="grid2">
+    <div class="panel">
+      <h2>Members asking moderators to step in</h2>
+      <p class="note">Reports of scams, harassment, arguments or rule-breaking in the last 7 days.</p>
+      <ul class="items" id="l-rep"></ul>
+    </div>
+    <div class="panel">
+      <h2>Spam and scam signals</h2>
+      <p class="note" id="flags-note"></p>
+      <ul class="items" id="l-flags"></ul>
+    </div>
+  </section>
+
+  <p class="sec">Who's here</p>
   <section class="kpis" aria-label="Headline counts">
     <div class="kpi"><span class="label">Total members</span><span class="value" id="k-total"></span><span class="sub" id="k-total-sub"></span></div>
     <div class="kpi"><span class="label">New members, last 14 days</span><span class="value" id="k-new"></span><span class="sub" id="k-new-sub"></span></div>
@@ -107,7 +174,8 @@ footer p { margin: 0; max-width: 90ch; }
   </section>
 
   <footer>
-    <p>Counts come straight from Discord, with no AI involved. Messages cover every channel and thread Bran-Scan can read; about 15 private spaces, mostly closed tickets, aren't included. Total members excludes bots.</p>
+    <p>A question counts as answered when Bran-Scan's labels or Discord's reply links show someone else responding to it in the channel. Help given inside tickets or DMs isn't visible, so team answer rates are a floor, not the full picture.</p>
+    <p>Spam and scam signals use simple rules (server invites, off-platform contact, scam wording, links from accounts under 7 days old, the same message in 3+ channels) on messages that are still visible. Anything the mods already deleted, and anything sent by DM, isn't counted.</p>
     <p id="f-online"></p>
   </footer>
 </div>
@@ -116,41 +184,41 @@ footer p { margin: 0; max-width: 90ch; }
 <script>
 (function () {
   var d = JSON.parse(document.getElementById('stats').textContent);
-  var fmt = function (n) { return n.toLocaleString('en-US'); };
+  var H = d.health || {};
+  var fmt = function (n) { return n == null ? '–' : n.toLocaleString('en-US'); };
   var $ = function (id) { return document.getElementById(id); };
   var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  var short = function (iso) { var p = iso.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]); };
+  var short = function (iso) { var p = iso.slice(0, 10).split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]); };
+  var clock = function (iso) { var h = +iso.slice(11, 13), m = iso.slice(14, 16); return (h % 12 || 12) + ':' + m + (h >= 12 ? ' PM' : ' AM'); };
+  var hourLabel = function (h) { return (h % 12 || 12) + (h >= 12 ? ' PM' : ' AM'); };
+  function chip(cls, text) { var s = document.createElement('span'); s.className = cls; s.textContent = text; return s; }
 
   var gen = new Date(d.generated_at);
   var manila = new Date(gen.getTime() + 8 * 3600 * 1000);
   var hh = manila.getUTCHours(), mm = String(manila.getUTCMinutes()).padStart(2, '0');
-  var ampm = hh >= 12 ? 'PM' : 'AM'; hh = hh % 12 || 12;
-  $('stamp').textContent = 'Snapshot ' + MON[manila.getUTCMonth()] + ' ' + manila.getUTCDate() + ', ' + manila.getUTCFullYear() + ', ' + hh + ':' + mm + ' ' + ampm + ' Manila';
+  $('stamp').textContent = 'Snapshot ' + MON[manila.getUTCMonth()] + ' ' + manila.getUTCDate() + ', ' + manila.getUTCFullYear() + ', ' + (hh % 12 || 12) + ':' + mm + (hh >= 12 ? ' PM' : ' AM') + ' Manila';
 
-  $('k-total').textContent = fmt(d.members_total);
-  $('k-total-sub').textContent = fmt(d.online_now) + ' online at snapshot';
-  $('k-new').textContent = fmt(d.new_members_14d);
-  var prev = d.new_members_prev_14d, pct = prev ? Math.round((d.new_members_14d - prev) / prev * 100) : 0;
-  var sub = $('k-new-sub');
-  var chip = document.createElement('span');
-  chip.className = 'delta ' + (pct < 0 ? 'down' : 'up');
-  chip.textContent = (pct > 0 ? '+' : '') + pct + '%';
-  sub.appendChild(chip);
-  sub.appendChild(document.createTextNode(' vs ' + fmt(prev) + ' the 14 days before'));
-  $('k-active').textContent = fmt(d.active_members_30d);
-  $('k-active-sub').textContent = Math.round(d.active_members_30d / d.members_total * 100) + '% of members · ' + fmt(d.active_members_14d) + ' in the last 14 days';
-  $('k-msgs').textContent = fmt(d.messages_30d);
-  $('k-msgs-sub').textContent = 'About ' + fmt(Math.round(d.messages_30d / 30)) + ' a day';
-
-  var avg = Math.round(d.joins_by_day.slice(0, -1).reduce(function (s, x) { return s + x.joins; }, 0) / (d.joins_by_day.length - 1));
-  $('c-joins-note').textContent = 'About ' + avg + ' a day. The last bar is today so far.';
-  $('f-online').textContent = 'Discord reports ' + fmt(d.members_reported_by_discord) + ' members including bots.';
-
-  function niceMax(v) {
-    var steps = [10, 20, 25, 40, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];
-    for (var i = 0; i < steps.length; i++) if (steps[i] >= v) return steps[i];
-    return Math.ceil(v / 1000) * 1000;
+  // Support headline
+  var S = H.support || { weeks: [] }, w0 = S.weeks[0] || {}, w1 = S.weeks[1] || {};
+  $('h-team').innerHTML = (w0.team_answered_pct == null ? '–' : w0.team_answered_pct) + '<small>%</small>';
+  var ts = $('h-team-sub');
+  if (w0.team_answered_pct != null && w1.team_answered_pct != null) {
+    var dp = w0.team_answered_pct - w1.team_answered_pct;
+    ts.appendChild(chip('delta ' + (dp < 0 ? 'down' : 'up'), (dp > 0 ? '+' : '') + dp + ' pts'));
+    ts.appendChild(document.createTextNode(' vs the week before · ' + fmt(w0.questions) + ' questions'));
   }
+  $('h-time').innerHTML = (w0.median_team_reply_min == null ? '–' : w0.median_team_reply_min) + '<small>min</small>';
+  $('h-time-sub').textContent = 'Median, when the team replied · ' + (w0.within_1h_pct == null ? '–' : w0.within_1h_pct) + '% of all questions got a team reply within an hour';
+  $('h-unans').textContent = fmt(S.unanswered_7d);
+  $('h-unans-sub').textContent = (w0.unanswered_pct == null ? '–' : w0.unanswered_pct) + '% of questions · ' + fmt(S.waiting_under_12h) + ' newer ones still waiting';
+
+  var F = H.safety || { list: [], reports_list: [] };
+  $('h-rep').textContent = fmt(F.reports_7d);
+  var rs = $('h-rep-sub');
+  if (F.reports_no_team_reply) rs.appendChild(chip('pill bad', F.reports_no_team_reply + ' without a team reply'));
+  else rs.appendChild(chip('pill ok', 'All got a team reply'));
+  rs.appendChild(document.createTextNode(' · ' + fmt(F.flags_7d) + ' spam or scam signal' + (F.flags_7d === 1 ? '' : 's')));
+
   var NS = 'http://www.w3.org/2000/svg';
   function el(tag, attrs, text) {
     var e = document.createElementNS(NS, tag);
@@ -158,11 +226,118 @@ footer p { margin: 0; max-width: 90ch; }
     if (text != null) e.textContent = text;
     return e;
   }
+
+  // Answer rate by week (stacked: team, then member-only)
+  (function () {
+    var weeks = S.weeks.slice().reverse(), W = 520, H2 = 190, L = 34, R = 8, T = 16, B = 30;
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H2, role: 'img', 'aria-label': 'Answer rate by week' });
+    var y = function (v) { return T + (H2 - T - B) * (1 - v / 100); };
+    [0, 25, 50, 75, 100].forEach(function (v) {
+      svg.appendChild(el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: 'var(--rule)', 'stroke-width': 1 }));
+      svg.appendChild(el('text', { x: L - 6, y: y(v) + 3, 'text-anchor': 'end' }, v + '%'));
+    });
+    var slot = (W - L - R) / weeks.length, bw = slot * 0.5;
+    weeks.forEach(function (wk, i) {
+      if (wk.team_answered_pct == null) return;
+      var x = L + i * slot + (slot - bw) / 2, team = wk.team_answered_pct, other = Math.max(0, wk.anyone_answered_pct - team);
+      svg.appendChild(el('rect', { x: x, y: y(team), width: bw, height: y(0) - y(team), fill: 'var(--accent)' }));
+      svg.appendChild(el('rect', { x: x, y: y(team + other), width: bw, height: y(0) - y(other), fill: 'var(--accent-soft)' }));
+      svg.appendChild(el('text', { x: x + bw / 2, y: y(team + other) - 5, 'text-anchor': 'middle', class: 'val' }, team + '% · ' + wk.anyone_answered_pct + '%'));
+      svg.appendChild(el('text', { x: x + bw / 2, y: H2 - 16, 'text-anchor': 'middle' }, short(wk.start) + '–' + short(wk.end).split(' ')[1]));
+      svg.appendChild(el('text', { x: x + bw / 2, y: H2 - 4, 'text-anchor': 'middle' }, wk.questions + ' Qs'));
+    });
+    $('c-weeks').appendChild(svg);
+  })();
+
+  // Coverage heat strips
+  (function () {
+    var hours = H.coverage || [], heat = $('heat');
+    if (!hours.length) return;
+    var maxM = Math.max.apply(null, hours.map(function (h) { return h.member_msgs; })) || 1;
+    var maxT = Math.max.apply(null, hours.map(function (h) { return h.team_msgs; })) || 1;
+    function row(label, val, color, title) {
+      var l = document.createElement('div'); l.className = 'rl'; l.textContent = label; heat.appendChild(l);
+      hours.forEach(function (h) {
+        var c = document.createElement('div'); c.className = 'c'; var v = val(h);
+        if (v != null) c.style.background = 'color-mix(in srgb, ' + color + ' ' + Math.round(8 + 92 * v) + '%, var(--wash))';
+        c.title = hourLabel(h.hour) + ': ' + title(h); heat.appendChild(c);
+      });
+    }
+    row('Members', function (h) { return h.member_msgs / maxM; }, 'var(--accent-2)', function (h) { return fmt(h.member_msgs) + ' member messages'; });
+    row('Team', function (h) { return h.team_msgs / maxT; }, 'var(--accent)', function (h) { return fmt(h.team_msgs) + ' team messages'; });
+    row('Answered', function (h) { return h.team_answered_pct == null ? null : h.team_answered_pct / 100; }, 'var(--up)',
+        function (h) { return h.team_answered_pct == null ? 'too few questions' : h.team_answered_pct + '% of questions got a team reply'; });
+    var sp = document.createElement('div'); heat.appendChild(sp);
+    hours.forEach(function (h) { var t = document.createElement('div'); t.className = 'hl'; t.textContent = h.hour % 6 === 0 ? hourLabel(h.hour).replace(' ', '') : ''; heat.appendChild(t); });
+    // Weakest stretch: lowest team share of activity across 3 consecutive hours with real member traffic
+    var best = null;
+    for (var i = 0; i < 24; i++) {
+      var hs = [hours[i], hours[(i + 1) % 24], hours[(i + 2) % 24]];
+      var m = hs.reduce(function (s, h) { return s + h.member_msgs; }, 0), t = hs.reduce(function (s, h) { return s + h.team_msgs; }, 0);
+      var q = hs.reduce(function (s, h) { return s + h.questions; }, 0);
+      if (m < 300) continue;
+      var r = t / m; if (!best || r < best.r) best = { r: r, start: i, t: t, q: q };
+    }
+    $('heat-note').textContent = 'Last 30 days, Manila time. Darker means busier.' + (best ? ' Thinnest team coverage: ' + hourLabel(best.start) + ' to ' + hourLabel((best.start + 3) % 24) + ', with ' + fmt(best.t) + ' team messages against ' + fmt(best.q) + ' member questions.' : '');
+  })();
+
+  function list(target, rows, render, emptyText) {
+    var ul = $(target);
+    if (!rows || !rows.length) { var p = document.createElement('p'); p.className = 'empty'; p.textContent = emptyText; ul.replaceWith(p); return; }
+    rows.forEach(function (r) {
+      var li = document.createElement('li');
+      var w = document.createElement('span'); w.className = 'when'; w.textContent = short(r.asked || r.when) + ', ' + clock(r.asked || r.when); li.appendChild(w);
+      var what = document.createElement('span'); what.className = 'what'; render(r, what); li.appendChild(what);
+      var a = document.createElement('a'); a.href = r.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open'; li.appendChild(a);
+      ul.appendChild(li);
+    });
+  }
+  var TYPE = { faq: ['General', 'quiet'], account: ['Account', 'warn'], judgment: ['Needs a decision', 'bad'] };
+  list('l-unans', S.unanswered_list, function (r, w) {
+    w.appendChild(document.createTextNode(r.q || 'Question'));
+    var m = document.createElement('span'); m.className = 'meta';
+    var t = TYPE[r.type] || ['Question', 'quiet']; m.appendChild(chip('pill ' + t[1], t[0])); m.appendChild(document.createTextNode(' #' + r.channel)); w.appendChild(m);
+  }, 'Every question from the last 7 days got a reply.');
+  list('l-rep', F.reports_list, function (r, w) {
+    w.appendChild(document.createTextNode(r.q || 'Report'));
+    var m = document.createElement('span'); m.className = 'meta';
+    m.appendChild(chip('pill ' + (r.status === 'team replied' ? 'ok' : r.status === 'no reply' ? 'bad' : 'warn'),
+      r.status === 'team replied' ? 'Team replied' : r.status === 'no reply' ? 'No reply' : 'Only a member replied'));
+    m.appendChild(document.createTextNode(' #' + r.channel)); w.appendChild(m);
+  }, 'No members asked the mods to step in this week.');
+  $('flags-note').textContent = 'Messages from the last 7 days that are still visible. Weekly totals, oldest first: ' + (F.weekly || []).slice().reverse().join(', ') + '.';
+  list('l-flags', F.list, function (r, w) {
+    w.appendChild(document.createTextNode(r.excerpt || '(no text)'));
+    var m = document.createElement('span'); m.className = 'meta';
+    r.reasons.forEach(function (x) { m.appendChild(chip('pill warn', x)); m.appendChild(document.createTextNode(' ')); });
+    m.appendChild(document.createTextNode(r.author + ' · #' + r.channel)); w.appendChild(m);
+  }, 'Nothing flagged in the last 7 days.');
+
+  // Size and activity
+  $('k-total').textContent = fmt(d.members_total);
+  $('k-total-sub').textContent = fmt(d.online_now) + ' online at snapshot';
+  $('k-new').textContent = fmt(d.new_members_14d);
+  var prev = d.new_members_prev_14d, pct = prev ? Math.round((d.new_members_14d - prev) / prev * 100) : 0, sub = $('k-new-sub');
+  sub.appendChild(chip('delta ' + (pct < 0 ? 'down' : 'up'), (pct > 0 ? '+' : '') + pct + '%'));
+  sub.appendChild(document.createTextNode(' vs ' + fmt(prev) + ' the 14 days before'));
+  $('k-active').textContent = fmt(d.active_members_30d);
+  $('k-active-sub').textContent = Math.round(d.active_members_30d / d.members_total * 100) + '% of members · ' + fmt(d.active_members_14d) + ' in the last 14 days';
+  $('k-msgs').textContent = fmt(d.messages_30d);
+  $('k-msgs-sub').textContent = 'About ' + fmt(Math.round(d.messages_30d / 30)) + ' a day';
+  var avg = Math.round(d.joins_by_day.slice(0, -1).reduce(function (s, x) { return s + x.joins; }, 0) / (d.joins_by_day.length - 1));
+  $('c-joins-note').textContent = 'About ' + avg + ' a day. The last bar is today so far.';
+  $('f-online').textContent = 'Discord reports ' + fmt(d.members_reported_by_discord) + ' members including bots. Total members excludes bots.';
+
+  function niceMax(v) {
+    var steps = [10, 20, 25, 40, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];
+    for (var i = 0; i < steps.length; i++) if (steps[i] >= v) return steps[i];
+    return Math.ceil(v / 1000) * 1000;
+  }
   function bars(target, rows, key) {
-    var W = 520, H = 200, L = 36, R = 8, T = 18, B = 26;
+    var W = 520, H3 = 200, L = 36, R = 8, T = 18, B = 26;
     var max = niceMax(Math.max.apply(null, rows.map(function (r) { return r[key]; })));
-    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': target.previousElementSibling.textContent });
-    var y = function (v) { return T + (H - T - B) * (1 - v / max); };
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H3, role: 'img', 'aria-label': target.previousElementSibling.textContent });
+    var y = function (v) { return T + (H3 - T - B) * (1 - v / max); };
     for (var i = 0; i <= 4; i++) {
       var v = max * i / 4, yy = y(v);
       svg.appendChild(el('line', { x1: L, x2: W - R, y1: yy, y2: yy, stroke: 'var(--rule)', 'stroke-width': 1 }));
@@ -172,10 +347,9 @@ footer p { margin: 0; max-width: 90ch; }
     var peak = rows.reduce(function (a, r, i) { return r[key] > rows[a][key] ? i : a; }, 0);
     rows.forEach(function (r, i) {
       var x = L + i * slot + (slot - bw) / 2, last = i === n - 1;
-      svg.appendChild(el('rect', { x: x, y: y(r[key]), width: bw, height: Math.max(0, y(0) - y(r[key])), rx: 2,
-        fill: 'var(--accent)', 'fill-opacity': last ? 0.35 : 0.85 }));
+      svg.appendChild(el('rect', { x: x, y: y(r[key]), width: bw, height: Math.max(0, y(0) - y(r[key])), rx: 2, fill: 'var(--accent)', 'fill-opacity': last ? 0.35 : 0.85 }));
       if (i === peak || last) svg.appendChild(el('text', { x: x + bw / 2, y: y(r[key]) - 5, 'text-anchor': 'middle', class: 'val' }, fmt(r[key])));
-      if (i % 2 === 1 || last) svg.appendChild(el('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, last ? 'Today' : short(r.day)));
+      if (i % 2 === 1 || last) svg.appendChild(el('text', { x: x + bw / 2, y: H3 - 8, 'text-anchor': 'middle' }, last ? 'Today' : short(r.day)));
     });
     target.appendChild(svg);
   }
@@ -183,8 +357,6 @@ footer p { margin: 0; max-width: 90ch; }
   bars($('c-msgs'), d.messages_by_day, 'messages');
 
   function td(text, cls) { var c = document.createElement('td'); if (cls) c.className = cls; if (text != null) c.textContent = text; return c; }
-  function lastActive(s) { return s ? short(s) : '—'; }
-
   var top = d.top_members, maxM = top.length ? top[0].msgs_30d : 1, tb = document.querySelector('#t-members tbody');
   top.forEach(function (r, i) {
     var tr = document.createElement('tr');
@@ -192,28 +364,23 @@ footer p { margin: 0; max-width: 90ch; }
     var nm = td(r.name, 'name'); nm.title = r.name; tr.appendChild(nm);
     var c = td(fmt(r.msgs_30d), 'n');
     var b = document.createElement('span'); b.className = 'bar'; b.style.width = Math.max(4, Math.round(48 * r.msgs_30d / maxM)) + 'px';
-    var tk = document.createElement('span'); tk.className = 'track'; tk.appendChild(b);
-    c.appendChild(tk); tr.appendChild(c);
+    var tk = document.createElement('span'); tk.className = 'track'; tk.appendChild(b); c.appendChild(tk); tr.appendChild(c);
     tr.appendChild(td(fmt(r.msgs_14d), 'n'));
-    tr.appendChild(td(lastActive(r.last_active), 'muted'));
+    tr.appendChild(td(r.last_active ? short(r.last_active) : '—', 'muted'));
     tb.appendChild(tr);
   });
-
   var tt = document.querySelector('#t-team tbody');
   d.team.forEach(function (r) {
     var tr = document.createElement('tr');
     var nm = td(r.name, 'name'); nm.title = r.name; tr.appendChild(nm);
-    var rc = td(null), p = document.createElement('span');
-    p.className = 'pill ' + (r.kind === 'staff' ? 'team' : 'rev'); p.textContent = r.kind === 'staff' ? 'Team' : 'Reviewer';
-    rc.appendChild(p); tr.appendChild(rc);
+    var rc = td(null); rc.appendChild(chip('pill ' + (r.kind === 'staff' ? 'team' : 'rev'), r.kind === 'staff' ? 'Team' : 'Reviewer')); tr.appendChild(rc);
     if (r.msgs_30d === 0) {
-      var q = td(null, 'n'); q.colSpan = 2; var s = document.createElement('span'); s.className = 'pill quiet'; s.textContent = 'No messages';
-      q.appendChild(s); tr.appendChild(q);
+      var q = td(null, 'n'); q.colSpan = 2; q.appendChild(chip('pill quiet', 'No messages')); tr.appendChild(q);
     } else {
       tr.appendChild(td(fmt(r.msgs_30d), 'n'));
       tr.appendChild(td(fmt(r.msgs_14d), 'n'));
     }
-    tr.appendChild(td(lastActive(r.last_active), 'muted'));
+    tr.appendChild(td(r.last_active ? short(r.last_active) : '—', 'muted'));
     tt.appendChild(tr);
   });
 })();

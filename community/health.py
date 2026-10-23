@@ -191,10 +191,22 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
                   "excerpt": _excerpt(x["m"].get("content")), "link": link(x["cid"], x["m"]["id"])}
                  for x, rs in items if x["ts"] >= week_ago][:30]
 
+    # Members asking moderators to step in (conduct, scams, harassment), from the labeled questions
+    report_re = re.compile(r"(kick|mute|\bban|racis|harass|scam|spam|disruptive|arguing|toxic|report|threat|insult|"
+                           r"bully|abus|curse|fake|impersonat|fraud|stolen|bott)", re.I)
+    reports = [(q, d, any_, asked) for q, d, any_, asked in info
+               if asked >= week_ago and report_re.search(q.get("qt") or "") and q.get("t") in ("T16", "T12", "T17", "T1", "T2")]
+    reports_list = [{"q": q.get("qt"), "channel": q["ch"].split(" > ")[0],
+                     "asked": asked.astimezone(MANILA).isoformat(timespec="minutes"),
+                     "status": "team replied" if d is not None else ("someone replied" if any_ else "no reply"),
+                     "link": link(q["cid"], q["id"])} for q, d, any_, asked in sorted(reports, key=lambda x: x[3], reverse=True)]
+
     return {
         "support": {"weeks": weeks, "unanswered_7d": len(unanswered), "unanswered_list": unanswered_list,
                     "waiting_under_12h": waiting, "labels_through": max((r["ts"] for r in labels.values()), default=None)},
         "coverage": hours,
         "safety": {"flags_7d": sum(1 for x, _ in items if x["ts"] >= week_ago), "weekly": weekly_flags,
-                   "by_reason_7d": dict(reason_counts), "list": flag_list},
+                   "by_reason_7d": dict(reason_counts), "list": flag_list,
+                   "reports_7d": len(reports_list), "reports_no_team_reply": sum(1 for r in reports_list if r["status"] != "team replied"),
+                   "reports_list": reports_list[:20]},
     }
