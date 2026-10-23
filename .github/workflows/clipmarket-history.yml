@@ -1,0 +1,53 @@
+name: ClipMarket history (one-time)
+
+# Reads the ClipMarket server's full history. Results go to data/clipmarket/,
+# kept separate from the Viral Tasks data in data/.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "count (free, no AI), backfill (label everything, half price), resume (collect an existing batch)"
+        required: true
+        default: count
+        type: choice
+        options: [count, backfill, resume]
+      batch_id:
+        description: "For resume: the existing batch id"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipmarket-history
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      DISCORD_GUILD_ID: ${{ secrets.CM_GUILD_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DATA_DIR: data/clipmarket
+      BATCH_ID: ${{ inputs.batch_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - if: inputs.mode == 'count'
+        run: python count_history.py
+      - if: inputs.mode != 'count'
+        run: python -m community.run ${{ inputs.mode }}
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git add data/clipmarket || true
+          git commit -m "ClipMarket history: ${{ inputs.mode }} $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase origin main && git push

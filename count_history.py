@@ -186,7 +186,9 @@ def main():
     }
 
     os.makedirs("data", exist_ok=True)
-    with open("data/history_counts.json", "w") as f:
+    out_dir = os.environ.get("DATA_DIR", "data")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "history_counts.json"), "w") as f:
         json.dump(result, f, indent=2)
 
     # Human-readable summary on the Actions run page.

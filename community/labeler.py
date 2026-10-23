@@ -1,6 +1,7 @@
 """Turns Discord messages into compact labels with Claude."""
 
 import json
+import os
 import random
 import re
 import time
@@ -148,7 +149,7 @@ def label_direct(client, chunks, themes, workers=4):
     return labels, usage
 
 
-BATCH_LOG = "data/batches.json"
+BATCH_LOG = os.path.join(os.environ.get("DATA_DIR", "data"), "batches.json")
 
 
 def _load_batches():
@@ -160,6 +161,7 @@ def _load_batches():
 
 
 def _save_batches(d):
+    os.makedirs(os.path.dirname(BATCH_LOG) or ".", exist_ok=True)
     with open(BATCH_LOG, "w") as f:
         json.dump(d, f, indent=1)
 

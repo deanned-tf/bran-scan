@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from community import labeler
 from community.discord_api import Discord, author_kind, snowflake_from_ms
 
-DATA = "data"
+DATA = os.environ.get("DATA_DIR", "data")  # each server keeps its own folder
 LABEL_DIR = os.path.join(DATA, "labels")
 STATE = os.path.join(DATA, "state.json")
 THEMES = os.path.join(DATA, "themes.json")
