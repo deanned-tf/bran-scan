@@ -12,6 +12,10 @@ stats = json.load(open(os.path.join(d, "server_stats.json")))
 page = open("dashboard/clipmarket_status.html").read()
 page = page.replace("__STATS__", json.dumps(stats, ensure_ascii=False).replace("</", "<\\/"))
 if "--full" in sys.argv:
+    # Google Sites pages are light, so the embed keeps the light palette only.
+    import re
+    page = re.sub(r"@media \(prefers-color-scheme: dark\) \{.*?\} \}\n", "", page, flags=re.S)
+    page = re.sub(r":root\[data-theme=\"dark\"\] \{.*?\}\n", "", page, flags=re.S)
     page = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n</head>\n<body>\n'
             + page + "\n</body>\n</html>\n")
