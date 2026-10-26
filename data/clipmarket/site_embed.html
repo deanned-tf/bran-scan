@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,16 +21,6 @@
 --display: "Archivo", "Segoe UI", system-ui, sans-serif;
 --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
 --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-}
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
---ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
---rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
---up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
-} }
-:root[data-theme="dark"] {
---ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
---rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-soft: #163543; --accent-2: #E58A62;
---up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 var(--body); }
@@ -341,7 +331,7 @@ fmt(c.questions) + ' questions, ' + fmt(c.no_team_reply) + ' without a team repl
 box.appendChild(e);
 }
 });
-$('wk-note').textContent = 'Last 30 days (about 4 of each weekday), Manila time. Stronger colour means more ' + V.unit + '. Hover a cell for all its numbers.';
+$('wk-note').textContent = 'Last 30 days (about 4 of each weekday), Manila time. Darker means more ' + V.unit + '. Hover a cell for all its numbers.';
 [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'); });
 }
 [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.addEventListener('click', function () { draw(b.dataset.v); }); });
