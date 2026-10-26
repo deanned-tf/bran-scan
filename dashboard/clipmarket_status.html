@@ -334,7 +334,7 @@ footer p { margin: 0; max-width: 90ch; }
           box.appendChild(e);
         }
       });
-      $('wk-note').textContent = 'Last 30 days (about 4 of each weekday), Manila time. Darker means more ' + V.unit + '. Hover a cell for all its numbers.';
+      $('wk-note').textContent = 'Last 30 days (about 4 of each weekday), Manila time. Stronger colour means more ' + V.unit + '. Hover a cell for all its numbers.';
       [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'); });
     }
     [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.addEventListener('click', function () { draw(b.dataset.v); }); });
