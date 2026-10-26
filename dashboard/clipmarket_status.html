@@ -9,7 +9,7 @@
 :root {
   --ground: #EEF1F4; --panel: #FFFFFF; --ink: #121821; --ink-2: #48525F; --ink-3: #6C7684;
   --rule: #DCE1E7; --wash: #F4F6F8;
-  --accent: #0F6E8C; --accent-soft: #DDEFF4; --accent-2: #B5502A;
+  --accent: #0B7A82; --accent-soft: #D3EEEF; --accent-2: #2B59C3;
   --up: #1E7A4F; --down: #B23A2E; --warn: #9A5B00;
   --display: "Archivo", "Segoe UI", system-ui, sans-serif;
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -315,7 +315,7 @@ footer p { margin: 0; max-width: 90ch; }
     var cell = function (dw, h) { return g[dw * 24 + h] || {}; };
     if (!g.length) { $('wk-note').textContent = 'Shows from the next Friday refresh.'; $('gaps').outerHTML = '<p class="empty">Shows from the next Friday refresh.</p>'; return; }
     var VIEWS = {
-      gap: { key: 'no_team_reply', color: 'var(--down)', unit: 'questions without a team reply' },
+      gap: { key: 'no_team_reply', color: 'var(--accent-2)', unit: 'questions without a team reply' },
       member: { key: 'member_msgs', color: 'var(--accent-2)', unit: 'member messages' },
       team: { key: 'team_msgs', color: 'var(--accent)', unit: 'team messages' }
     };
