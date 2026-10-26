@@ -24,6 +24,54 @@ def display(user, nick=None):
     return nick or user.get("global_name") or user.get("username") or "unknown"
 
 
+STAY_BUCKETS = [("Under 1 week", 0, 7), ("1–4 weeks", 7, 30), ("1–3 months", 30, 90),
+                ("3–6 months", 90, 180), ("6–12 months", 180, 365), ("Over a year", 365, 10 ** 6)]
+
+
+def member_stay(humans, joined, now, active_ids, data_dir):
+    """How long current members have been in the server, plus week-over-week churn.
+
+    Discord only lists people who are still here, so leavers are found by comparing
+    against the roster saved on the previous run (data_dir/roster.json, member IDs only).
+    """
+    import statistics
+    days = {m["user"]["id"]: (now - joined(m)).total_seconds() / 86400 for m in humans if m.get("joined_at")}
+    vals = sorted(days.values())
+    act = sorted(v for k, v in days.items() if k in active_ids)
+    out = {
+        "median_days": round(statistics.median(vals)) if vals else None,
+        "average_days": round(sum(vals) / len(vals)) if vals else None,
+        "active_median_days": round(statistics.median(act)) if act else None,
+        "buckets": [{"label": l, "members": sum(1 for v in vals if lo <= v < hi),
+                     "active": sum(1 for v in act if lo <= v < hi)} for l, lo, hi in STAY_BUCKETS],
+    }
+
+    path = os.path.join(data_dir, "roster.json")
+    hist = []
+    if os.path.exists(path):
+        hist = json.load(open(path)).get("snapshots", [])
+    ids = sorted(days)
+    snaps = [x for x in hist if x["date"] < now.date().isoformat()]
+    prev = snaps[-1] if snaps else None
+    if prev:
+        before, cur = set(prev["ids"]), set(ids)
+        left = len(before - cur)
+        # New members who joined since the last snapshot and already left can't be seen; this counts
+        # members who were here last time and are gone now.
+        out["churn"] = {"since": prev["date"], "were_here": len(before), "left": left,
+                        "left_pct": round(100 * left / len(before), 1) if before else None,
+                        "joined_and_stayed": len(cur - before)}
+    snaps.append({"date": now.date().isoformat(), "ids": ids})
+    weekly = [x["churn"] for x in snaps[:-1] if x.get("churn")]
+    if out.get("churn"):
+        snaps[-1]["churn"] = out["churn"]
+        weekly.append(out["churn"])
+    out["churn_history"] = weekly[-8:]
+    with open(path, "w") as f:
+        json.dump({"snapshots": snaps[-12:]}, f, separators=(",", ":"))
+    return out
+
+
 def main():
     dc = Discord(os.environ["DISCORD_BOT_TOKEN"], os.environ["DISCORD_GUILD_ID"])
     now = datetime.now(timezone.utc)
@@ -111,6 +159,8 @@ def main():
         "team": [row(a) for a in team_ids],
         "member_list_readable": members_ok,
     }
+    out["stay"] = member_stay(humans, joined, now, set(a for a in c30 if kinds.get(a) == "member"),
+                              os.environ.get("DATA_DIR", "data"))
     out["health"] = health.compute(per_channel, roles, lambda m: author_kind(m, roles, staff_names), members,
                                    dc.guild_id, now, os.environ.get("DATA_DIR", "data"))
     d = os.environ.get("DATA_DIR", "data")

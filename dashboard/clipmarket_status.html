@@ -88,12 +88,25 @@ td.muted, .muted { color: var(--ink-3); }
 .pill.warn { background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--warn); }
 .pill.bad { background: color-mix(in srgb, var(--down) 12%, transparent); color: var(--down); }
 .pill.ok { background: color-mix(in srgb, var(--up) 12%, transparent); color: var(--up); }
+.stay-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.stay-kpis > div { display: grid; gap: 4px; align-content: start; }
+.stay-kpis .label { font: 600 12px/1.3 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.stay-kpis .value { font: 600 30px/1 var(--display); font-variant-numeric: tabular-nums; }
+.stay-kpis .value small { font: 500 15px var(--body); color: var(--ink-3); margin-left: 3px; }
+.stay-kpis .sub { font-size: 13px; color: var(--ink-2); }
+.stay-bars { display: grid; grid-template-columns: 96px minmax(0, 1fr) 84px; gap: 6px 10px; align-items: center; font-size: 13px; }
+.stay-bars .bl { color: var(--ink-2); }
+.stay-bars .bt { height: 14px; border-radius: 3px; background: var(--wash); position: relative; overflow: hidden; }
+.stay-bars .bt i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; }
+.stay-bars .bn { font: 400 12px var(--mono); color: var(--ink-3); text-align: right; white-space: nowrap; }
+.churn-big { font: 600 30px/1 var(--display); font-variant-numeric: tabular-nums; }
+.churn-big small { font: 500 15px var(--body); color: var(--ink-3); margin-left: 3px; }
 footer { font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
 footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid2 { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .heat { grid-template-columns: 64px repeat(24, minmax(0, 1fr)); } .heat .hl { font-size: 8px; }
   .items li { grid-template-columns: minmax(0, 1fr) auto; } .items .when { grid-column: 1 / -1; } }
-@media (max-width: 420px) { .kpi .value { font-size: 28px; } .kpi { padding: 14px; } .panel { padding: 14px; } }
+@media (max-width: 420px) { .stay-kpis { grid-template-columns: 1fr; } .stay-bars { grid-template-columns: 84px minmax(0, 1fr) 72px; } .kpi .value { font-size: 28px; } .kpi { padding: 14px; } .panel { padding: 14px; } }
 </style>
 
 <div class="wrap">
@@ -153,6 +166,23 @@ footer p { margin: 0; max-width: 90ch; }
     <div class="kpi"><span class="label">New members, last 14 days</span><span class="value" id="k-new"></span><span class="sub" id="k-new-sub"></span></div>
     <div class="kpi"><span class="label">Members who posted, 30 days</span><span class="value" id="k-active"></span><span class="sub" id="k-active-sub"></span></div>
     <div class="kpi"><span class="label">Messages, 30 days</span><span class="value" id="k-msgs"></span><span class="sub" id="k-msgs-sub"></span></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>How long members stay</h2>
+      <div class="stay-kpis">
+        <div><span class="label">Median time in the server</span><span class="value" id="s-med"></span><span class="sub" id="s-med-sub"></span></div>
+        <div><span class="label">Median for members who posted, 30 days</span><span class="value" id="s-act"></span><span class="sub" id="s-act-sub"></span></div>
+      </div>
+      <div class="stay-bars" id="s-bars"></div>
+      <p class="note">Current members only, by how long since they joined. The dark part of each bar is members who posted in the last 30 days.</p>
+    </div>
+    <div class="panel">
+      <h2>Members leaving each week</h2>
+      <div id="s-churn"></div>
+      <p class="note" id="s-churn-note"></p>
+    </div>
   </section>
 
   <section class="grid2">
@@ -327,6 +357,49 @@ footer p { margin: 0; max-width: 90ch; }
   var avg = Math.round(d.joins_by_day.slice(0, -1).reduce(function (s, x) { return s + x.joins; }, 0) / (d.joins_by_day.length - 1));
   $('c-joins-note').textContent = 'About ' + avg + ' a day. The last bar is today so far.';
   $('f-online').textContent = 'Discord reports ' + fmt(d.members_reported_by_discord) + ' members including bots. Total members excludes bots.';
+
+  // How long members stay
+  (function () {
+    var st = d.stay; if (!st) { $('s-bars').closest('.panel').querySelector('.note').textContent = 'Shows from the next Friday refresh.'; return; }
+    var dur = function (n) { if (n == null) return '–'; return n < 60 ? n + '<small>days</small>' : (Math.round(n / 3.04) / 10) + '<small>months</small>'; };
+    $('s-med').innerHTML = dur(st.median_days);
+    $('s-med-sub').textContent = 'Average ' + fmt(st.average_days) + ' days';
+    $('s-act').innerHTML = dur(st.active_median_days);
+    $('s-act-sub').textContent = st.active_median_days != null && st.median_days != null
+      ? (st.active_median_days >= st.median_days ? 'Talkers have been here longer than average' : 'Talkers are mostly newer members') : '';
+    var max = Math.max.apply(null, st.buckets.map(function (b) { return b.members; })) || 1, bars = $('s-bars');
+    st.buckets.forEach(function (b) {
+      var l = document.createElement('span'); l.className = 'bl'; l.textContent = b.label; bars.appendChild(l);
+      var t = document.createElement('span'); t.className = 'bt';
+      var a = document.createElement('i'); a.style.width = (100 * b.members / max) + '%'; a.style.background = 'var(--accent-soft)'; t.appendChild(a);
+      var c = document.createElement('i'); c.style.width = (100 * b.active / max) + '%'; c.style.background = 'var(--accent)'; t.appendChild(c);
+      bars.appendChild(t);
+      var n = document.createElement('span'); n.className = 'bn'; n.textContent = fmt(b.members) + ' · ' + fmt(b.active); bars.appendChild(n);
+    });
+    var box = $('s-churn'), hist = st.churn_history || [], ch = st.churn;
+    if (!ch) {
+      box.innerHTML = '<p class="empty">Starts with the next Friday refresh.</p>';
+      $('s-churn-note').textContent = 'Discord only lists people who are still here, so each Friday we save who is in the server and count who has gone since the week before. The first weekly number appears the Friday after tracking starts.';
+      return;
+    }
+    var big = document.createElement('div'); big.className = 'churn-big'; big.innerHTML = ch.left_pct + '<small>% left</small>'; box.appendChild(big);
+    var sub = document.createElement('p'); sub.className = 'note';
+    sub.textContent = fmt(ch.left) + ' of ' + fmt(ch.were_here) + ' members here on ' + short(ch.since) + ' have left · ' + fmt(ch.joined_and_stayed) + ' new members joined and are still here';
+    box.appendChild(sub);
+    if (hist.length > 1) {
+      var W = 520, H2 = 120, L = 30, B = 22, T = 12, m = Math.max.apply(null, hist.map(function (x) { return x.left_pct; })) || 1;
+      var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H2, role: 'img', 'aria-label': 'Weekly share of members who left' });
+      var slot = (W - L) / hist.length, bw = slot * 0.5;
+      hist.forEach(function (x, i) {
+        var h = (H2 - T - B) * x.left_pct / m, xx = L + i * slot + (slot - bw) / 2;
+        svg.appendChild(el('rect', { x: xx, y: H2 - B - h, width: bw, height: h, fill: 'var(--accent-2)', rx: 2 }));
+        svg.appendChild(el('text', { x: xx + bw / 2, y: H2 - B - h - 4, 'text-anchor': 'middle', class: 'val' }, x.left_pct + '%'));
+        svg.appendChild(el('text', { x: xx + bw / 2, y: H2 - 6, 'text-anchor': 'middle' }, 'from ' + short(x.since)));
+      });
+      var c = document.createElement('div'); c.className = 'chart'; c.appendChild(svg); box.appendChild(c);
+    }
+    $('s-churn-note').textContent = 'Lower is better. Week over week, counted from who was in the server at the previous Friday snapshot.';
+  })();
 
   function niceMax(v) {
     var steps = [10, 20, 25, 40, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];

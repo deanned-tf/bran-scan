@@ -203,6 +203,7 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
 
     return {
         "support": {"weeks": weeks, "unanswered_7d": len(unanswered), "unanswered_list": unanswered_list,
+                    "unanswered_by_type_7d": dict(Counter(x[0].get("q") for x in unanswered)),
                     "waiting_under_12h": waiting, "labels_through": max((r["ts"] for r in labels.values()), default=None)},
         "coverage": hours,
         "safety": {"flags_7d": sum(1 for x, _ in items if x["ts"] >= week_ago), "weekly": weekly_flags,
