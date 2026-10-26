@@ -116,6 +116,36 @@ header.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-cont
 .heat { display: grid; grid-template-columns: 40px repeat(12, minmax(22px, 1fr)); gap: 3px; min-width: 460px; font: 11px var(--mono); color: var(--ink-3); align-items: center; }
 .heat i { display: block; height: 24px; border-radius: 4px; background: var(--accent); }
 
+.recs { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+.rec { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; background: var(--surface); }
+.rec.done { background: var(--soft); }
+.rec.done h3 { text-decoration: line-through; color: var(--ink-3); }
+.rec-top { display: flex; gap: 12px; align-items: flex-start; }
+.rec-top .rank { font: 600 13px var(--mono); color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 2px 7px; flex: none; }
+.rec-top h3 { flex: 1; min-width: 0; font-size: 17px; font-family: var(--display); }
+.rec dl { margin: 0; display: grid; grid-template-columns: minmax(80px, auto) minmax(0, 1fr); gap: 6px 14px; font-size: 14px; }
+.rec dt { color: var(--ink-3); font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding-top: 2px; }
+.rec dd { margin: 0; }
+.tick { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 14px; }
+.tick input { width: 20px; height: 20px; accent-color: var(--good); margin: 0; flex: none; cursor: pointer; }
+.tick input:disabled { cursor: not-allowed; }
+.tick label { font-weight: 600; cursor: pointer; }
+.tick .muted { font-size: 12.5px; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { font: 500 13px/1 var(--body); color: var(--ink-2); background: var(--surface); border: 0; padding: 10px 12px; min-height: 40px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.wk { display: grid; grid-template-columns: 40px repeat(24, minmax(18px, 1fr)); gap: 2px; align-items: center; min-width: 600px; font: 10.5px var(--mono); color: var(--ink-3); }
+.wk .rl { font: 500 12px var(--body); color: var(--ink-2); }
+.wk i { display: block; height: 26px; border-radius: 3px; background: var(--soft); }
+.wk .hl { white-space: nowrap; }
+.gaps { margin: 0; padding: 0; list-style: none; counter-reset: g; display: flex; flex-direction: column; }
+.gaps li { counter-increment: g; display: grid; grid-template-columns: 24px 130px minmax(0, 1fr); gap: 2px 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; align-items: baseline; }
+.gaps li:first-child { border-top: 0; }
+.gaps li::before { content: counter(g); font: 600 13px var(--mono); color: var(--accent); grid-row: span 2; }
+.gaps .gw { font-weight: 600; white-space: nowrap; }
+.gaps .meta { grid-column: 3; font-size: 12.5px; color: var(--ink-3); }
+@media (max-width: 520px) { .gaps li { grid-template-columns: 24px minmax(0, 1fr); } .gaps .gn, .gaps .meta { grid-column: 2; } .rec dl { grid-template-columns: 1fr; gap: 2px; } .rec dd { margin-bottom: 6px; } }
 table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
 th { text-align: left; font: 500 12.5px var(--body); color: var(--ink-3); padding: 8px 10px 8px 0; }
 td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
@@ -139,7 +169,9 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
 (() => {
   const RANGES = [["30d", "30 days"], ["90d", "90 days"], ["1y", "1 year"], ["all", "All time"]];
   const SERIES = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6"];
-  let D = null, range = "30d", picked = null;
+  let D = null, range = "30d", picked = null, hv = "gap";
+  // Shared "done" ticks on recommendations live in the artifact's db (collection "recs", one doc per recommendation id).
+  let DB = null, USER = null, myId = null, canTick = false, ticks = {}, names = {};
   try { range = localStorage.getItem("vt-range") || "30d"; } catch (e) {}
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -171,6 +203,83 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
       ${tile("New members posting", fmt(p.new_members.value), cmp("new_members"))}
       ${tile("Questions asked", fmt(p.questions.value), cmp("questions"))}
     </div>`;
+  }
+
+  function tickNote(t) {
+    if (!DB) return "Ticks show when you're signed in to Claude.";
+    if (t && t.done) {
+      const who = t.by && names[t.by] ? ` by ${esc(names[t.by])}` : "";
+      const when = t.at ? ` on ${esc(new Date(t.at).toLocaleDateString("en-US", { month: "short", day: "numeric" }))}` : "";
+      return `Ticked off${who}${when}`;
+    }
+    return canTick ? "Tick when the team has done this." : "View only: you can't change ticks.";
+  }
+
+  function recCard(r, i) {
+    const t = ticks[r.id], done = !!(t && t.done), id = "tick-" + esc(r.id);
+    return `<article class="rec${done ? " done" : ""}">
+      <div class="rec-top"><span class="rank">${i + 1}</span><h3>${esc(r.title)}</h3></div>
+      <dl><dt>Do</dt><dd>${esc(r.action)}</dd><dt>Why</dt><dd>${esc(r.why)}</dd>
+        <dt>Expected</dt><dd>${esc(r.expected)}</dd><dt>Watch</dt><dd>${esc(r.watch)}</dd></dl>
+      <div class="tick"><input type="checkbox" id="${id}" data-rec="${esc(r.id)}"${done ? " checked" : ""}${canTick ? "" : " disabled"}>
+        <label for="${id}">Done</label><span class="muted">${tickNote(t)}</span></div></article>`;
+  }
+
+  function recs() {
+    const R = D.recommendations || [];
+    if (!R.length) return "";
+    return `<section class="panel" id="recs">
+      <div class="panel-head"><span class="eyebrow">This week</span><h2>Top ${R.length} things to do</h2>
+        <p class="muted">Picked by fixed rules from the numbers on this page (no AI), ranked by members affected per week. Refreshed daily. Ticks are shared with everyone who can open this page and stay while the recommendation is showing.</p></div>
+      <div class="recs">${R.map(recCard).join("")}</div></section>`;
+  }
+
+  function bindTicks() {
+    document.querySelectorAll("#recs input[data-rec]").forEach(cb => cb.onchange = async () => {
+      if (!DB || !canTick) { cb.checked = !cb.checked; return; }
+      const rid = cb.dataset.rec, prev = ticks[rid];
+      ticks[rid] = { done: cb.checked, at: new Date().toISOString(), by: myId };
+      paintRecs();
+      try { await DB.collection("recs").doc(rid).set(ticks[rid]); }
+      catch (e) {
+        if (prev) ticks[rid] = prev; else delete ticks[rid];
+        if (e && e.code === "invalid_argument") canTick = false;
+        paintRecs();
+      }
+    });
+  }
+
+  function paintRecs() {
+    const el = document.getElementById("recs");
+    if (!el || !D) return;
+    el.outerHTML = recs();
+    bindTicks();
+  }
+
+  async function resolveNames() {
+    if (!USER) return;
+    const ids = [...new Set(Object.values(ticks).map(t => t && t.by).filter(Boolean))];
+    if (!ids.length) return;
+    try { const ps = await USER.profiles(ids); ids.forEach(id => { names[id] = (ps[id] && ps[id].name) || "someone"; }); } catch (e) {}
+  }
+
+  async function initTicks() {
+    try {
+      if (!window.claude || !window.claude.use) return;
+      const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+      if (!db) return;
+      DB = db; USER = user;
+      if (user) {
+        myId = await user.id();
+        canTick = (await user.can("data.write")) !== false;
+      } else canTick = true;
+      paintRecs();
+      db.collection("recs").onSnapshot(s => {
+        ticks = {};
+        s.docs.forEach(d => { if (d.exists) ticks[d.id] = d.data(); });
+        resolveNames().then(paintRecs);
+      }, () => {});
+    } catch (e) {}
   }
 
   function support(w) {
@@ -302,6 +411,66 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
     </section>`;
   }
 
+  const HOUR = h => `${h % 12 || 12}${h < 12 ? "a" : "p"}`;
+  const HOUR_LONG = h => `${h % 12 || 12} ${h < 12 ? "AM" : "PM"}`;
+  const HV = {
+    gap: { key: "no_team_reply", color: "--rise", label: "Questions without a team reply", unit: "member questions with no reply from the team" },
+    member: { key: "member_msgs", color: "--s3", label: "Member messages", unit: "member messages" },
+    team: { key: "team_msgs", color: "--accent", label: "Team messages", unit: "team messages" },
+  };
+
+  function coverage() {
+    const g = D.coverage_week;
+    if (!g || !g.length) return heat();
+    const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    const cell = (dw, h) => g[dw * 24 + h] || {};
+    const V = HV[hv], max = Math.max(...g.map(c => c[V.key] || 0), 1), n = D.coverage_week_days || 30;
+    let grid = `<span></span>${Array.from({ length: 24 }, (_, h) => `<span class="hl">${h % 3 === 0 ? HOUR(h) : ""}</span>`).join("")}`;
+    days.forEach((dn, dw) => {
+      grid += `<span class="rl">${dn}</span>`;
+      for (let h = 0; h < 24; h++) {
+        const c = cell(dw, h), v = c[V.key] || 0;
+        const bg = v ? ` style="background:color-mix(in srgb, var(${V.color}) ${Math.round(12 + 88 * v / max)}%, var(--soft))"` : "";
+        grid += `<i${bg} title="${dn} ${HOUR_LONG(h)}: ${fmt(c.member_msgs)} member messages, ${fmt(c.team_msgs)} team messages, ${fmt(c.questions)} questions, ${fmt(c.no_team_reply)} without a team reply"></i>`;
+      }
+    });
+    // Top 5 non-overlapping 3-hour stretches by questions without a team reply
+    const blocks = [];
+    for (let dw = 0; dw < 7; dw++) for (let h = 0; h <= 21; h++) {
+      const cs = [cell(dw, h), cell(dw, h + 1), cell(dw, h + 2)], sum = k => cs.reduce((s, c) => s + (c[k] || 0), 0);
+      blocks.push({ dw, h, gap: sum("no_team_reply"), q: sum("questions"), m: sum("member_msgs"), t: sum("team_msgs") });
+    }
+    blocks.sort((a, b) => b.gap - a.gap || b.q - a.q);
+    const gaps = [];
+    blocks.forEach(b => { if (gaps.length < 5 && b.gap && !gaps.some(p => p.dw === b.dw && Math.abs(p.h - b.h) < 3)) gaps.push(b); });
+    return `<section class="panel" id="coverage">
+      <div class="panel-head" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px">
+        <div style="display:flex;flex-direction:column;gap:4px"><h2>When members post vs when the team replies</h2>
+          <p class="muted">By day and hour, Manila time, last ${n} days. Darker means more ${V.unit}. Hover a cell for all its numbers.</p></div>
+        <div class="seg" role="group" aria-label="Heatmap view">${Object.entries(HV).map(([k, x]) =>
+          `<button type="button" data-hv="${k}" aria-pressed="${k === hv}">${x.label}</button>`).join("")}</div></div>
+      <div class="scroll"><div class="wk">${grid}</div></div>
+      <div style="display:flex;flex-direction:column;gap:6px"><h3>Where to add team coverage</h3>
+        <p class="muted">The 3-hour stretches with the most member questions that got no reply from the team, last ${n} days.</p>
+        ${gaps.length ? `<ol class="gaps">${gaps.map(b => `<li><span class="gw">${days[b.dw]} ${HOUR_LONG(b.h)}–${HOUR_LONG((b.h + 3) % 24)}</span>
+          <span class="gn">${b.gap} of ${b.q} questions without a team reply</span>
+          <span class="meta">${fmt(b.t)} team messages against ${fmt(b.m)} from members</span></li>`).join("")}</ol>`
+          : `<p class="muted">Every member question in this period got a team reply.</p>`}</div>
+    </section>`;
+  }
+
+  function bindCoverage() {
+    document.querySelectorAll("[data-hv]").forEach(b => b.onclick = () => {
+      hv = b.dataset.hv;
+      const el = document.getElementById("coverage");
+      if (!el) return;
+      el.outerHTML = coverage();
+      bindCoverage();
+      const btn = document.querySelector(`[data-hv="${hv}"]`);
+      if (btn) btn.focus();
+    });
+  }
+
   function heat() {
     const g = D.heatmap_180d;
     if (!g) return "";
@@ -347,14 +516,17 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
       ${tl.summary ? `<section class="panel tldr"><span class="eyebrow">The last 30 days, in short</span><p class="big">${esc(tl.summary)}</p>
         ${tl.mood ? `<div class="mood"><span class="chip ${esc(tl.mood)}">${esc(tl.mood[0].toUpperCase() + tl.mood.slice(1))}</span><span>${esc(tl.mood_reason)}</span></div>` : ""}</section>` : ""}
       ${pulse(w)}
+      ${recs()}
       <nav class="nav" aria-label="Decisions">
         <a href="#support"><span class="eyebrow">Decision 1</span><b>More human support, or more AI?</b></a>
         <a href="#product"><span class="eyebrow">Decision 2</span><b>What do they think of the product?</b></a>
         <a href="#earners"><span class="eyebrow">Decision 3</span><b>Are proven earners giving feedback?</b></a></nav>
       ${support(w)}${product()}${earners()}
       <div class="panel-head" style="padding-top:10px"><span class="eyebrow">Context</span><h2>The community at large</h2></div>
-      ${themes(w)}${history()}${heat()}${people()}${channels()}</div>`;
+      ${themes(w)}${history()}${coverage()}${people()}${channels()}</div>`;
     document.querySelectorAll(".bubble").forEach(b => b.onclick = () => { picked = b.dataset.t; render(); });
+    bindCoverage();
+    bindTicks();
     const read = document.getElementById("hread");
     document.querySelectorAll(".hist .col").forEach(c => {
       const show = () => {
@@ -369,7 +541,7 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
 
   fetch("./dashboard.json", { cache: "no-store" })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => { D = d; if (!D.windows[range]) range = "30d"; render(); })
+    .then(d => { D = d; if (!D.windows[range]) range = "30d"; render(); initTicks(); })
     .catch(() => { document.getElementById("content").innerHTML = `<p class="state">The community data file couldn't be loaded. It refreshes every morning; try again in a few minutes.</p>`; });
 })();
 </script>

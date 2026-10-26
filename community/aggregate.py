@@ -16,7 +16,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
-from community import labeler
+from community import labeler, recommend_vt
 
 MANILA = timezone(timedelta(hours=8))
 PEOPLE = {"member", "staff", "mod"}
@@ -179,6 +179,29 @@ def heatmap(rs):
             d = r["dt"].astimezone(MANILA)
             grid[d.weekday()][d.hour // 2] += 1
     return grid
+
+
+TEAM = ("staff", "mod")
+
+
+def coverage_week(rs, by_id):
+    """Day-of-week x hour (Manila) grid for staffing: member and team messages, member
+    questions, and questions that got no reply from the team (staff or mods)."""
+    grid = [[Counter() for _ in range(24)] for _ in range(7)]
+    for r in rs:
+        d = r["dt"].astimezone(MANILA)
+        c = grid[d.weekday()][d.hour]
+        if r["kind"] == "member":
+            c["member_msgs"] += 1
+            if r.get("q"):
+                c["questions"] += 1
+                a = answer_info(r, by_id)
+                if not a or a["kind"] not in TEAM:
+                    c["no_team_reply"] += 1
+        elif r["kind"] in TEAM:
+            c["team_msgs"] += 1
+    keys = ("member_msgs", "team_msgs", "questions", "no_team_reply")
+    return [{"dow": dw, "hour": h, **{k: grid[dw][h][k] for k in keys}} for dw in range(7) for h in range(24)]
 
 
 # ---------------------------------------------------------------- people
@@ -380,6 +403,8 @@ def build(labels_dir="data/labels", out_path="data/dashboard.json", use_claude=T
         "history": hist,
         "spike_months": spikes,
         "heatmap_180d": heatmap(r180),
+        "coverage_week": coverage_week(in_window(recs, end, 90), by_id),   # 90 days: a 30-day grid is too sparse here
+        "coverage_week_days": 90,
         "product_90d": product_block(in_window(recs, end, 90)),
         "product_1y": product_block(r365),
         "people": people_block(recs, end, by_id),
@@ -427,6 +452,10 @@ def build(labels_dir="data/labels", out_path="data/dashboard.json", use_claude=T
             data["tldr"] = tldr(client, payload)
         except Exception as e:
             data["errors"].append(f"tldr: {e!r}")
+    try:
+        data["recommendations"] = recommend_vt.pick(data)
+    except Exception as e:
+        data["errors"].append(f"recommendations: {e!r}")
     with open(out_path, "w") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     return data
