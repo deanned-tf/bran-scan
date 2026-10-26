@@ -171,6 +171,7 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
   const SERIES = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6"];
   let D = null, range = "30d", picked = null, hv = "gap";
   // Shared "done" ticks on recommendations live in the artifact's db (collection "recs", one doc per recommendation id).
+  const EMBED = !!document.getElementById("pulse-data");
   let DB = null, USER = null, myId = null, canTick = false, ticks = {}, names = {};
   try { range = localStorage.getItem("vt-range") || "30d"; } catch (e) {}
 
@@ -221,8 +222,8 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
       <div class="rec-top"><span class="rank">${i + 1}</span><h3>${esc(r.title)}</h3></div>
       <dl><dt>Do</dt><dd>${esc(r.action)}</dd><dt>Why</dt><dd>${esc(r.why)}</dd>
         <dt>Expected</dt><dd>${esc(r.expected)}</dd><dt>Watch</dt><dd>${esc(r.watch)}</dd></dl>
-      <div class="tick"><input type="checkbox" id="${id}" data-rec="${esc(r.id)}"${done ? " checked" : ""}${canTick ? "" : " disabled"}>
-        <label for="${id}">Done</label><span class="muted">${tickNote(t)}</span></div></article>`;
+      ${EMBED ? "" : `<div class="tick"><input type="checkbox" id="${id}" data-rec="${esc(r.id)}"${done ? " checked" : ""}${canTick ? "" : " disabled"}>
+        <label for="${id}">Done</label><span class="muted">${tickNote(t)}</span></div>`}</article>`;
   }
 
   function recs() {
@@ -230,7 +231,7 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
     if (!R.length) return "";
     return `<section class="panel" id="recs">
       <div class="panel-head"><span class="eyebrow">This week</span><h2>Top ${R.length} things to do</h2>
-        <p class="muted">Picked by fixed rules from the numbers on this page (no AI), ranked by members affected per week. Refreshed daily. Ticks are shared with everyone who can open this page and stay while the recommendation is showing.</p></div>
+        <p class="muted">Picked by fixed rules from the numbers on this page (no AI), ranked by members affected per week. ${EMBED ? "Tick them off on the Claude version of this dashboard." : "Refreshed daily. Ticks are shared with everyone who can open this page and stay while the recommendation is showing."}</p></div>
       <div class="recs">${R.map(recCard).join("")}</div></section>`;
   }
 
@@ -511,7 +512,7 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
     rangeButtons();
     const w = D.windows[range];
     const tl = D.tldr || {};
-    document.getElementById("meta").textContent = `Data through ${D.data_through} · ${fmt(D.total_messages)} messages since ${D.first_message} · refreshed daily`;
+    document.getElementById("meta").textContent = `Data through ${D.data_through} · ${fmt(D.total_messages)} messages since ${D.first_message} · ${EMBED ? "snapshot, updated when the embed is refreshed" : "refreshed daily"}`;
     document.getElementById("content").innerHTML = `<div style="display:flex;flex-direction:column;gap:22px">
       ${tl.summary ? `<section class="panel tldr"><span class="eyebrow">The last 30 days, in short</span><p class="big">${esc(tl.summary)}</p>
         ${tl.mood ? `<div class="mood"><span class="chip ${esc(tl.mood)}">${esc(tl.mood[0].toUpperCase() + tl.mood.slice(1))}</span><span>${esc(tl.mood_reason)}</span></div>` : ""}</section>` : ""}
@@ -539,8 +540,10 @@ td { padding: 9px 10px 9px 0; border-top: 1px solid var(--line); font-variant-nu
     });
   }
 
-  fetch("./dashboard.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  // The Google Sites embed (community/build_vt_embed.py) carries its data inline instead of fetching it.
+  const inline = document.getElementById("pulse-data");
+  (inline ? Promise.resolve().then(() => JSON.parse(inline.textContent))
+          : fetch("./dashboard.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))
     .then(d => { D = d; if (!D.windows[range]) range = "30d"; render(); initTicks(); })
     .catch(() => { document.getElementById("content").innerHTML = `<p class="state">The community data file couldn't be loaded. It refreshes every morning; try again in a few minutes.</p>`; });
 })();
