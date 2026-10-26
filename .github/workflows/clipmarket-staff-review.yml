@@ -1,12 +1,12 @@
 name: ClipMarket staff review data (one-off)
 
 # Free, no AI. Pulls message text and bot details for a one-off review.
-# Output is a 1-day workflow artifact only; nothing is committed.
+# Output goes to a temporary branch (staff-review-tmp) that is deleted right after it's read.
 on:
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   run:
@@ -25,8 +25,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m community.staff_review
-      - uses: actions/upload-artifact@v4
-        with:
-          name: review
-          path: review_out/review.json
-          retention-days: 1
+      - name: Push to a temporary branch
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git checkout --orphan staff-review-tmp
+          git rm -rq --cached .
+          gzip -9 review_out/review.json
+          git add -f review_out/review.json.gz
+          git commit -qm "temporary staff review data"
+          git push -f origin staff-review-tmp
