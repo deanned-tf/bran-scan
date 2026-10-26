@@ -142,6 +142,23 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
         q_h[h] += 1
         if d is not None:
             q_team_h[h] += 1
+    # Same, split by day of week (0 = Monday), so staffing can be planned per day and hour
+    wk = defaultdict(lambda: Counter())
+    for x in msgs.values():
+        t = x["ts"].astimezone(MANILA)
+        if x["kind"] == "member":
+            wk[(t.weekday(), t.hour)]["member_msgs"] += 1
+        elif x["kind"] in ("staff", "mod"):
+            wk[(t.weekday(), t.hour)]["team_msgs"] += 1
+    for q, d, any_, asked in ready:
+        t = asked.astimezone(MANILA)
+        c = wk[(t.weekday(), t.hour)]
+        c["questions"] += 1
+        if d is None:
+            c["no_team_reply"] += 1
+    week_grid = [{"dow": dw, "hour": h, "member_msgs": wk[(dw, h)]["member_msgs"], "team_msgs": wk[(dw, h)]["team_msgs"],
+                  "questions": wk[(dw, h)]["questions"], "no_team_reply": wk[(dw, h)]["no_team_reply"]}
+                 for dw in range(7) for h in range(24)]
     hours = [{"hour": h, "member_msgs": mem_h[h], "team_msgs": team_h[h], "questions": q_h[h],
               "team_answered_pct": round(100 * q_team_h[h] / q_h[h]) if q_h[h] >= 5 else None}
              for h in range(24)]
@@ -206,6 +223,7 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
                     "unanswered_by_type_7d": dict(Counter(x[0].get("q") for x in unanswered)),
                     "waiting_under_12h": waiting, "labels_through": max((r["ts"] for r in labels.values()), default=None)},
         "coverage": hours,
+        "coverage_week": week_grid,
         "safety": {"flags_7d": sum(1 for x, _ in items if x["ts"] >= week_ago), "weekly": weekly_flags,
                    "by_reason_7d": dict(reason_counts), "list": flag_list,
                    "reports_7d": len(reports_list), "reports_no_team_reply": sum(1 for r in reports_list if r["status"] != "team replied"),

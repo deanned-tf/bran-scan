@@ -60,6 +60,22 @@ h1 { font: 700 clamp(24px, 4vw, 32px)/1.1 var(--display); letter-spacing: -0.01e
 .heat .rl { font: 500 12px var(--body); color: var(--ink-2); padding-right: 6px; }
 .heat .c { height: 22px; border-radius: 3px; background: var(--wash); }
 .heat .hl { text-align: center; }
+.wk-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.seg button { font: 500 12px/1 var(--body); color: var(--ink-2); background: var(--panel); border: 0; padding: 8px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.wk-scroll { overflow-x: auto; }
+.wk { display: grid; grid-template-columns: 40px repeat(24, minmax(18px, 1fr)); gap: 2px; align-items: center; min-width: 560px; font: 400 10px var(--mono); color: var(--ink-3); }
+.wk .rl { font: 500 12px var(--body); color: var(--ink-2); }
+.wk .c { height: 24px; border-radius: 3px; background: var(--wash); }
+.wk .hl { text-align: left; white-space: nowrap; }
+.gaps { margin: 0; padding: 0; list-style: none; counter-reset: g; display: grid; }
+.gaps li { counter-increment: g; display: grid; grid-template-columns: 22px 120px minmax(0, 1fr); gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; align-items: baseline; }
+.gaps li:last-child { border-bottom: 0; }
+.gaps li::before { content: counter(g); font: 500 12px var(--mono); color: var(--ink-3); grid-row: span 2; }
+.gaps .gw { font-weight: 600; white-space: nowrap; }
+.gaps .meta { grid-column: 3; font-size: 12px; color: var(--ink-3); }
 .items { list-style: none; margin: 0; padding: 0; display: grid; max-height: 420px; overflow-y: auto; }
 .items li { display: grid; grid-template-columns: 128px minmax(0, 1fr) auto; gap: 10px; align-items: baseline;
   padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
@@ -104,7 +120,7 @@ td.muted, .muted { color: var(--ink-3); }
 footer { font-size: 13px; color: var(--ink-3); display: grid; gap: 4px; }
 footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid2 { grid-template-columns: 1fr; } }
-@media (max-width: 520px) { .heat { grid-template-columns: 64px repeat(24, minmax(0, 1fr)); } .heat .hl { font-size: 8px; }
+@media (max-width: 520px) { .gaps li { grid-template-columns: 22px minmax(0, 1fr); } .gaps .gn, .gaps .meta { grid-column: 2; }
   .items li { grid-template-columns: minmax(0, 1fr) auto; } .items .when { grid-column: 1 / -1; } }
 @media (max-width: 420px) { .stay-kpis { grid-template-columns: 1fr; } .stay-bars { grid-template-columns: 84px minmax(0, 1fr) 72px; } .kpi .value { font-size: 28px; } .kpi { padding: 14px; } .panel { padding: 14px; } }
 </style>
@@ -134,10 +150,23 @@ footer p { margin: 0; max-width: 90ch; }
       <p class="note">Share of member questions in each 7-day window. The newest week is on the right.</p>
     </div>
     <div class="panel">
-      <h2>When members post vs when the team posts</h2>
-      <div class="heat" id="heat"></div>
-      <p class="note" id="heat-note"></p>
+      <h2>Where to add team coverage</h2>
+      <p class="note">The 3-hour stretches with the most member questions that got no team reply, last 30 days.</p>
+      <ol class="gaps" id="gaps"></ol>
     </div>
+  </section>
+
+  <section class="panel">
+    <div class="wk-head">
+      <h2>When members post vs when the team replies, by day and hour</h2>
+      <div class="seg" role="tablist" aria-label="Heatmap view" id="wk-tabs">
+        <button type="button" data-v="gap" aria-pressed="true">Questions without a team reply</button>
+        <button type="button" data-v="member" aria-pressed="false">Member messages</button>
+        <button type="button" data-v="team" aria-pressed="false">Team messages</button>
+      </div>
+    </div>
+    <div class="wk-scroll"><div class="wk" id="wk"></div></div>
+    <p class="note" id="wk-note"></p>
   </section>
 
   <section class="panel">
@@ -279,36 +308,60 @@ footer p { margin: 0; max-width: 90ch; }
     $('c-weeks').appendChild(svg);
   })();
 
-  // Coverage heat strips
+  // Coverage by day of week and hour (Manila)
   (function () {
-    var hours = H.coverage || [], heat = $('heat');
-    if (!hours.length) return;
-    var maxM = Math.max.apply(null, hours.map(function (h) { return h.member_msgs; })) || 1;
-    var maxT = Math.max.apply(null, hours.map(function (h) { return h.team_msgs; })) || 1;
-    function row(label, val, color, title) {
-      var l = document.createElement('div'); l.className = 'rl'; l.textContent = label; heat.appendChild(l);
-      hours.forEach(function (h) {
-        var c = document.createElement('div'); c.className = 'c'; var v = val(h);
-        if (v != null) c.style.background = 'color-mix(in srgb, ' + color + ' ' + Math.round(8 + 92 * v) + '%, var(--wash))';
-        c.title = hourLabel(h.hour) + ': ' + title(h); heat.appendChild(c);
+    var g = H.coverage_week || [], box = $('wk');
+    var DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    var cell = function (dw, h) { return g[dw * 24 + h] || {}; };
+    if (!g.length) { $('wk-note').textContent = 'Shows from the next Friday refresh.'; $('gaps').outerHTML = '<p class="empty">Shows from the next Friday refresh.</p>'; return; }
+    var VIEWS = {
+      gap: { key: 'no_team_reply', color: 'var(--down)', unit: 'questions without a team reply' },
+      member: { key: 'member_msgs', color: 'var(--accent-2)', unit: 'member messages' },
+      team: { key: 'team_msgs', color: 'var(--accent)', unit: 'team messages' }
+    };
+    function draw(v) {
+      var V = VIEWS[v], max = Math.max.apply(null, g.map(function (c) { return c[V.key]; })) || 1;
+      box.innerHTML = '';
+      box.appendChild(document.createElement('div'));
+      for (var h = 0; h < 24; h++) { var t = document.createElement('div'); t.className = 'hl'; t.textContent = h % 3 === 0 ? hourLabel(h).replace(' ', '') : ''; box.appendChild(t); }
+      DAYS.forEach(function (dn, dw) {
+        var l = document.createElement('div'); l.className = 'rl'; l.textContent = dn; box.appendChild(l);
+        for (var h = 0; h < 24; h++) {
+          var c = cell(dw, h), val = c[V.key] || 0, e = document.createElement('div'); e.className = 'c';
+          if (val) e.style.background = 'color-mix(in srgb, ' + V.color + ' ' + Math.round(10 + 90 * val / max) + '%, var(--wash))';
+          e.title = dn + ' ' + hourLabel(h) + ': ' + fmt(c.member_msgs) + ' member messages, ' + fmt(c.team_msgs) + ' team messages, ' +
+            fmt(c.questions) + ' questions, ' + fmt(c.no_team_reply) + ' without a team reply';
+          box.appendChild(e);
+        }
       });
+      $('wk-note').textContent = 'Last 30 days (about 4 of each weekday), Manila time. Darker means more ' + V.unit + '. Hover a cell for all its numbers.';
+      [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'); });
     }
-    row('Members', function (h) { return h.member_msgs / maxM; }, 'var(--accent-2)', function (h) { return fmt(h.member_msgs) + ' member messages'; });
-    row('Team', function (h) { return h.team_msgs / maxT; }, 'var(--accent)', function (h) { return fmt(h.team_msgs) + ' team messages'; });
-    row('Answered', function (h) { return h.team_answered_pct == null ? null : h.team_answered_pct / 100; }, 'var(--up)',
-        function (h) { return h.team_answered_pct == null ? 'too few questions' : h.team_answered_pct + '% of questions got a team reply'; });
-    var sp = document.createElement('div'); heat.appendChild(sp);
-    hours.forEach(function (h) { var t = document.createElement('div'); t.className = 'hl'; t.textContent = h.hour % 6 === 0 ? hourLabel(h.hour).replace(' ', '') : ''; heat.appendChild(t); });
-    // Weakest stretch: lowest team share of activity across 3 consecutive hours with real member traffic
-    var best = null;
-    for (var i = 0; i < 24; i++) {
-      var hs = [hours[i], hours[(i + 1) % 24], hours[(i + 2) % 24]];
-      var m = hs.reduce(function (s, h) { return s + h.member_msgs; }, 0), t = hs.reduce(function (s, h) { return s + h.team_msgs; }, 0);
-      var q = hs.reduce(function (s, h) { return s + h.questions; }, 0);
-      if (m < 300) continue;
-      var r = t / m; if (!best || r < best.r) best = { r: r, start: i, t: t, q: q };
+    [].forEach.call($('wk-tabs').querySelectorAll('button'), function (b) { b.addEventListener('click', function () { draw(b.dataset.v); }); });
+    draw('gap');
+
+    // Top 5 non-overlapping 3-hour stretches by questions without a team reply
+    var blocks = [];
+    for (var dw = 0; dw < 7; dw++) for (var h = 0; h <= 21; h++) {
+      var cs = [cell(dw, h), cell(dw, h + 1), cell(dw, h + 2)], sum = function (k) { return cs.reduce(function (s, c) { return s + (c[k] || 0); }, 0); };
+      blocks.push({ dw: dw, h: h, gap: sum('no_team_reply'), q: sum('questions'), m: sum('member_msgs'), t: sum('team_msgs') });
     }
-    $('heat-note').textContent = 'Last 30 days, Manila time. Darker means busier.' + (best ? ' Thinnest team coverage: ' + hourLabel(best.start) + ' to ' + hourLabel((best.start + 3) % 24) + ', with ' + fmt(best.t) + ' team messages against ' + fmt(best.q) + ' member questions.' : '');
+    blocks.sort(function (a, b) { return b.gap - a.gap || b.q - a.q; });
+    var picked = [];
+    blocks.forEach(function (b) {
+      if (picked.length >= 5 || !b.gap) return;
+      if (picked.some(function (p) { return p.dw === b.dw && Math.abs(p.h - b.h) < 3; })) return;
+      picked.push(b);
+    });
+    var ol = $('gaps');
+    if (!picked.length) { ol.outerHTML = '<p class="empty">Every question in the last 30 days got a team reply.</p>'; return; }
+    picked.forEach(function (b) {
+      var li = document.createElement('li');
+      var w = document.createElement('span'); w.className = 'gw'; w.textContent = DAYS[b.dw] + ' ' + hourLabel(b.h) + '–' + hourLabel((b.h + 3) % 24); li.appendChild(w);
+      var n = document.createElement('span'); n.className = 'gn'; n.textContent = b.gap + ' of ' + b.q + ' questions without a team reply'; li.appendChild(n);
+      var m = document.createElement('span'); m.className = 'meta'; m.textContent = fmt(b.t) + ' team messages against ' + fmt(b.m) + ' from members'; li.appendChild(m);
+      ol.appendChild(li);
+    });
   })();
 
   function list(target, rows, render, emptyText) {
