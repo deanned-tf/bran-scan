@@ -1,0 +1,32 @@
+name: ClipMarket staff review data (one-off)
+
+# Free, no AI. Pulls message text and bot details for a one-off review.
+# Output is a 1-day workflow artifact only; nothing is committed.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      DISCORD_GUILD_ID: ${{ secrets.CM_GUILD_ID }}
+      STAFF_ROLES: "Clipmarket Team,🔒"
+      MOD_ROLES: "Reviewer,Server Moderator,Helper"
+      OUT_DIR: review_out
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m community.staff_review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review
+          path: review_out/review.json
+          retention-days: 1
