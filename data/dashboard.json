@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-10-27T22:40:57+00:00",
+ "generated_at": "2026-10-28T22:43:58+00:00",
  "data_through": "Oct 28, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41381,
+ "total_messages": 41384,
  "themes_list": [
   {
    "id": "T1",
@@ -84,16 +84,16 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 301,
-     "change": -33
+     "value": 294,
+     "change": -34
     },
     "active_members": {
-     "value": 65,
-     "change": -27
+     "value": 62,
+     "change": -30
     },
     "new_members": {
-     "value": 17,
-     "change": -35
+     "value": 16,
+     "change": -41
     },
     "questions": {
      "value": 89,
@@ -106,8 +106,8 @@
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
      "count": 95,
-     "before": 106,
-     "change": -10,
+     "before": 103,
+     "change": -8,
      "trend": "steady",
      "quotes": [
       {
@@ -140,9 +140,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 40,
+     "count": 39,
      "before": 70,
-     "change": -43,
+     "change": -44,
      "trend": "fading",
      "quotes": []
     },
@@ -150,9 +150,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 39,
-     "before": 24,
-     "change": 62,
+     "count": 36,
+     "before": 27,
+     "change": 33,
      "trend": "rising",
      "quotes": [
       {
@@ -185,9 +185,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 27,
-     "before": 54,
-     "change": -50,
+     "count": 25,
+     "before": 51,
+     "change": -51,
      "trend": "fading",
      "quotes": [
       {
@@ -279,41 +279,6 @@
      ]
     },
     {
-     "id": "T4",
-     "name": "Rejections, approval rates and verifier quality",
-     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
-     "count": 13,
-     "before": 11,
-     "change": 18,
-     "trend": "steady",
-     "quotes": [
-      {
-       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
-       "who": "Gabzu",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-10-02",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
-      },
-      {
-       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
-       "who": "BlckDck",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-09-20",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
-      },
-      {
-       "text": "Why do i have so many rejections? Can anyone plss recheck my submission plss\n\n1.The reason given for the rejection was that the video wasn't available upon verification, but when I checked the example video URL, the video was still there it",
-       "who": "Gabzu",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-09-07",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
-      }
-     ]
-    },
-    {
      "id": "T7",
      "name": "Payout methods, credits value and rewards",
      "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
@@ -349,13 +314,48 @@
      ]
     },
     {
+     "id": "T4",
+     "name": "Rejections, approval rates and verifier quality",
+     "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
+     "count": 12,
+     "before": 12,
+     "change": 0,
+     "trend": "steady",
+     "quotes": [
+      {
+       "text": "almost 100 rejected in just 1 week, due to the 5 days review and sometimes it took 7 days, 😭😭😭",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-10-02",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1555534086389506151"
+      },
+      {
+       "text": "Bro, can I have a quick rant? I just really want to see some improvement regarding this kind of issue. I suspect that my approval rate is dropping because of the sheer number of rejections like this. It’s just so disheartening and discourag",
+       "who": "BlckDck",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-20",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1551135508074332323"
+      },
+      {
+       "text": "Why do i have so many rejections? Can anyone plss recheck my submission plss\n\n1.The reason given for the rejection was that the video wasn't available upon verification, but when I checked the example video URL, the video was still there it",
+       "who": "Gabzu",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-09-07",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1546451211589386260"
+      }
+     ]
+    },
+    {
      "id": "T8",
      "name": "Earnings and income expectations",
      "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
      "count": 9,
-     "before": 8,
-     "change": 12,
-     "trend": "steady",
+     "before": 6,
+     "change": 50,
+     "trend": "rising",
      "quotes": [
       {
        "text": "Thank you VT it was amazing working on Mcrp <@243459342215544869> <@1434472667276251259>  Thank you  so much for help guidance  and opportunity <@1137406301589217371>  thank you too and to  The VT team I really appreciate working with you a",
@@ -374,6 +374,16 @@
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1560684458456387742"
       }
      ]
+    },
+    {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 9,
+     "before": 31,
+     "change": -71,
+     "trend": "fading",
+     "quotes": []
     },
     {
      "id": "T10",
@@ -446,22 +456,12 @@
      ]
     },
     {
-     "id": "T15",
-     "name": "Other",
-     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 7,
-     "before": 31,
-     "change": -77,
-     "trend": "fading",
-     "quotes": []
-    },
-    {
      "id": "T5",
      "name": "Task and project rules and how to submit",
      "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
-     "count": 4,
-     "before": 17,
-     "change": -76,
+     "count": 2,
+     "before": 19,
+     "change": -89,
      "trend": "fading",
      "quotes": [
       {
@@ -534,7 +534,7 @@
      "faq": {
       "count": 52,
       "share": 58,
-      "unanswered": 6
+      "unanswered": 8
      },
      "account": {
       "count": 34,
@@ -548,21 +548,21 @@
      }
     },
     "answered_by": {
-     "staff": {
-      "count": 74,
-      "share": 83
-     },
      "unanswered": {
-      "count": 10,
-      "share": 11
+      "count": 11,
+      "share": 12
+     },
+     "staff": {
+      "count": 73,
+      "share": 82
      },
      "community": {
       "count": 5,
       "share": 6
      }
     },
-    "median_wait_min": 149,
-    "median_wait_day_min": 179,
+    "median_wait_min": 148,
+    "median_wait_day_min": 178,
     "median_wait_overnight_min": 58,
     "overnight_share": 30
    }
@@ -570,20 +570,20 @@
   "90d": {
    "pulse": {
     "messages": {
-     "value": 1821,
-     "change": 0
+     "value": 1817,
+     "change": 1
     },
     "active_members": {
-     "value": 721,
+     "value": 720,
      "change": -14
     },
     "new_members": {
      "value": 631,
-     "change": -18
+     "change": -17
     },
     "questions": {
-     "value": 281,
-     "change": 33
+     "value": 280,
+     "change": 35
     }
    },
    "themes": [
@@ -592,8 +592,8 @@
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
      "count": 690,
-     "before": 902,
-     "change": -24,
+     "before": 895,
+     "change": -23,
      "trend": "steady",
      "quotes": []
     },
@@ -601,9 +601,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 242,
-     "before": 184,
-     "change": 32,
+     "count": 239,
+     "before": 186,
+     "change": 28,
      "trend": "rising",
      "quotes": [
       {
@@ -636,9 +636,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 147,
+     "count": 146,
      "before": 68,
-     "change": 116,
+     "change": 115,
      "trend": "rising",
      "quotes": [
       {
@@ -671,9 +671,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 144,
-     "before": 151,
-     "change": -5,
+     "count": 145,
+     "before": 145,
+     "change": 0,
      "trend": "steady",
      "quotes": []
     },
@@ -682,7 +682,7 @@
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
      "count": 116,
-     "before": 111,
+     "before": 110,
      "change": 5,
      "trend": "steady",
      "quotes": [
@@ -735,9 +735,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 61,
+     "count": 60,
      "before": 95,
-     "change": -36,
+     "change": -37,
      "trend": "fading",
      "quotes": [
       {
@@ -771,8 +771,8 @@
      "name": "Payout methods, credits value and rewards",
      "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
      "count": 54,
-     "before": 20,
-     "change": 170,
+     "before": 18,
+     "change": 200,
      "trend": "rising",
      "quotes": [
       {
@@ -833,8 +833,8 @@
      "name": "Rejections, approval rates and verifier quality",
      "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
      "count": 50,
-     "before": 53,
-     "change": -6,
+     "before": 52,
+     "change": -4,
      "trend": "steady",
      "quotes": [
       {
@@ -930,8 +930,8 @@
      "name": "Earnings and income expectations",
      "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
      "count": 22,
-     "before": 27,
-     "change": -19,
+     "before": 21,
+     "change": 5,
      "trend": "steady",
      "quotes": [
       {
@@ -1000,19 +1000,19 @@
      "name": "Off-topic: school, sports, games and personal life",
      "description": "Conversations about exams, F1, football, cricket, coding, Ramadan, time zones, ages and other life topics unrelated to tasks.",
      "count": 3,
-     "before": 7,
-     "change": -57,
+     "before": 6,
+     "change": -50,
      "trend": "fading",
      "quotes": []
     }
    ],
    "support": {
-    "questions": 281,
+    "questions": 280,
     "by_type": {
      "faq": {
-      "count": 191,
+      "count": 190,
       "share": 68,
-      "unanswered": 13
+      "unanswered": 14
      },
      "account": {
       "count": 76,
@@ -1026,42 +1026,42 @@
      }
     },
     "answered_by": {
-     "staff": {
-      "count": 203,
-      "share": 72
-     },
      "community": {
       "count": 27,
       "share": 10
      },
+     "staff": {
+      "count": 201,
+      "share": 72
+     },
      "unanswered": {
-      "count": 51,
-      "share": 18
+      "count": 52,
+      "share": 19
      }
     },
-    "median_wait_min": 54,
-    "median_wait_day_min": 72,
-    "median_wait_overnight_min": 38,
+    "median_wait_min": 53,
+    "median_wait_day_min": 71,
+    "median_wait_overnight_min": 37,
     "overnight_share": 35
    }
   },
   "1y": {
    "pulse": {
     "messages": {
-     "value": 9744,
-     "change": 205
+     "value": 9719,
+     "change": 202
     },
     "active_members": {
-     "value": 2514,
-     "change": 397
+     "value": 2510,
+     "change": 391
     },
     "new_members": {
-     "value": 2459,
-     "change": 398
+     "value": 2454,
+     "change": 392
     },
     "questions": {
-     "value": 1310,
-     "change": 267
+     "value": 1306,
+     "change": 261
     }
    },
    "themes": [
@@ -1069,9 +1069,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 3221,
-     "before": 970,
-     "change": 232,
+     "count": 3218,
+     "before": 975,
+     "change": 230,
      "trend": "rising",
      "quotes": []
     },
@@ -1079,9 +1079,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 1257,
-     "before": 579,
-     "change": 117,
+     "count": 1256,
+     "before": 581,
+     "change": 116,
      "trend": "rising",
      "quotes": []
     },
@@ -1089,9 +1089,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 1007,
-     "before": 104,
-     "change": 868,
+     "count": 1002,
+     "before": 109,
+     "change": 819,
      "trend": "rising",
      "quotes": [
       {
@@ -1124,9 +1124,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 857,
-     "before": 373,
-     "change": 130,
+     "count": 854,
+     "before": 376,
+     "change": 127,
      "trend": "rising",
      "quotes": [
       {
@@ -1151,9 +1151,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 549,
-     "before": 145,
-     "change": 279,
+     "count": 546,
+     "before": 148,
+     "change": 269,
      "trend": "rising",
      "quotes": [
       {
@@ -1186,9 +1186,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 455,
-     "before": 116,
-     "change": 292,
+     "count": 453,
+     "before": 118,
+     "change": 284,
      "trend": "rising",
      "quotes": [
       {
@@ -1248,9 +1248,9 @@
      "id": "T5",
      "name": "Task and project rules and how to submit",
      "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
-     "count": 405,
-     "before": 207,
-     "change": 96,
+     "count": 401,
+     "before": 211,
+     "change": 90,
      "trend": "rising",
      "quotes": [
       {
@@ -1353,9 +1353,9 @@
      "id": "T8",
      "name": "Earnings and income expectations",
      "description": "Talk about how much members earn, leaderboards, bonuses, daily or monthly targets, and whether the platform is worth the time.",
-     "count": 248,
-     "before": 69,
-     "change": 259,
+     "count": 245,
+     "before": 72,
+     "change": 240,
      "trend": "rising",
      "quotes": [
       {
@@ -1450,9 +1450,9 @@
      "id": "T13",
      "name": "Scams, spam and trust concerns",
      "description": "Warnings about spammers, hacked accounts, scam texts, and members asking whether the platform or an individual is legit.",
-     "count": 84,
-     "before": 56,
-     "change": 50,
+     "count": 83,
+     "before": 57,
+     "change": 46,
      "trend": "rising",
      "quotes": [
       {
@@ -1493,16 +1493,16 @@
     }
    ],
    "support": {
-    "questions": 1310,
+    "questions": 1306,
     "by_type": {
      "faq": {
-      "count": 985,
+      "count": 981,
       "share": 75,
       "unanswered": 19
      },
      "account": {
       "count": 268,
-      "share": 20,
+      "share": 21,
       "unanswered": 25
      },
      "judgment": {
@@ -1512,16 +1512,16 @@
      }
     },
     "answered_by": {
-     "staff": {
-      "count": 818,
-      "share": 62
-     },
      "community": {
       "count": 223,
       "share": 17
      },
+     "staff": {
+      "count": 813,
+      "share": 62
+     },
      "unanswered": {
-      "count": 269,
+      "count": 270,
       "share": 21
      }
     },
@@ -1534,7 +1534,7 @@
   "all": {
    "pulse": {
     "messages": {
-     "value": 41381,
+     "value": 41384,
      "change": 100
     },
     "active_members": {
@@ -1546,7 +1546,7 @@
      "change": 100
     },
     "questions": {
-     "value": 2229,
+     "value": 2230,
      "change": 100
     }
    },
@@ -1555,7 +1555,7 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 20657,
+     "count": 20658,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1565,7 +1565,7 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 5512,
+     "count": 5514,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1987,10 +1987,10 @@
     }
    ],
    "support": {
-    "questions": 2229,
+    "questions": 2230,
     "by_type": {
      "faq": {
-      "count": 1767,
+      "count": 1768,
       "share": 79,
       "unanswered": 20
      },
@@ -2011,7 +2011,7 @@
       "share": 56
      },
      "unanswered": {
-      "count": 464,
+      "count": 465,
       "share": 21
      },
      "community": {
@@ -2826,10 +2826,10 @@
   },
   {
    "month": "2026-10",
-   "messages": 269,
+   "messages": 272,
    "active_members": 58,
    "themes": {
-    "T1": 36,
+    "T1": 37,
     "T2": 16,
     "T3": 21,
     "T4": 12,
@@ -2841,7 +2841,7 @@
     "T11": 16,
     "T12": 35,
     "T13": 7,
-    "T15": 5
+    "T15": 7
    }
   }
  ],
@@ -2889,12 +2889,12 @@
    22,
    24,
    25,
-   35,
+   36,
    23,
-   34,
+   35,
    75,
    57,
-   45,
+   46,
    50,
    67
   ],
@@ -2915,14 +2915,14 @@
   [
    58,
    12,
-   20,
-   30,
-   19,
-   26,
-   20,
-   30,
-   51,
-   47,
+   16,
+   29,
+   17,
+   25,
+   16,
+   29,
+   37,
+   45,
    60,
    70
   ],
@@ -2958,17 +2958,17 @@
  "product_90d": [
   {
    "area": "Payouts",
-   "mentions": 233,
+   "mentions": 230,
    "negative": 12,
    "positive": 35,
    "neutral": 53
   },
   {
    "area": "Submission review",
-   "mentions": 127,
-   "negative": 50,
+   "mentions": 126,
+   "negative": 51,
    "positive": 2,
-   "neutral": 48
+   "neutral": 47
   },
   {
    "area": "Tasks & projects",
@@ -2995,21 +2995,21 @@
  "product_1y": [
   {
    "area": "Payouts",
-   "mentions": 977,
+   "mentions": 973,
    "negative": 16,
    "positive": 22,
    "neutral": 62
   },
   {
    "area": "Submission review",
-   "mentions": 734,
+   "mentions": 733,
    "negative": 45,
    "positive": 4,
    "neutral": 51
   },
   {
    "area": "Tasks & projects",
-   "mentions": 695,
+   "mentions": 692,
    "negative": 7,
    "positive": 5,
    "neutral": 88
@@ -3033,8 +3033,8 @@
   "most_active": [
    {
     "name": "BlckDck",
-    "active_days": 8,
-    "messages": 16
+    "active_days": 9,
+    "messages": 17
    },
    {
     "name": "Wael",
@@ -3058,8 +3058,8 @@
    },
    {
     "name": "Carter",
-    "active_days": 5,
-    "messages": 6
+    "active_days": 4,
+    "messages": 5
    },
    {
     "name": "chacha",
@@ -3107,11 +3107,6 @@
    }
   ],
   "newcomers": [
-   {
-    "name": "Carter",
-    "joined": "Sep 28",
-    "active_days": 5
-   },
    {
     "name": "hxney",
     "joined": "Sep 29",
@@ -3183,13 +3178,13 @@
  },
  "earners": {
   "earners_total": 143,
-  "active_30d": 31,
+  "active_30d": 29,
   "gave_feedback_90d": 28,
   "feedback_items_90d": 50,
   "themes_vs_everyone": [
    {
     "theme": "Payout timing and delays",
-    "earners": 21,
+    "earners": 20,
     "everyone": 9
    },
    {
@@ -3249,10 +3244,10 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 279,
-   "change": -24,
+   "messages": 272,
+   "change": -26,
    "top_theme": "T6",
-   "unanswered": 8
+   "unanswered": 9
   },
   {
    "channel": "💸・proofs",
@@ -3269,16 +3264,9 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎉・events",
    "messages": 0,
    "change": -100,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
-   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
-   "messages": 0,
-   "change": null,
    "top_theme": null,
    "unanswered": null
   },
@@ -3290,7 +3278,14 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "📫・feedback > Allow Verifiers to Select Multiple Rejection Notes",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": -100,
    "top_theme": null,
@@ -3624,18 +3619,18 @@
  },
  "grouped_at": "2026-10-25T22:31:08+00:00",
  "tldr": {
-  "summary": "Over the last 30 days the community was mostly about payout timing, with 95 mentions, about the same as the prior period. Overall activity fell: messages dropped 33% to 301, active members fell 27% to 65, and new members fell 35% to 17. Chit-chat, review-queue talk, support-ticket talk and bug reports all declined, while announcements about new projects and new-member onboarding grew. Questions held nearly steady at 89, with a median wait of about 2.5 hours (slower during the day than overnight). Account questions such as missing credits and being unable to open a ticket are the ones most often left unanswered, so the team should review those and daytime response times. Members are also asking for more projects and a shorter review period.",
+  "summary": "Over the last 30 days the community sent 294 messages (down 34%), with 62 active members (down 30%) and 16 new members (down 41%). Payout timing was still the main topic at 95 messages, steady against the prior period. Casual chat, review-queue talk and support-ticket talk all fell sharply, while posts about new projects, announcements and onboarding rose. Questions held roughly flat at 89, but 62% of account-related questions (21 of 34) went unanswered, and the median wait was about 2.5 hours, longer in daytime (178 min) than overnight (58 min). Members also asked for more projects and shorter review times, so the team should clear unanswered account questions first and then address task supply and review timing.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks alongside complaints about task supply, review delays and support access.",
+  "mood_reason": "Payout thanks sit beside requests for more tasks and unanswered account issues.",
   "spikes": {
    "2022-07": "Casual chit-chat surge",
-   "2022-08": "Peak chit-chat and off-topic chat",
-   "2022-09": "Chit-chat tapering off",
-   "2022-10": "Lingering casual and off-topic chat",
+   "2022-08": "Peak chit-chat and off-topic",
+   "2022-09": "Chit-chat still elevated",
+   "2022-10": "Fading chit-chat tail",
    "2023-04": "Largest chit-chat burst",
-   "2023-06": "Chit-chat and earnings talk",
-   "2023-07": "Chit-chat and task-rules questions",
-   "2025-09": "New member influx, welcomes"
+   "2023-06": "Chat plus earnings talk",
+   "2023-07": "Chat and task-rule questions",
+   "2025-09": "Onboarding wave, uncategorized chatter"
   }
  }
 }
