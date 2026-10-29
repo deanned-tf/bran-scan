@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-28T22:43:58+00:00",
+ "generated_at": "2026-10-29T22:46:03+00:00",
  "data_through": "Oct 28, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41384,
@@ -3264,7 +3264,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": -100,
    "top_theme": null,
@@ -3285,7 +3285,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎉・events",
    "messages": 0,
    "change": -100,
    "top_theme": null,
@@ -3619,18 +3619,18 @@
  },
  "grouped_at": "2026-10-25T22:31:08+00:00",
  "tldr": {
-  "summary": "Over the last 30 days the community sent 294 messages (down 34%), with 62 active members (down 30%) and 16 new members (down 41%). Payout timing was still the main topic at 95 messages, steady against the prior period. Casual chat, review-queue talk and support-ticket talk all fell sharply, while posts about new projects, announcements and onboarding rose. Questions held roughly flat at 89, but 62% of account-related questions (21 of 34) went unanswered, and the median wait was about 2.5 hours, longer in daytime (178 min) than overnight (58 min). Members also asked for more projects and shorter review times, so the team should clear unanswered account questions first and then address task supply and review timing.",
+  "summary": "Activity fell over the last 30 days: 294 messages (down 34%), 62 active members (down 30%) and 16 new members (down 41%). Payout timing is still the main topic at 95 messages, about level with the prior period. Review turnaround, support-ticket talk and casual chat all dropped sharply, while posts about new projects, onboarding and income expectations rose. Of 89 questions, 11 went unanswered, and 21 of the 34 account questions got no reply. Median wait was 148 minutes, and daytime (178) was slower than overnight (58). The team should cover account questions, check why some members can't create tickets, and respond to requests for more projects and shorter review times.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks sit beside requests for more tasks and unanswered account issues.",
+  "mood_reason": "Payout thanks alongside requests for more work and faster reviews",
   "spikes": {
-   "2022-07": "Casual chit-chat surge",
-   "2022-08": "Peak chit-chat and off-topic",
-   "2022-09": "Chit-chat still elevated",
-   "2022-10": "Fading chit-chat tail",
-   "2023-04": "Largest chit-chat burst",
-   "2023-06": "Chat plus earnings talk",
-   "2023-07": "Chat and task-rule questions",
-   "2025-09": "Onboarding wave, uncategorized chatter"
+   "2022-07": "Heavy casual and off-topic chat",
+   "2022-08": "Peak social chatter, off-topic banter",
+   "2022-09": "Casual chat tapering off",
+   "2022-10": "Lingering casual and off-topic chat",
+   "2023-04": "Largest casual chit-chat surge",
+   "2023-06": "Chit-chat plus earnings discussion",
+   "2023-07": "Chit-chat and task rules questions",
+   "2025-09": "New member wave and onboarding"
   }
  }
 }
