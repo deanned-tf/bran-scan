@@ -28,7 +28,11 @@ BAIT_RE = re.compile(r"(free nitro|nitro gift|steam gift|airdrop|claim (your|the
                      r"guaranteed (profit|income)|investment opportunit|dm me for|send me \$|cash ?app me|onlyfans)", re.I)
 SAFE_DOMAINS = ("clipmarket.com", "tiktok.com", "instagram.com", "youtube.com", "youtu.be", "discord.com",
                 "discordapp.com", "discordapp.net", "tenor.com", "giphy.com", "x.com", "twitter.com",
-                "facebook.com", "fb.watch", "google.com", "capcut.com", "aso.dev", "imgur.com")
+                "facebook.com", "fb.watch", "google.com", "capcut.com", "aso.dev", "imgur.com",
+                # GIF and meme hosts (Discord's GIF picker, meme sites)
+                "klipy.com", "gfycat.com", "imgflip.com", "knowyourmeme.com", "gifdb.com", "redd.it", "reddit.com")
+GIF_EMBEDS = {"gifv"}               # Discord rendered the link as a GIF
+MEDIA_EMBEDS = {"gifv", "image", "video"}
 
 
 def _ts(s):
@@ -43,6 +47,17 @@ def _created(snowflake):
 def _safe(host):
     host = host.lower().split(":")[0]
     return any(host == d or host.endswith("." + d) for d in SAFE_DOMAINS)
+
+
+def _just_media(m, text):
+    """A link Discord itself rendered as a GIF, or a bare link that is only an image/video."""
+    types = {e.get("type") for e in m.get("embeds") or []}
+    if not types:
+        return False
+    if types <= GIF_EMBEDS:
+        return True
+    leftover = URL_RE.sub("", text).strip()
+    return types <= MEDIA_EMBEDS and not leftover
 
 
 def _excerpt(text, n=90):
@@ -180,7 +195,7 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
             reasons.append("Off-platform contact")
         if BAIT_RE.search(text):
             reasons.append("Scam bait wording")
-        if new and any(not _safe(h.group(1)) for h in URL_RE.finditer(text)):
+        if new and any(not _safe(h.group(1)) for h in URL_RE.finditer(text)) and not _just_media(m, text):
             reasons.append("Link from a new account")
         norm = re.sub(r"\W+", " ", text.lower()).strip()
         if len(norm) >= 20:
