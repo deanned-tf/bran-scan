@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-10-26T06:14:56+00:00",
+ "generated_at": "2026-10-29T23:52:08+00:00",
  "recommendations": [
   {
-   "id": "mod-reports",
-   "title": "Give every member report a moderator reply",
-   "action": "Name one on-duty moderator per shift who owns reports, and give members one place to send them (a #report-to-mods channel or ticket button) instead of asking in #general-chat. Target: a mod reply within 1 hour.",
-   "why": "6 of 7 members who asked the mods to step in this week got no team reply. Unanswered reports about conduct and scams are what make a server feel unsafe.",
-   "expected": "All 7 weekly reports answered, most within an hour, and fewer public call-outs in #general-chat.",
-   "watch": "Reports to moderators: \"without a team reply\" goes to 0.",
-   "score": 48
+   "id": "faq-autoreply",
+   "title": "Answer the repeat questions once, for good",
+   "action": "Pin the top FAQ answers (payout timing, review and payout view thresholds, campaign drops) in #general-chat and have mods reply with a link to them.",
+   "why": "34 general questions this week got no reply, mostly ones the FAQ already answers.",
+   "expected": "34 fewer unanswered questions a week, and less mod time spent repeating themselves.",
+   "watch": "No reply from anyone, 7 days: the \"General\" items in the list shrink.",
+   "score": 34
   },
   {
    "id": "ticket-followups",
    "title": "Close the loop on support tickets",
    "action": "Have a mod sweep #general-chat twice a day for \"check my ticket / DM\" messages and reply with the ticket's status, and pin one message saying where tickets go and how long they take.",
-   "why": "30 questions this week were members chasing a ticket or account issue and got no reply from anyone. These are members with a real problem waiting on the team.",
-   "expected": "30 fewer unanswered questions a week, and the team-answer rate up by about 18 points.",
+   "why": "28 questions this week were members chasing a ticket or account issue and got no reply from anyone. These are members with a real problem waiting on the team.",
+   "expected": "28 fewer unanswered questions a week, and the team-answer rate up by about 12 points.",
    "watch": "No reply from anyone, 7 days: the \"Account\" items in the list shrink.",
-   "score": 30
+   "score": 28
   }
  ]
 }
