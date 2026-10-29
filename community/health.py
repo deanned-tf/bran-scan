@@ -26,7 +26,7 @@ INVITE_RE = re.compile(r"(discord\.gg/|discord(app)?\.com/invite/)", re.I)
 OFFSITE_RE = re.compile(r"(t\.me/|wa\.me/|telegram|whatsapp|signal\.me)", re.I)
 BAIT_RE = re.compile(r"(free nitro|nitro gift|steam gift|airdrop|claim (your|the) (reward|prize|gift)|double your|"
                      r"guaranteed (profit|income)|investment opportunit|dm me for|send me \$|cash ?app me|onlyfans)", re.I)
-SAFE_DOMAINS = ("clipmarket.com", "tiktok.com", "instagram.com", "youtube.com", "youtu.be", "discord.com",
+SAFE_DOMAINS = ("clipmarket.com", "viraltasks.com", "tiktok.com", "instagram.com", "youtube.com", "youtu.be", "discord.com",
                 "discordapp.com", "discordapp.net", "tenor.com", "giphy.com", "x.com", "twitter.com",
                 "facebook.com", "fb.watch", "google.com", "capcut.com", "aso.dev", "imgur.com",
                 # GIF and meme hosts (Discord's GIF picker, meme sites)

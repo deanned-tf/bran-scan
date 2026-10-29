@@ -1,0 +1,34 @@
+name: Viral Tasks server status (weekly)
+
+# Free, no AI. Refreshes data/server_stats.json (incl. the spam/scam safety flags),
+# which feeds the Safety section on the Viral Tasks Community Pulse Google Site.
+on:
+  schedule:
+    - cron: "41 23 * * 4"   # Fridays 7:41 AM Manila
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+      DATA_DIR: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m community.server_stats
+      - name: Save to the repo
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git add data/server_stats.json data/roster.json || true
+          git commit -m "Viral Tasks server status $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase origin main && git push
