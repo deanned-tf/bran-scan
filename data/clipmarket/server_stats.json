@@ -1,9 +1,9 @@
 {
  "server": "Clipmarket",
- "generated_at": "2026-10-29T23:52:08+00:00",
+ "generated_at": "2026-10-30T00:11:52+00:00",
  "members_total": 3059,
  "members_reported_by_discord": 3067,
- "online_now": 142,
+ "online_now": 155,
  "new_members_14d": 259,
  "new_members_prev_14d": 217,
  "joins_by_day": [
@@ -123,8 +123,8 @@
   }
  ],
  "active_members_30d": 695,
- "active_members_14d": 412,
- "messages_30d": 11020,
+ "active_members_14d": 411,
+ "messages_30d": 11016,
  "top_members": [
   {
    "name": "Janwek",
@@ -153,7 +153,7 @@
   {
    "name": "radghh",
    "kind": "member",
-   "msgs_30d": 440,
+   "msgs_30d": 439,
    "msgs_14d": 100,
    "top_channel": "general-chat",
    "last_active": "2026-10-29"
@@ -162,7 +162,7 @@
    "name": "Raijin",
    "kind": "member",
    "msgs_30d": 394,
-   "msgs_14d": 148,
+   "msgs_14d": 147,
    "top_channel": "general-chat",
    "last_active": "2026-10-29"
   },
@@ -251,8 +251,8 @@
   {
    "name": "clipfather",
    "kind": "staff",
-   "msgs_30d": 1116,
-   "msgs_14d": 503,
+   "msgs_30d": 1114,
+   "msgs_14d": 502,
    "top_channel": "general-chat",
    "last_active": "2026-10-29"
   },
@@ -305,23 +305,7 @@
    "last_active": "2026-10-13"
   },
   {
-   "name": "frank257.",
-   "kind": "mod",
-   "msgs_30d": 0,
-   "msgs_14d": 0,
-   "top_channel": null,
-   "last_active": null
-  },
-  {
    "name": "Pavan  Pandya",
-   "kind": "staff",
-   "msgs_30d": 0,
-   "msgs_14d": 0,
-   "top_channel": null,
-   "last_active": null
-  },
-  {
-   "name": "deanned",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -331,6 +315,22 @@
   {
    "name": "𝗄𝗈𝗆𝗈𝗋𝖾𝖻𝗂",
    "kind": "mod",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
+  },
+  {
+   "name": "frank257.",
+   "kind": "mod",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
+  },
+  {
+   "name": "deanned",
+   "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
    "top_channel": null,
@@ -345,13 +345,13 @@
   "buckets": [
    {
     "label": "Under 1 week",
-    "members": 124,
-    "active": 120
+    "members": 122,
+    "active": 118
    },
    {
     "label": "1–4 weeks",
-    "members": 390,
-    "active": 368
+    "members": 392,
+    "active": 370
    },
    {
     "label": "1–3 months",
@@ -375,11 +375,11 @@
    }
   ],
   "churn": {
-   "since": "2026-10-26",
-   "were_here": 2996,
-   "left": 11,
-   "left_pct": 0.4,
-   "joined_and_stayed": 74
+   "since": "2026-10-29",
+   "were_here": 3059,
+   "left": 0,
+   "left_pct": 0.0,
+   "joined_and_stayed": 0
   },
   "churn_history": [
    {
@@ -388,6 +388,13 @@
     "left": 11,
     "left_pct": 0.4,
     "joined_and_stayed": 74
+   },
+   {
+    "since": "2026-10-29",
+    "were_here": 3059,
+    "left": 0,
+    "left_pct": 0.0,
+    "joined_and_stayed": 0
    }
   ]
  },
@@ -425,7 +432,7 @@
      "end": "2026-10-16"
     },
     {
-     "questions": 308,
+     "questions": 307,
      "team_answered_pct": 35,
      "anyone_answered_pct": 71,
      "unanswered_pct": 29,
@@ -707,14 +714,14 @@
    },
    {
     "hour": 7,
-    "member_msgs": 181,
-    "team_msgs": 61,
+    "member_msgs": 180,
+    "team_msgs": 59,
     "questions": 31,
     "team_answered_pct": 58
    },
    {
     "hour": 8,
-    "member_msgs": 90,
+    "member_msgs": 89,
     "team_msgs": 16,
     "questions": 20,
     "team_answered_pct": 15
@@ -1269,15 +1276,15 @@
    {
     "dow": 2,
     "hour": 7,
-    "member_msgs": 9,
-    "team_msgs": 3,
+    "member_msgs": 8,
+    "team_msgs": 1,
     "questions": 2,
     "no_team_reply": 2
    },
    {
     "dow": 2,
     "hour": 8,
-    "member_msgs": 24,
+    "member_msgs": 23,
     "team_msgs": 2,
     "questions": 6,
     "no_team_reply": 4
