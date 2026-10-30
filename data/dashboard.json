@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-29T22:46:03+00:00",
+ "generated_at": "2026-10-30T22:42:55+00:00",
  "data_through": "Oct 28, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41384,
@@ -3619,18 +3619,18 @@
  },
  "grouped_at": "2026-10-25T22:31:08+00:00",
  "tldr": {
-  "summary": "Activity fell over the last 30 days: 294 messages (down 34%), 62 active members (down 30%) and 16 new members (down 41%). Payout timing is still the main topic at 95 messages, about level with the prior period. Review turnaround, support-ticket talk and casual chat all dropped sharply, while posts about new projects, onboarding and income expectations rose. Of 89 questions, 11 went unanswered, and 21 of the 34 account questions got no reply. Median wait was 148 minutes, and daytime (178) was slower than overnight (58). The team should cover account questions, check why some members can't create tickets, and respond to requests for more projects and shorter review times.",
+  "summary": "Activity fell across the board in the last 30 days: messages dropped 34% to 294, active members 30% to 62, and new members 41% to 16, with casual chat (70 to 39) and review-queue talk (51 to 25) shrinking most. Payout timing is still the dominant topic at 95 mentions, roughly flat, while talk of new projects and announcements (27 to 36) and new-member onboarding (13 to 21) grew, alongside requests for more tasks and complaints about duplicate work. Of 89 questions, staff answered 82%, but account-related questions are the weak spot, with 21 of 34 flagged unanswered, and the median wait of about 2.5 hours is longer in the daytime (178 min) than overnight (58 min). The team should review unanswered account questions and daytime coverage, check why some members can't open tickets, and respond to the requests for more projects and a shorter review period.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks alongside requests for more work and faster reviews",
+  "mood_reason": "Payouts received and welcomes, but complaints about work supply and slow support.",
   "spikes": {
-   "2022-07": "Heavy casual and off-topic chat",
-   "2022-08": "Peak social chatter, off-topic banter",
-   "2022-09": "Casual chat tapering off",
+   "2022-07": "Surge in casual chatter",
+   "2022-08": "Peak casual and off-topic chatter",
+   "2022-09": "Casual chat and off-topic talk",
    "2022-10": "Lingering casual and off-topic chat",
-   "2023-04": "Largest casual chit-chat surge",
-   "2023-06": "Chit-chat plus earnings discussion",
+   "2023-04": "Largest casual chat burst",
+   "2023-06": "Chit-chat and earnings discussion",
    "2023-07": "Chit-chat and task rules questions",
-   "2025-09": "New member wave and onboarding"
+   "2025-09": "New member wave, onboarding"
   }
  }
 }
