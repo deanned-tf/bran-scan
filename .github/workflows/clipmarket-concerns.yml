@@ -1,11 +1,11 @@
-name: ClipMarket clipper concerns (weekly)
+name: ClipMarket user feedback (weekly)
 
 # Groups clippers' complaints, bugs, requests and support questions (Discord + Mava ticket
 # threads, from the nightly labels) into concerns, scores them, and builds the embed for the
-# "ClipMarket clipper concerns" Google Site. Under a dollar a week once the first run is done.
+# "ClipMarket User Feedback" Google Site (sites.google.com/talentfront.com/clipmarket-users). Under a dollar a week once the first run is done.
 on:
   schedule:
-    - cron: "21 23 * * 4"   # Fridays 7:21 AM Manila
+    - cron: "21 1 * * 1"    # Mondays 9:21 AM Manila (publish task runs just before 10)
   workflow_dispatch:
     inputs:
       backfill_tickets:
