@@ -1,0 +1,21 @@
+{
+ "weights": {
+  "reach": 0.3,
+  "severity": 0.3,
+  "persistence": 0.2,
+  "support_load": 0.2
+ },
+ "confidence_multiplier": {
+  "high": 1.0,
+  "medium": 0.8,
+  "low": 0.6
+ },
+ "window_days": 28,
+ "rubric": {
+  "5": "Money, trust or fraud: payouts missing, late or wrong; views under-counted (pay depends on them); fraud, scams, botting or suspected cheating",
+  "4": "Blocks earning or submitting: can't submit, link a social account or get verified; budget gone before they can earn; reviews or payouts held up for days",
+  "3": "Confusing or slows them down: unclear rules, briefs or thresholds; hard-to-find information",
+  "2": "Inconvenience: friction that has a workaround",
+  "1": "Nice-to-have: wishes and ideas that don't block anything"
+ }
+}
