@@ -1,0 +1,328 @@
+<title>ClipMarket Clipper Concerns</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a product-roadmap read. What to build sooner first (with the evidence and estimated impact),
+   then what moved this week, then every concern ranked, then what's still waiting on the team. */
+:root {
+  /* ClipMarket palette: Sky #4BA9D8, Ocean #176B87, Ink Navy #17324D, Teal #2AAFA3; Green/Amber/Coral for status. */
+  --ground: #EEF2F6; --panel: #FFFFFF; --ink: #17324D; --ink-2: #3F5468; --ink-3: #607487;
+  --rule: #DCE3EA; --wash: #F3F6F9;
+  --accent: #4BA9D8; --accent-ink: #176B87; --accent-soft: #D8ECF7; --accent-2: #2AAFA3;
+  --up: #4FA772; --down: #E76F51; --warn: #E6A23C;
+  --display: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
+  --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-ink: #7CC8E8; --accent-soft: #163543; --accent-2: #3CC4B6;
+  --up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --ground: #0F141A; --panel: #171D25; --ink: #E8EDF2; --ink-2: #AEB8C4; --ink-3: #8994A2;
+  --rule: #29313C; --wash: #1D242D; --accent: #5BB8D6; --accent-ink: #7CC8E8; --accent-soft: #163543; --accent-2: #3CC4B6;
+  --up: #5CC58F; --down: #EE7D70; --warn: #E7A04A; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 15px/1.5 var(--body); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 28px 16px 40px; display: grid; gap: 20px; }
+header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; }
+h1 { font: 700 clamp(24px, 4vw, 32px)/1.1 var(--display); letter-spacing: -0.01em; margin: 0; }
+.eyebrow { font: 600 12px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 8px; }
+.stamp { font: 400 13px/1.5 var(--mono); color: var(--ink-3); margin: 0; text-align: right; }
+.sec { font: 600 13px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+  margin: 12px 0 -6px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.lede { margin: 0; color: var(--ink-2); font-size: 14px; max-width: 80ch; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule);
+  border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.kpi { background: var(--panel); padding: 18px 20px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.kpi .label { font: 600 12px/1.3 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.kpi .value { font: 600 34px/1 var(--display); font-variant-numeric: tabular-nums; }
+.kpi .value small { font: 500 16px var(--body); color: var(--ink-3); margin-left: 2px; }
+.kpi .sub { font-size: 13px; color: var(--ink-2); }
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px 16px; min-width: 0; display: grid; gap: 12px; align-content: start; }
+.panel h2 { font: 600 17px/1.25 var(--display); margin: 0; }
+.note { font-size: 13px; color: var(--ink-3); margin: 0; }
+.picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.pick { border-top: 3px solid var(--accent); }
+.pick .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.pick .num { font: 500 12px var(--mono); color: var(--ink-3); }
+.pick .feature { font: 600 15px/1.35 var(--body); color: var(--accent-ink); margin: 0; }
+.pick .feature span { font: 600 11px/1 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); display: block; margin-bottom: 4px; }
+.impact { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 12px 0; border-block: 1px solid var(--rule); }
+.impact div { display: grid; gap: 2px; }
+.impact b { font: 600 24px/1 var(--display); font-variant-numeric: tabular-nums; }
+.impact span { font-size: 12px; color: var(--ink-3); line-height: 1.3; }
+.sig { display: flex; flex-wrap: wrap; gap: 6px; }
+.quotes { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.quotes li { font-size: 14px; color: var(--ink-2); padding-left: 12px; border-left: 2px solid var(--accent-soft); }
+.quotes .m { font: 400 11px var(--mono); color: var(--ink-3); margin-left: 6px; white-space: nowrap; }
+.pill { font: 600 11px/1 var(--body); padding: 4px 7px; border-radius: 999px; letter-spacing: 0.02em; white-space: nowrap; display: inline-block; }
+.pill.team { background: var(--accent-soft); color: var(--accent-ink); }
+.pill.teal { background: color-mix(in srgb, var(--accent-2) 14%, transparent); color: color-mix(in srgb, var(--accent-2) 60%, var(--ink)); }
+.pill.quiet { background: var(--wash); color: var(--ink-3); }
+.pill.warn { background: color-mix(in srgb, var(--warn) 16%, transparent); color: color-mix(in srgb, var(--warn) 55%, var(--ink)); }
+.pill.bad { background: color-mix(in srgb, var(--down) 12%, transparent); color: color-mix(in srgb, var(--down) 70%, var(--ink)); }
+.pill.ok { background: color-mix(in srgb, var(--up) 12%, transparent); color: color-mix(in srgb, var(--up) 70%, var(--ink)); }
+.changes { list-style: none; margin: 0; padding: 0; display: grid; }
+.changes li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+.changes li:last-child { border-bottom: 0; }
+.changes i { font-style: normal; font: 600 13px var(--mono); text-align: center; }
+.head-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.seg button { font: 500 12px/1 var(--body); color: var(--ink-2); background: var(--panel); border: 0; padding: 8px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 860px; }
+th { font: 600 11px/1.2 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3);
+  text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; vertical-align: bottom; }
+td { padding: 9px 8px; border-bottom: 1px solid var(--rule); font-size: 14px; vertical-align: top; }
+th.n, td.n { text-align: right; }
+tr.row { cursor: pointer; }
+tr.row:hover td { background: var(--wash); }
+tr.row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+td.rank { font: 400 12px var(--mono); color: var(--ink-3); width: 1%; }
+td.cn { min-width: 260px; }
+td.cn b { display: block; font-weight: 600; }
+td.cn .fx { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+.scorecell { display: flex; align-items: center; gap: 8px; justify-content: flex-end; }
+.track { width: 56px; height: 6px; border-radius: 3px; background: var(--wash); overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--accent); }
+.dots { letter-spacing: 1px; color: var(--accent-ink); font-size: 11px; white-space: nowrap; }
+.dots .off { color: var(--rule); }
+.spark { display: block; }
+.spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.spark circle { fill: var(--accent-ink); }
+.tr { font: 500 11px var(--mono); }
+.tr.upc { color: color-mix(in srgb, var(--down) 75%, var(--ink)); }
+.tr.dnc { color: color-mix(in srgb, var(--up) 75%, var(--ink)); }
+.src { font: 400 12px var(--mono); color: var(--ink-3); white-space: nowrap; }
+tr.detail td { background: var(--wash); padding: 12px 16px 16px; }
+.detail-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px 24px; }
+.detail-grid h3 { font: 600 11px/1 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 8px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 13px; margin: 0; }
+.kv dt { color: var(--ink-3); }
+.kv dd { margin: 0; }
+.wait { list-style: none; margin: 0; padding: 0; display: grid; }
+.wait > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+.wait > li:last-child { border-bottom: 0; }
+.wait .cnt { font: 600 20px/1 var(--display); text-align: right; font-variant-numeric: tabular-nums; }
+.wait .cnt small { display: block; font: 400 11px var(--mono); color: var(--ink-3); margin-top: 4px; }
+.wait ul { grid-column: 1 / -1; margin: 2px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 13px; }
+.empty { font-size: 14px; color: var(--ink-3); margin: 0; }
+footer { font-size: 13px; color: var(--ink-3); display: grid; gap: 10px; }
+footer h2 { font: 600 13px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); margin: 8px 0 0; }
+footer p, footer ul { margin: 0; max-width: 92ch; }
+footer ul { padding-left: 18px; }
+@media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .picks, .detail-grid { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .kpi .value { font-size: 28px; } .kpi, .panel { padding: 14px; } .impact b { font-size: 20px; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Bran-Scan · Discord + Mava tickets</p>
+      <h1>ClipMarket clipper concerns</h1>
+    </div>
+    <p class="stamp" id="stamp"></p>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Headline numbers"></section>
+
+  <p class="sec">Build sooner</p>
+  <p class="lede" id="pick-lede">The top product fixes by weighted impact: concerns a ClipMarket feature could remove, that clippers are still raising.</p>
+  <section class="picks" id="picks"></section>
+
+  <p class="sec">What changed this week</p>
+  <section class="panel"><ul class="changes" id="changes"></ul></section>
+
+  <p class="sec">All concerns, ranked</p>
+  <section class="panel">
+    <div class="head-row">
+      <h2>Concern tracker</h2>
+      <div class="seg" role="group" aria-label="Filter concerns" id="filter">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="product" aria-pressed="false">Product fixes</button>
+        <button type="button" data-f="open" aria-pressed="false">Unanswered</button>
+        <button type="button" data-f="trust" aria-pressed="false">Money &amp; trust</button>
+      </div>
+    </div>
+    <p class="note">Click a row for examples and the score breakdown. Counts cover the last <span class="win"></span> days unless noted.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th>#</th><th>Concern · proposed fix</th><th>Status</th><th class="n">Impact score</th><th>Severity</th>
+          <th class="n">Clippers</th><th>Last 8 weeks</th><th>Source</th><th>Fix type</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="sec">Waiting on the team</p>
+  <section class="panel">
+    <p class="note">Clipper questions from the last 7 days with no team or Mava reply after 24 hours, grouped by concern.</p>
+    <ul class="wait" id="wait"></ul>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const D = __DATA__;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const STATUS = {
+  unanswered: ["bad", "Unanswered"], recurring: ["warn", "Answered, still recurring"],
+  quiet: ["ok", "Quiet 2+ weeks"], fixed: ["team", "Fixed by a release"],
+};
+const CAUSE = {
+  product_gap: "Product fix", communication_gap: "Comms / docs", policy: "Policy",
+  support_ops: "Support process", user_error: "User error",
+};
+const byId = Object.fromEntries(D.concerns.map((c) => [c.id, c]));
+const win = D.window_days;
+document.querySelectorAll(".win").forEach((e) => (e.textContent = win));
+
+function fmtDate(iso) {
+  if (!iso) return "";
+  const d = new Date(iso.length <= 10 ? iso + "T00:00:00" : iso + (iso.endsWith("Z") || iso.includes("+") ? "" : "Z"));
+  return d.toLocaleDateString("en-US", {month: "short", day: "numeric", timeZone: "Asia/Manila"});
+}
+function pill(status) { const [k, t] = STATUS[status] || ["quiet", status]; return `<span class="pill ${k}">${t}</span>`; }
+function dots(n) { return `<span class="dots" aria-label="Severity ${n} of 5">${"●".repeat(n)}<span class="off">${"●".repeat(5 - n)}</span></span>`; }
+function spark(v) {
+  const w = 84, h = 22, max = Math.max(1, ...v), step = w / (v.length - 1);
+  const pts = v.map((x, i) => [i * step, h - 2 - (x / max) * (h - 5)]);
+  const d = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const last = pts[pts.length - 1];
+  return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-label="Weekly mentions: ${v.join(", ")}"><path d="${d}"/><circle cx="${last[0]}" cy="${last[1]}" r="2"/></svg>`;
+}
+function trend(c) {
+  if (!c.items_prev && !c.items_window) return "";
+  if (!c.items_prev) return `<span class="tr upc">new</span>`;
+  const p = Math.round(100 * (c.items_window - c.items_prev) / c.items_prev);
+  if (Math.abs(p) < 10) return `<span class="tr">flat</span>`;
+  return `<span class="tr ${p > 0 ? "upc" : "dnc"}">${p > 0 ? "▲" : "▼"} ${Math.abs(p)}%</span>`;
+}
+function srcSplit(c) {
+  if (!c.tickets_window) return `<span class="src">Discord ${c.discord_window}</span>`;
+  return `<span class="src">Discord ${c.discord_window} · Tickets ${c.tickets_window}</span>`;
+}
+function quotes(samples, n) {
+  if (!samples?.length) return `<p class="empty">No examples in this period.</p>`;
+  return `<ul class="quotes">${samples.slice(0, n).map((s) =>
+    `<li>${esc(s.text)}<span class="m">${fmtDate(s.date)} · ${s.src === "ticket" ? "ticket" : "Discord"}</span></li>`).join("")}</ul>`;
+}
+
+// Header + KPIs
+const S = D.sources, K = D.kpis;
+$("#stamp").innerHTML = `As of ${esc(D.as_of)} · last ${win} days<br>${S.discord_messages.toLocaleString()} Discord messages since ${fmtDate(S.first_date)}` +
+  (S.ticket_threads ? ` · ${S.ticket_threads} ticket threads` : ` · tickets not connected yet`);
+const kpi = (label, value, sub) => `<div class="kpi"><span class="label">${label}</span><span class="value">${value}</span><span class="sub">${sub}</span></div>`;
+$("#kpis").innerHTML =
+  kpi("Clippers raising concerns", K.clippers_window, `in the last ${win} days`) +
+  kpi("Concern mentions", K.mentions_window.toLocaleString(), `across ${K.concerns_active} concerns`) +
+  kpi("Questions waiting", K.unanswered_7d, "no team reply after 24h, last 7 days") +
+  kpi("Fixable by product", `${K.product_share}<small>%</small>`, "of mentions point to a feature gap");
+
+// Build sooner
+const picks = D.build_sooner.map((id) => byId[id]).filter(Boolean);
+$("#picks").innerHTML = picks.length ? picks.map((c, k) => `
+  <article class="panel pick">
+    <div class="top"><span class="num">#${c.rank} overall · score ${c.score}</span>${pill(c.status)}</div>
+    <h2>${esc(c.name)}</h2>
+    <p class="feature"><span>Proposed fix · ${esc(c.fix_confidence)} confidence</span>${esc(c.feature)}</p>
+    <div class="impact">
+      <div><b>~${c.reach_window}</b><span>clippers affected a month</span></div>
+      <div><b>~${Math.round(c.support_load_window / (win / 7))}</b><span>team replies a week it could save</span></div>
+      <div><b>${c.share_window}%</b><span>of all concern mentions</span></div>
+    </div>
+    <div class="sig">${c.signals.map((s) => `<span class="pill teal">${esc(s)}</span>`).join("")}</div>
+    ${quotes(c.samples, 3)}
+  </article>`).join("") : `<section class="panel"><p class="empty">No product-fixable concern is active right now.</p></section>`;
+
+// What changed
+const ICON = {new: ["+", "var(--accent-ink)"], up: ["▲", "var(--down)"], down: ["▼", "var(--up)"], status: ["→", "var(--ink-3)"]};
+$("#changes").innerHTML = !D.compared_to
+  ? `<li><i style="color:var(--ink-3)">·</i><span>First report: this week sets the baseline. From next week, new concerns, status changes and big score moves show here.</span></li>`
+  : D.changes.length ? D.changes.map((ch) => `<li><i style="color:${ICON[ch.kind][1]}">${ICON[ch.kind][0]}</i><span>${esc(ch.text)}</span></li>`).join("")
+  : `<li><i style="color:var(--ink-3)">·</i><span>No big moves since ${fmtDate(D.compared_to)}.</span></li>`;
+
+// Tracker
+let filter = "all";
+const open = new Set();
+function keep(c) {
+  if (filter === "product") return c.root_cause === "product_gap";
+  if (filter === "open") return c.status === "unanswered" || c.unanswered_7d > 0;
+  if (filter === "trust") return c.severity >= 5;
+  return c.items_all > 0;
+}
+function detail(c) {
+  const p = c.score_parts || {}, w = D.settings.weights;
+  const part = (k, label) => `<dt>${label}</dt><dd>${Math.round((p[k] || 0) * 100)}/100 × ${Math.round(w[k] * 100)}% weight</dd>`;
+  return `<tr class="detail"><td></td><td colspan="8"><div class="detail-grid">
+    <div><h3>What clippers say</h3><p class="note" style="margin:0 0 8px">${esc(c.description)}</p>${quotes(c.samples, 4)}</div>
+    <div><h3>Score breakdown</h3><dl class="kv">
+      ${part("reach", "Reach")}${part("severity", "Severity")}${part("persistence", "Persistence")}${part("support_load", "Support load")}
+      <dt>Fix confidence</dt><dd>${esc(c.fix_confidence)} (× ${D.settings.confidence_multiplier[c.fix_confidence]})</dd>
+      <dt>Mentions</dt><dd>${c.items_window} now · ${c.items_prev} the ${win} days before · ${c.items_all} all time</dd>
+      <dt>Questions answered</dt><dd>${c.questions_window ? `${c.answered_window} of ${c.questions_window}` : "—"}</dd>
+      <dt>Seen</dt><dd>${fmtDate(c.first_seen)} – ${fmtDate(c.last_seen)}</dd>
+      ${c.fixed_on ? `<dt>Fix shipped</dt><dd>${fmtDate(c.fixed_on)} · ${c.since_fix} mentions since</dd>` : ""}
+    </dl>${c.signals.length ? `<div class="sig" style="margin-top:10px">${c.signals.map((s) => `<span class="pill teal">${esc(s)}</span>`).join("")}</div>` : ""}</div>
+  </div></td></tr>`;
+}
+function renderRows() {
+  const rows = D.concerns.filter(keep);
+  $("#rows").innerHTML = rows.map((c) => `
+    <tr class="row" tabindex="0" data-id="${c.id}" aria-expanded="${open.has(c.id)}">
+      <td class="rank">${c.rank}</td>
+      <td class="cn"><b>${esc(c.name)}${c.new ? ` <span class="pill team">New</span>` : ""}</b><span class="fx">${esc(c.feature)}</span></td>
+      <td>${pill(c.status)}</td>
+      <td class="n"><div class="scorecell"><span class="track"><i style="width:${c.score}%"></i></span><b>${c.score}</b></div></td>
+      <td>${dots(c.severity)}</td>
+      <td class="n">${c.reach_window}</td>
+      <td>${spark(c.weekly)} ${trend(c)}</td>
+      <td>${srcSplit(c)}</td>
+      <td><span class="pill ${c.root_cause === "product_gap" ? "team" : "quiet"}">${CAUSE[c.root_cause] || c.root_cause}</span></td>
+    </tr>${open.has(c.id) ? detail(c) : ""}`).join("") || `<tr><td colspan="9" class="empty">Nothing matches this filter.</td></tr>`;
+}
+function toggle(tr) { const id = tr.dataset.id; open.has(id) ? open.delete(id) : open.add(id); renderRows(); }
+$("#rows").addEventListener("click", (e) => { const tr = e.target.closest("tr.row"); if (tr) toggle(tr); });
+$("#rows").addEventListener("keydown", (e) => { const tr = e.target.closest("tr.row"); if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(tr); } });
+$("#filter").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll("#filter button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  renderRows();
+});
+renderRows();
+
+// Waiting on the team
+const waiting = D.concerns.filter((c) => c.unanswered_7d > 0).sort((a, b) => b.unanswered_7d - a.unanswered_7d).slice(0, 8);
+$("#wait").innerHTML = waiting.length ? waiting.map((c) => `
+  <li><div><b>${esc(c.name)}</b></div>
+  <div class="cnt">${c.unanswered_7d}<small>oldest ${c.oldest_unanswered_h >= 48 ? Math.round(c.oldest_unanswered_h / 24) + "d" : c.oldest_unanswered_h + "h"}</small></div>
+  <ul>${c.unanswered_samples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></li>`).join("")
+  : `<li><p class="empty">Every clipper question from the last 7 days got a reply.</p></li>`;
+
+// Footer: how it works
+const R = D.settings.rubric, W = D.settings.weights;
+$("#foot").innerHTML = `
+  <h2>How the impact score works</h2>
+  <p>Each concern scores 0–100: <b>reach</b> (different clippers raising it, ${Math.round(W.reach * 100)}%), <b>severity</b> (${Math.round(W.severity * 100)}%),
+  <b>persistence</b> (weeks it showed up and whether it's rising, ${Math.round(W.persistence * 100)}%) and <b>support load</b>
+  (team replies spent on it, ${Math.round(W.support_load * 100)}%), times how confident we are the proposed fix removes it
+  (high × ${D.settings.confidence_multiplier.high}, medium × ${D.settings.confidence_multiplier.medium}, low × ${D.settings.confidence_multiplier.low}).
+  Scores rank concerns against each other; they aren't forecasts.</p>
+  <ul>${Object.keys(R).sort().reverse().map((k) => `<li><b>Severity ${k}:</b> ${esc(R[k])}</li>`).join("")}</ul>
+  <p><b>Status:</b> Unanswered = most mentions in the last 2 weeks got no team reply · Answered, still recurring = the team replies but clippers keep raising it ·
+  Quiet = no mentions for 2 weeks · Fixed by a release = marked fixed and not raised since.</p>
+  <p>Sources: member messages in the ClipMarket Discord${S.ticket_threads ? ` and ${S.ticket_threads} Mava ticket threads (${S.tickets_open} open, ${S.tickets_closed} closed)` : " (Mava ticket threads join once Bran can read the ticket channel)"}.
+  Every example is an anonymised paraphrase written by Claude: no names, handles or account details are shown. Clippers who never post aren't represented.</p>`;
+</script>

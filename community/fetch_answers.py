@@ -16,7 +16,7 @@ team = {"staff", "mod", "ai_support"}
 want = {}
 for r in recs:
     a = by.get(r.get("ans") or "")
-    if r["kind"] == "member" and r.get("q") and a and a["kind"] in team:
+    if r["kind"] == "member" and r.get("q") and a and a["kind"] in team and r.get("src") != "ticket":
         want[a["id"]] = a["cid"]
 dc = Discord(os.environ["DISCORD_BOT_TOKEN"], os.environ["DISCORD_GUILD_ID"])
 ok = 0

@@ -84,7 +84,8 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
             r = json.loads(line)
             labels[r["id"]] = r
     questions = [r for r in labels.values()
-                 if r.get("q") and r["kind"] == "member" and r["au"] not in roles and _ts(r["ts"] + "+00:00") >= since]
+                 if r.get("q") and r["kind"] == "member" and r["au"] not in roles and _ts(r["ts"] + "+00:00") >= since
+                 and r.get("src") != "ticket"]   # private Mava tickets belong to the concerns report, not server health
 
     # Discord reply links: who replied to which message
     replies = defaultdict(list)

@@ -4,6 +4,8 @@ Community-dashboard labeling job.
   python -m community.run sample    # themes + label the last 14 days (direct API, cents)
   python -m community.run backfill  # label the whole history (Batch API, half price)
   python -m community.run nightly   # label only what's new since the last run
+  python -m community.run tickets   # one-time: label the last TICKET_DAYS (default 90) of
+                                    # private ticket threads (Mava), once Bran can see them
 
 Labels are saved to data/labels/YYYY-MM.jsonl (one line per message: who, when, where,
 and the labels; full text is kept only for messages marked as good example quotes).
@@ -41,11 +43,13 @@ def save_json(path, obj):
         json.dump(obj, f, indent=1, ensure_ascii=False)
 
 
-def fetch(dc, after_ids=None, since_ms=None):
+def fetch(dc, after_ids=None, since_ms=None, only_private=False):
     """Messages per channel. after_ids: {channel_id: last_seen_id}."""
     channels = dc.channels()
     out = {}
     for cid, ch in channels.items():
+        if only_private and cid not in dc.private_ids:
+            continue
         after = (after_ids or {}).get(cid) or (snowflake_from_ms(since_ms) if since_ms else None)
         msgs = dc.messages(cid, after_id=after)
         if msgs:
@@ -53,9 +57,10 @@ def fetch(dc, after_ids=None, since_ms=None):
     return out
 
 
-def records(per_channel, labels, roles, staff_names):
+def records(per_channel, labels, roles, staff_names, private_ids=()):
     recs = []
     for cid, (label, msgs) in per_channel.items():
+        ticket = cid in private_ids
         for m in msgs:
             lab = labels.get(m["id"], {})
             rec = {
@@ -69,7 +74,9 @@ def records(per_channel, labels, roles, staff_names):
             if ref:
                 rec["reply_to"] = ref
             rec.update(lab)
-            if lab.get("quote"):
+            if ticket:
+                rec["src"] = "ticket"   # private support thread: never keep raw text
+            elif lab.get("quote"):
                 rec["text"] = (m.get("content") or "")[:240]
             if m["id"] not in labels and rec["kind"] in ("member", "staff", "mod", "ai_support"):
                 rec["unlabeled"] = True
@@ -126,8 +133,18 @@ def main(mode):
     if mode == "nightly":
         per_channel = fetch(dc, after_ids=state["last_id"],
                             since_ms=(time.time() - 3 * 86400) * 1000)
+    elif mode == "tickets":
+        days = int(os.environ.get("TICKET_DAYS", "90"))
+        per_channel = fetch(dc, after_ids=state["last_id"],
+                            since_ms=(time.time() - days * 86400) * 1000, only_private=True)
+        print(f"Private ticket threads visible: {len(dc.private_ids)}", flush=True)
     else:
         per_channel = fetch(dc)
+    if dc.private_meta:
+        # Open/closed state of every ticket thread Bran can see (no message text).
+        tickets = load_json(os.path.join(DATA, "tickets.json"), {})
+        tickets.update(dc.private_meta)
+        save_json(os.path.join(DATA, "tickets.json"), tickets)
     all_msgs = [m for _, ms in per_channel.values() for m in ms]
     print(f"Fetched {len(all_msgs):,} messages from {len(per_channel)} channels", flush=True)
 
@@ -179,7 +196,7 @@ def main(mode):
         labels, usage = labeler.label_direct(client, chunks, themes)
         price_mode = "direct"
 
-    recs = records(per_channel, labels, roles, staff_names)
+    recs = records(per_channel, labels, roles, staff_names, dc.private_ids)
     if mode == "sample":
         write_labels(recs, os.path.join(DATA, "sample_labels"))
     else:

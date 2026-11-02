@@ -1,0 +1,58 @@
+name: ClipMarket clipper concerns (weekly)
+
+# Groups clippers' complaints, bugs, requests and support questions (Discord + Mava ticket
+# threads, from the nightly labels) into concerns, scores them, and builds the embed for the
+# "ClipMarket clipper concerns" Google Site. Under a dollar a week once the first run is done.
+on:
+  schedule:
+    - cron: "21 23 * * 4"   # Fridays 7:21 AM Manila
+  workflow_dispatch:
+    inputs:
+      backfill_tickets:
+        description: "First label the last 90 days of Mava ticket threads (once, after giving Bran access)"
+        type: boolean
+        default: false
+      rediscover:
+        description: "Rebuild the concern list from scratch (resets assignments)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipmarket-data
+  cancel-in-progress: false
+
+jobs:
+  concerns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      DISCORD_GUILD_ID: ${{ secrets.CM_GUILD_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DATA_DIR: data/clipmarket
+      STAFF_ROLES: "Clipmarket Team,🔒"
+      MOD_ROLES: "Reviewer,Server Moderator,Helper"
+      COMMUNITY_NAME: ClipMarket
+      COMMUNITY_DESC: "ClipMarket is a platform where clippers post short clips of TV and movie pilots for paid campaigns; the ClipMarket team and reviewers run it"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Label Mava ticket threads (one-time backfill)
+        if: ${{ inputs.backfill_tickets }}
+        run: python -m community.run tickets
+      - run: python -m community.concerns ${{ inputs.rediscover && '--rediscover' || '' }}
+      - run: python -m community.build_concerns data/clipmarket/concerns_embed.html --full
+      - name: Save to the repo
+        if: always()
+        run: |
+          git config user.name "bran-scan"
+          git config user.email "bran-scan@users.noreply.github.com"
+          git add data/clipmarket || true
+          git commit -m "ClipMarket clipper concerns $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase origin main && git push

@@ -32,6 +32,7 @@ def load(labels_dir):
     for path in sorted(glob.glob(os.path.join(labels_dir, "*.jsonl"))):
         with open(path) as f:
             recs += [json.loads(line) for line in f]
+    recs = [r for r in recs if r.get("src") != "ticket"]   # public server only
     for r in recs:
         r["dt"] = datetime.fromisoformat(r["ts"]).replace(tzinfo=timezone.utc)
         if "t" in r and str(r["t"]).isdigit():

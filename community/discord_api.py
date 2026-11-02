@@ -29,6 +29,8 @@ class Discord:
     def __init__(self, token, guild_id):
         self.headers = {"Authorization": f"Bot {token}"}
         self.guild_id = guild_id
+        self.private_ids = set()   # private threads seen by channels(): Mava support tickets
+        self.private_meta = {}
 
     def get(self, path, params=None):
         for _ in range(8):
@@ -55,21 +57,35 @@ class Discord:
                 if th["type"] in THREAD_TYPES:
                     out[th["id"]] = th
         for pid in parents:
-            before = None
-            while True:
-                params = {"limit": 100, **({"before": before} if before else {})}
-                r = self.get(f"/channels/{pid}/threads/archived/public", params)
-                if not r.ok:
-                    break
-                body = r.json()
-                ths = body.get("threads", [])
-                for th in ths:
-                    out[th["id"]] = th
-                if not body.get("has_more") or not ths:
-                    break
-                before = ths[-1]["thread_metadata"]["archive_timestamp"]
+            kinds = ["public"]
+            if by_id[pid]["type"] == 0:
+                # Private threads (Mava tickets) are only listed when the bot has
+                # Manage Threads + Read Message History on the channel; a 403 just skips them.
+                kinds.append("private")
+            for kind in kinds:
+                before = None
+                while True:
+                    params = {"limit": 100, **({"before": before} if before else {})}
+                    r = self.get(f"/channels/{pid}/threads/archived/{kind}", params)
+                    if not r.ok:
+                        break
+                    body = r.json()
+                    ths = body.get("threads", [])
+                    for th in ths:
+                        out[th["id"]] = th
+                    if not body.get("has_more") or not ths:
+                        break
+                    before = ths[-1]["thread_metadata"]["archive_timestamp"]
         for c in out.values():
             c["_label"] = self.label(c, by_id)
+        self.private_ids = {cid for cid, c in out.items() if c["type"] == 12}
+        self.private_meta = {cid: {"name": c.get("name"), "parent": c.get("parent_id"),
+                                   "archived": bool((c.get("thread_metadata") or {}).get("archived")),
+                                   "locked": bool((c.get("thread_metadata") or {}).get("locked")),
+                                   "archived_at": (c.get("thread_metadata") or {}).get("archive_timestamp"),
+                                   "last_message_id": c.get("last_message_id"),
+                                   "messages": c.get("message_count")}
+                             for cid, c in out.items() if c["type"] == 12}
         return out
 
     @staticmethod
