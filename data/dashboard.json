@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-02T22:45:56+00:00",
+ "generated_at": "2026-11-03T22:47:30+00:00",
  "data_through": "Nov 02, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41395,
@@ -3262,13 +3262,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎉・events",
    "messages": 0,
    "change": -100,
@@ -3277,6 +3270,13 @@
   },
   {
    "channel": "🎬・movie-clip-research-project",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3610,18 +3610,18 @@
  },
  "grouped_at": "2026-11-01T22:40:32+00:00",
  "tldr": {
-  "summary": "Activity fell across the board in the last 30 days: 249 messages (-40%), 55 active members (-31%) and 12 new members (-48%). Payout timing and delays stayed the biggest topic at 85 messages, about the same as before. Talk of new projects, announcements and roles more than doubled (21 to 46), alongside requests for more tasks and complaints about duplicate work. Chit-chat, review turnaround and support-ticket talk all dropped sharply. Of 75 questions, staff answered 81% and the community only 8%. Median wait was 155 minutes, and daytime waits (186 min) were longer than overnight (53 min). Account questions, such as credits not showing and ticket creation failing, were the most likely to go unanswered, so the team should review them first and look at daytime coverage.",
+  "summary": "Over the last 30 days the community was much quieter: messages fell 40% to 249, active members fell 31% to 55, and new members fell 48% to 12. Payout timing and delays remained the main topic at about the same level as before (85 vs 83). Talk of new projects and announcements more than doubled (46 vs 21), with some members asking for more tasks and complaining about duplicate work, while chit-chat, review-queue questions and ticket talk all dropped sharply. The team should look at account-related questions, which have the most unanswered cases (17 of 29), and at the 155-minute median wait, which is longer during the day (186 min) than overnight (53 min). Community members answered only 8% of questions, and some people reported they could not create a support ticket, which is worth checking.",
   "mood": "mixed",
-  "mood_reason": "Payout worries persist, but new projects and payout confirmations appear",
+  "mood_reason": "Payout thanks alongside complaints about task supply and delays",
   "spikes": {
-   "2022-07": "Heavy casual and off-topic chatter",
-   "2022-08": "Peak casual and off-topic chat",
-   "2022-09": "Casual chat, off-topic conversation",
-   "2022-10": "Casual chat, smaller off-topic tail",
-   "2023-04": "Large casual chat surge",
-   "2023-06": "Chat plus earnings expectation talk",
-   "2023-07": "Chat and task rules questions",
-   "2025-09": "New member welcome wave"
+   "2022-07": "Active social chatter and off-topic banter",
+   "2022-08": "Peak casual chat and off-topic talk",
+   "2022-09": "Chit-chat remained high, tapering off",
+   "2022-10": "Waning social chatter after summer peak",
+   "2023-04": "Largest burst of casual conversation",
+   "2023-06": "Chatter plus earnings expectation questions",
+   "2023-07": "Chatter and how-to-submit questions",
+   "2025-09": "New member wave and onboarding"
   }
  }
 }
