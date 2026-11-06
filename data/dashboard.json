@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-05T22:52:09+00:00",
+ "generated_at": "2026-11-06T22:44:44+00:00",
  "data_through": "Nov 05, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41398,
@@ -3612,16 +3612,16 @@
  },
  "grouped_at": "2026-11-01T22:40:32+00:00",
  "tldr": {
-  "summary": "Activity fell sharply over the last 30 days: messages dropped 39% to 234, active members fell 27% to 55, and new members fell 40% to 12. Payout timing and delays is now the biggest topic at 84 messages (up from 68). Talk of new projects and announcements rose to 42 from 24, with members asking for more tasks and shorter review periods. Chit-chat, review-queue and support-ticket talk all shrank, which fits the recent queue-cleared announcement. Of 72 questions, 57% were FAQ-type and 39% were account issues such as missing credits and trouble creating tickets. Account issues had the most unresolved questions, and the median wait was 160 minutes, longer by day (186) than overnight (65). The team should look at covering account questions and daytime response times, and at pointing people to the FAQ channels.",
+  "summary": "Activity fell over the last 30 days: messages dropped 39% to 234, active members fell 27% to 55, and new members fell 40% to 12. Payout timing remained the main topic (84 mentions, up from 68), mixed with thanks after payouts landed. Talk about new projects and announcements rose from 24 to 42, including requests for more projects and complaints about duplicate work, while chit-chat, review-queue and ticket discussion all shrank. Of 72 questions, 11% went unanswered, but 18 of the 28 account questions got no reply, and median wait was about 160 minutes (186 in daytime). The team should prioritise account-related questions, check whether members can create support tickets, and consider the requests for more projects and a shorter review period.",
   "mood": "mixed",
-  "mood_reason": "Payout delay worries alongside thanks for payouts received",
+  "mood_reason": "Payout thanks and queue clears, but project scarcity complaints",
   "spikes": {
-   "2022-07": "Early casual chit-chat surge",
-   "2022-08": "Peak chit-chat and off-topic talk",
-   "2022-09": "Continued casual chatter",
-   "2022-10": "Chatter tapering off",
-   "2023-04": "Largest chit-chat and off-topic burst",
-   "2023-06": "Chat plus earnings expectations",
+   "2022-07": "Heavy casual chat surge",
+   "2022-08": "Peak chit-chat and off-topic",
+   "2022-09": "Chat activity cooling down",
+   "2022-10": "Lingering casual chat activity",
+   "2023-04": "Largest chit-chat burst",
+   "2023-06": "Chat plus earnings talk",
    "2023-07": "Chat and task rules questions",
    "2025-09": "New member onboarding wave"
   }
