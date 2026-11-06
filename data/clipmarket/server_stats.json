@@ -1,9 +1,9 @@
 {
  "server": "Clipmarket",
- "generated_at": "2026-11-06T00:13:16+00:00",
+ "generated_at": "2026-11-06T00:18:28+00:00",
  "members_total": 3149,
  "members_reported_by_discord": 3158,
- "online_now": 167,
+ "online_now": 161,
  "new_members_14d": 229,
  "new_members_prev_14d": 242,
  "joins_by_day": [
@@ -124,7 +124,7 @@
  ],
  "active_members_30d": 670,
  "active_members_14d": 336,
- "messages_30d": 10985,
+ "messages_30d": 10984,
  "top_members": [
   {
    "name": "Janwek",
@@ -153,7 +153,7 @@
   {
    "name": "Raijin",
    "kind": "member",
-   "msgs_30d": 416,
+   "msgs_30d": 415,
    "msgs_14d": 95,
    "top_channel": "general-chat",
    "last_active": "2026-11-05"
@@ -321,7 +321,7 @@
    "last_active": null
   },
   {
-   "name": "Pavan  Pandya",
+   "name": "deanned",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -329,7 +329,7 @@
    "last_active": null
   },
   {
-   "name": "deanned",
+   "name": "Pavan  Pandya",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -409,22 +409,22 @@
   "support": {
    "weeks": [
     {
-     "questions": 165,
+     "questions": 163,
      "team_answered_pct": 44,
      "anyone_answered_pct": 71,
      "unanswered_pct": 29,
-     "median_team_reply_min": 11,
-     "within_1h_pct": 35,
+     "median_team_reply_min": 12,
+     "within_1h_pct": 34,
      "start": "2026-10-30",
      "end": "2026-11-06"
     },
     {
-     "questions": 236,
+     "questions": 238,
      "team_answered_pct": 44,
      "anyone_answered_pct": 73,
      "unanswered_pct": 27,
      "median_team_reply_min": 6,
-     "within_1h_pct": 39,
+     "within_1h_pct": 40,
      "start": "2026-10-23",
      "end": "2026-10-30"
     },
@@ -729,7 +729,7 @@
    },
    {
     "hour": 8,
-    "member_msgs": 136,
+    "member_msgs": 135,
     "team_msgs": 35,
     "questions": 19,
     "team_answered_pct": 26
@@ -1292,7 +1292,7 @@
    {
     "dow": 2,
     "hour": 8,
-    "member_msgs": 42,
+    "member_msgs": 41,
     "team_msgs": 10,
     "questions": 6,
     "no_team_reply": 4
