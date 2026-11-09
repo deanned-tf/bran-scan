@@ -2887,5 +2887,14 @@
   "archived_at": "2026-11-07T16:36:09.478000+00:00",
   "last_message_id": "1568665370917605551",
   "messages": 9
+ },
+ "1568828211997974538": {
+  "name": "itssythegoat",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-08T07:55:43.361000+00:00",
+  "last_message_id": "1568896786884460598",
+  "messages": 10
  }
 }
