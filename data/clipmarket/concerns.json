@@ -377,5 +377,17 @@
   "fix_confidence": "medium",
   "added_on": "2026-11-02",
   "new": true
+ },
+ {
+  "id": "C35",
+  "name": "Wrong page or invisible post on my submission",
+  "description": "Clippers submit a clip under the wrong social handle or page, or post it so it doesn't show on the account grid or to reviewers, and don't know whether it can be fixed or will be rejected.",
+  "area": "task_review",
+  "root_cause": "product_gap",
+  "severity": 3,
+  "feature": "Let clippers edit the submitted handle and show a pre-submit check that the post is public and visible",
+  "fix_confidence": "medium",
+  "added_on": "2026-11-09",
+  "new": true
  }
 ]
