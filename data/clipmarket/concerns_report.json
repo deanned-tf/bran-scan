@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-09T02:00:07+00:00",
+ "generated_at": "2026-11-09T02:22:03+00:00",
  "as_of": "Nov 9, 2026",
  "labels_through": "2026-11-09T00:08:53",
  "window_days": 28,
  "compared_to": "2026-11-02",
  "kpis": {
   "clippers_window": 130,
-  "mentions_window": 1061,
-  "concerns_active": 33,
+  "mentions_window": 1064,
+  "concerns_active": 34,
   "unanswered_7d": 58,
   "product_share": 13
  },
@@ -102,7 +102,7 @@
    "questions_window": 79,
    "answered_window": 56,
    "unanswered_7d": 6,
-   "oldest_unanswered_h": 158,
+   "oldest_unanswered_h": 159,
    "unanswered_samples": [
     "How do I verify my analytics on the website?",
     "Asks for a screenshot showing the analytics submission indicator",
@@ -240,7 +240,7 @@
     "support_load": 0.9
    },
    "score": 75,
-   "share_window": 11.9,
+   "share_window": 11.8,
    "signals": [
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets",
@@ -274,7 +274,7 @@
    "questions_window": 57,
    "answered_window": 24,
    "unanswered_7d": 11,
-   "oldest_unanswered_h": 151,
+   "oldest_unanswered_h": 152,
    "unanswered_samples": [
     "How do I start clipping here?",
     "Asking for someone to teach them how to start",
@@ -359,7 +359,7 @@
    "questions_window": 60,
    "answered_window": 49,
    "unanswered_7d": 4,
-   "oldest_unanswered_h": 58,
+   "oldest_unanswered_h": 59,
    "unanswered_samples": [
     "How long does identity verification take?",
     "How do I vouch verifier apps?",
@@ -498,7 +498,7 @@
     "support_load": 0.91
    },
    "score": 66,
-   "share_window": 7.2,
+   "share_window": 7.1,
    "signals": [
     "Money, trust or fraud",
     "Keeps coming back after support answers it",
@@ -585,7 +585,7 @@
     "support_load": 0.86
    },
    "score": 64,
-   "share_window": 15.5,
+   "share_window": 15.4,
    "signals": [
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets",
@@ -870,7 +870,7 @@
    "questions_window": 32,
    "answered_window": 8,
    "unanswered_7d": 2,
-   "oldest_unanswered_h": 163,
+   "oldest_unanswered_h": 164,
    "unanswered_samples": [
     "Is Germany considered a Tier 1 country?",
     "Who has reached 50% Tier 1 audience on YouTube?"
@@ -954,7 +954,7 @@
    "questions_window": 34,
    "answered_window": 23,
    "unanswered_7d": 3,
-   "oldest_unanswered_h": 59,
+   "oldest_unanswered_h": 60,
    "unanswered_samples": [
     "Please approve my pending Victorian pilot clip submission",
     "Are others also seeing slow submission reviews?",
@@ -1330,7 +1330,7 @@
     "support_load": 0.8
    },
    "score": 54,
-   "share_window": 2.5,
+   "share_window": 2.4,
    "signals": [
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets"
@@ -2792,6 +2792,74 @@
    "rank": 33
   },
   {
+   "id": "C36",
+   "name": "Want campaigns on X, or to create my own",
+   "description": "Clippers ask for campaigns on X (Twitter) and for a way to create their own campaign, beyond the current TV and movie pilot campaigns on TikTok, Instagram and YouTube.",
+   "area": "tasks_projects",
+   "root_cause": "product_gap",
+   "severity": 1,
+   "feature": "Add X campaigns and a self-serve campaign creation flow, or document why they're unavailable",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-09",
+   "fixed_on": null,
+   "new": true,
+   "status": "quiet",
+   "items_window": 3,
+   "items_prev": 0,
+   "items_7d": 0,
+   "items_all": 3,
+   "reach_window": 2,
+   "reach_prev": 0,
+   "reach_7d": 0,
+   "reach_all": 2,
+   "tickets_window": 0,
+   "discord_window": 3,
+   "questions_window": 1,
+   "answered_window": 0,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 4,
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0
+   ],
+   "weeks_active_6": 1,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-10-22",
+   "last_seen": "2026-10-24",
+   "trend_ratio": 4.0,
+   "samples": [
+    {
+     "text": "How can I create my own campaign?",
+     "date": "2026-10-24",
+     "src": "discord"
+    },
+    {
+     "text": "Wants campaigns for X to be added",
+     "date": "2026-10-22",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.27,
+    "severity": 0.2,
+    "persistence": 0.58,
+    "support_load": 0.32
+   },
+   "score": 26,
+   "share_window": 0.3,
+   "signals": [],
+   "rank": 34
+  },
+  {
    "id": "C30",
    "name": "Can't see which PayPal email my withdrawal goes to",
    "description": "Clippers can't see or confirm the PayPal email attached to a withdrawal before requesting it, and keep asking support to confirm it, including whether the last connected email is used.",
@@ -2867,7 +2935,7 @@
    "score": 0,
    "share_window": 0.0,
    "signals": [],
-   "rank": 34
+   "rank": 35
   },
   {
    "id": "C33",
@@ -2940,7 +3008,7 @@
    "score": 0,
    "share_window": 0.0,
    "signals": [],
-   "rank": 35
+   "rank": 36
   }
  ],
  "settings": {

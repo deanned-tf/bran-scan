@@ -389,5 +389,17 @@
   "fix_confidence": "medium",
   "added_on": "2026-11-09",
   "new": true
+ },
+ {
+  "id": "C36",
+  "name": "Want campaigns on X, or to create my own",
+  "description": "Clippers ask for campaigns on X (Twitter) and for a way to create their own campaign, beyond the current TV and movie pilot campaigns on TikTok, Instagram and YouTube.",
+  "area": "tasks_projects",
+  "root_cause": "product_gap",
+  "severity": 1,
+  "feature": "Add X campaigns and a self-serve campaign creation flow, or document why they're unavailable",
+  "fix_confidence": "medium",
+  "added_on": "2026-11-09",
+  "new": true
  }
 ]
