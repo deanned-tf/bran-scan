@@ -2896,5 +2896,41 @@
   "archived_at": "2026-11-08T07:55:43.361000+00:00",
   "last_message_id": "1568896786884460598",
   "messages": 10
+ },
+ "1566754153789784125": {
+  "name": "shadyvv1",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-10T02:54:24.767000+00:00",
+  "last_message_id": "1569545734724780123",
+  "messages": 99
+ },
+ "1556931811836428349": {
+  "name": "gujjuxlyrics",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-09T15:49:09.319000+00:00",
+  "last_message_id": "1558505886090264630",
+  "messages": 16
+ },
+ "1569273609287893034": {
+  "name": "kykyvzen",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-09T13:51:01.460000+00:00",
+  "last_message_id": "1569348589636034841",
+  "messages": 22
+ },
+ "1559365399165018143": {
+  "name": "shuaaasz",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-09T04:20:39.436000+00:00",
+  "last_message_id": "1569205052768387133",
+  "messages": 28
  }
 }
