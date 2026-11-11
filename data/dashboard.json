@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-10T04:05:03+00:00",
+ "generated_at": "2026-11-11T01:54:40+00:00",
  "data_through": "Nov 10, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41414,
@@ -3283,13 +3283,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎫・support",
    "messages": 0,
    "change": null,
@@ -3298,6 +3291,13 @@
   },
   {
    "channel": "🎬・movie-clip-research-project",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎉・events",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3623,18 +3623,18 @@
  },
  "grouped_at": "2026-11-09T01:42:46+00:00",
  "tldr": {
-  "summary": "Activity fell over the last 30 days: 217 messages (down 40%), 51 active members (down 31%) and 11 new members (down 48%). Casual chat dropped sharply, and review-queue talk fell from 52 to 8 mentions. Payout timing and delays became the biggest topic (82 mentions, up from 58), alongside more announcement and new-project discussion (53, up from 24). Some members said they want more tasks, and one asked why they can't create a ticket. Account questions are the weak spot for support, with most of them unanswered, and daytime replies (median 182 min) are slower than overnight (50 min), so the team should clarify payout timelines, check ticket creation, and add daytime support coverage.",
+  "summary": "Over the last 30 days the community was quieter: messages fell 40% to 217, active members fell 31% to 51, and new members fell 48% to 11. Payout timing and delays is now the biggest topic (82 mentions, up from 58), followed by new projects and announcements (53, up from 24). Casual chat dropped sharply (77 to 24), and talk about review turnaround fell from 52 to 8 after the queue was cleared. Of 67 questions, most were basic FAQs, but 18 of 22 account-related questions were flagged unanswered and median wait was 148 minutes (182 during the day). The team should look at account issues such as missing credits and failed ticket creation, daytime response coverage, and member requests for more tasks.",
   "mood": "mixed",
-  "mood_reason": "Payouts received and thanks, but delay worries and requests for more tasks",
+  "mood_reason": "Payout thanks and new projects, offset by payout delays and task scarcity.",
   "spikes": {
-   "2022-07": "Heavy casual chit-chat",
-   "2022-08": "Peak chit-chat and off-topic talk",
-   "2022-09": "Casual chat, off-topic conversation",
-   "2022-10": "Continued casual chat",
-   "2023-04": "Large casual chat surge",
-   "2023-06": "Chat and earnings expectations",
+   "2022-07": "Active casual chat and off-topic",
+   "2022-08": "Peak social chat, early growth",
+   "2022-09": "Casual chat tapering off",
+   "2022-10": "Smaller chat and off-topic activity",
+   "2023-04": "Largest chit-chat surge",
+   "2023-06": "Chat plus earnings expectations",
    "2023-07": "Chat and task rules questions",
-   "2025-09": "Welcome messages, new member influx"
+   "2025-09": "Onboarding wave and general chatter"
   }
  }
 }
