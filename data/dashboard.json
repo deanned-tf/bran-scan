@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-11T01:54:40+00:00",
+ "generated_at": "2026-11-12T02:55:59+00:00",
  "data_through": "Nov 10, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41414,
@@ -3283,13 +3283,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
@@ -3298,6 +3291,13 @@
   },
   {
    "channel": "🎉・events",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3623,18 +3623,18 @@
  },
  "grouped_at": "2026-11-09T01:42:46+00:00",
  "tldr": {
-  "summary": "Over the last 30 days the community was quieter: messages fell 40% to 217, active members fell 31% to 51, and new members fell 48% to 11. Payout timing and delays is now the biggest topic (82 mentions, up from 58), followed by new projects and announcements (53, up from 24). Casual chat dropped sharply (77 to 24), and talk about review turnaround fell from 52 to 8 after the queue was cleared. Of 67 questions, most were basic FAQs, but 18 of 22 account-related questions were flagged unanswered and median wait was 148 minutes (182 during the day). The team should look at account issues such as missing credits and failed ticket creation, daytime response coverage, and member requests for more tasks.",
+  "summary": "Activity fell over the last 30 days: messages dropped 40% to 217, active members 31% to 51, and new members 48% to 11. Payout timing and delays was the biggest topic and kept rising (82 mentions vs 58), alongside new projects and announcements (53 vs 24). Chit-chat, review-queue worries and support-ticket talk all shrank, which fits the recent queue-cleared announcement. Staff answered about three quarters of the 67 questions, with a median wait of 148 minutes (182 during the day, 50 overnight). Account-specific questions were the most often left unresolved, so the team should look at daytime response coverage for those and post clearer payout timing updates. Some members are also asking for more tasks.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks and new projects, offset by payout delays and task scarcity.",
+  "mood_reason": "Payout confirmations and new projects, but payout worries and falling activity.",
   "spikes": {
-   "2022-07": "Active casual chat and off-topic",
-   "2022-08": "Peak social chat, early growth",
-   "2022-09": "Casual chat tapering off",
-   "2022-10": "Smaller chat and off-topic activity",
-   "2023-04": "Largest chit-chat surge",
-   "2023-06": "Chat plus earnings expectations",
-   "2023-07": "Chat and task rules questions",
-   "2025-09": "Onboarding wave and general chatter"
+   "2022-07": "Early chit-chat and off-topic surge",
+   "2022-08": "Peak casual chat and off-topic",
+   "2022-09": "Chit-chat and off-topic tapering",
+   "2022-10": "Lingering casual chat activity",
+   "2023-04": "Largest chit-chat and off-topic burst",
+   "2023-06": "Chit-chat plus earnings discussion",
+   "2023-07": "Chit-chat and task rules questions",
+   "2025-09": "Onboarding wave of new members"
   }
  }
 }
