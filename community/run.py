@@ -100,6 +100,9 @@ def write_labels(recs, directory=LABEL_DIR):
                     r = json.loads(line)
                     existing[r["id"]] = r
         for r in new:
+            prev = existing.get(r["id"])
+            if r.get("unlabeled") and prev and not prev.get("unlabeled"):
+                continue   # a failed request (rate limit, no credit) never wipes an earlier label
             existing[r["id"]] = r
         with open(path, "w") as f:
             for r in sorted(existing.values(), key=lambda r: int(r["id"])):
