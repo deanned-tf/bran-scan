@@ -88,10 +88,14 @@ works), "account" (needs a look at this member's own account, payout or submissi
 (e.g. "verification still pending after 3 days", "please lift my suspension", "clip went under the \
 wrong handle, can someone fix it"). A frustrated tone does not make a real question rhetorical. When \
 unsure whether a product question is real, set "q". A message can have both "q" and "f".
+  Short questions in a busy chat still count, even when another member already asked the same thing \
+("what's the rate?", "when is v9?", "can I join USD?", "which banks can I withdraw to?", "is the \
+minimum per video?"). Asking mods to act (ban, kick, calm an argument, check for botters) is a \
+"judgment" question. Asking whether any staff or mod is online counts too.
   NOT questions (never set "q"): greetings and small talk ("how are you?", "anyone here?", "gm"), \
 clearly rhetorical or sarcastic lines with nothing to answer ("are the mods asleep?"), jokes and banter, \
-casual chat between members about their own plans ("sleep or keep clipping?"), questions about \
-something unrelated to __NAME__ or the work, and questions the same member answers themselves.
+casual chat between members about their own plans or results ("sleep or keep clipping?", "what \
+caption are you using?", "how many followers do you have?"), questions about something unrelated to __NAME__ or the work, and questions the same member answers themselves.
 - "chase": true (instead of "q") when the message only nudges about a request made elsewhere and asks \
 nothing new, e.g. "please check my ticket", "sent you a DM", "any update?", pinging staff by name. If \
 it also asks a new, specific question, use "q" instead.
