@@ -84,10 +84,14 @@ or the work itself (e.g. clipping or posting tips, server channels, roles, event
 team or a knowledgeable member could answer it. Types: "faq" (general answer exists, e.g. how something \
 works), "account" (needs a look at this member's own account, payout or submission), or "judgment" \
 (dispute, complaint needing a decision, sensitive case).
+  Requests for help or a decision count even when phrased as a complaint, plea or statement \
+(e.g. "verification still pending after 3 days", "please lift my suspension", "clip went under the \
+wrong handle, can someone fix it"). A frustrated tone does not make a real question rhetorical. When \
+unsure whether a product question is real, set "q". A message can have both "q" and "f".
   NOT questions (never set "q"): greetings and small talk ("how are you?", "anyone here?", "gm"), \
-rhetorical or sarcastic questions and venting ("are the mods asleep?", "why is this so hard"), jokes and \
-banter, questions to a friend about something unrelated to __NAME__, polls or "anyone else?" chatter that \
-expects no answer, and questions the same member answers themselves.
+clearly rhetorical or sarcastic lines with nothing to answer ("are the mods asleep?"), jokes and banter, \
+casual chat between members about their own plans ("sleep or keep clipping?"), questions about \
+something unrelated to __NAME__ or the work, and questions the same member answers themselves.
 - "chase": true (instead of "q") when the message only nudges about a request made elsewhere and asks \
 nothing new, e.g. "please check my ticket", "sent you a DM", "any update?", pinging staff by name. If \
 it also asks a new, specific question, use "q" instead.
@@ -163,6 +167,8 @@ def label_direct(client, chunks, themes, workers=4):
                 r = client.messages.create(**make_params(ch, themes))
                 return parse("".join(b.text for b in r.content if b.type == "text"), ch), r.usage
             except Exception as e:  # rate limits, overload: back off and retry
+                if "credit balance" in str(e):
+                    raise SystemExit("Anthropic API credit is used up: top up, then re-run.") from e
                 time.sleep(5 * (attempt + 1))
                 err = e
         print(f"  gave up on a chunk in #{ch['channel']}: {err}", flush=True)
