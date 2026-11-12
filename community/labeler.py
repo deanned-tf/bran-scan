@@ -71,7 +71,8 @@ Themes:
 
 Product areas: {areas}
 
-For EVERY line numbered #{lo} to #{hi} (inclusive), output one JSON object. Lines outside that \
+For EVERY line numbered #{lo} to #{hi} (inclusive), output one JSON object, in order. Output \
+nothing for lines outside that range. Lines outside that \
 range are context only: never label them, but you may point to them as answers.
 Fields (omit any that would be null or false):
 - "n": line number
@@ -108,7 +109,7 @@ def make_params(chunk, themes):
     system = SYSTEM.format(themes=themes_block(themes), areas=", ".join(AREAS), lo=lo, hi=hi)
     return {
         "model": MODEL,
-        "max_tokens": 4000,
+        "max_tokens": 8000,
         "system": system,
         "messages": [{"role": "user", "content": f"Channel: #{chunk['channel']}\n\n{chunk['text']}"}],
     }
@@ -116,12 +117,18 @@ def make_params(chunk, themes):
 
 def parse(text, chunk):
     m = re.search(r"\[.*\]", text, re.S)
-    if not m:
-        return {}
     try:
-        items = json.loads(m.group(0))
+        items = json.loads(m.group(0)) if m else None
     except json.JSONDecodeError:
-        return {}
+        items = None
+    if items is None:
+        # Cut off at max_tokens (no closing bracket) or one bad object: keep every complete one
+        items = []
+        for o in re.findall(r"\{[^{}]*\}", text):
+            try:
+                items.append(json.loads(o))
+            except json.JSONDecodeError:
+                pass
     lo, hi = chunk["label_range"]
     ids = chunk["ids"]
     out = {}
