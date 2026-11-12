@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-06T00:18:28+00:00",
+ "generated_at": "2026-11-12T08:08:25+00:00",
  "recommendations": [
   {
    "id": "faq-autoreply",
    "title": "Answer the repeat questions once, for good",
    "action": "Pin the top FAQ answers (payout timing, review and payout view thresholds, campaign drops) in #general-chat and have mods reply with a link to them.",
-   "why": "24 general questions this week got no reply, mostly ones the FAQ already answers.",
-   "expected": "24 fewer unanswered questions a week, and less mod time spent repeating themselves.",
+   "why": "14 general questions this week got no reply, mostly ones the FAQ already answers.",
+   "expected": "14 fewer unanswered questions a week, and less mod time spent repeating themselves.",
    "watch": "No reply from anyone, 7 days: the \"General\" items in the list shrink.",
-   "score": 24
+   "score": 14
   },
   {
-   "id": "ticket-followups",
-   "title": "Close the loop on support tickets",
-   "action": "Have a mod sweep #general-chat twice a day for \"check my ticket / DM\" messages and reply with the ticket's status, and pin one message saying where tickets go and how long they take.",
-   "why": "22 questions this week were members chasing a ticket or account issue and got no reply from anyone. These are members with a real problem waiting on the team.",
-   "expected": "22 fewer unanswered questions a week, and the team-answer rate up by about 13 points.",
-   "watch": "No reply from anyone, 7 days: the \"Account\" items in the list shrink.",
-   "score": 22
+   "id": "team-load",
+   "title": "Spread the moderation load",
+   "action": "Get the quieter mods and reviewers posting daily so clipfather and Senshi aren't the whole team.",
+   "why": "clipfather and Senshi wrote 84% of all team messages in 30 days.",
+   "expected": "Less burnout risk, and coverage that doesn't drop when either of them is away.",
+   "watch": "Team and reviewers table: more names with messages in the last 14 days.",
+   "score": 14
   }
  ]
 }

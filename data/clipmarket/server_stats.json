@@ -1,36 +1,12 @@
 {
  "server": "Clipmarket",
- "generated_at": "2026-11-06T00:18:28+00:00",
- "members_total": 3149,
- "members_reported_by_discord": 3158,
- "online_now": 161,
- "new_members_14d": 229,
- "new_members_prev_14d": 242,
+ "generated_at": "2026-11-12T08:08:25+00:00",
+ "members_total": 3224,
+ "members_reported_by_discord": 3233,
+ "online_now": 205,
+ "new_members_14d": 218,
+ "new_members_prev_14d": 260,
  "joins_by_day": [
-  {
-   "day": "2026-10-24",
-   "joins": 17
-  },
-  {
-   "day": "2026-10-25",
-   "joins": 10
-  },
-  {
-   "day": "2026-10-26",
-   "joins": 18
-  },
-  {
-   "day": "2026-10-27",
-   "joins": 24
-  },
-  {
-   "day": "2026-10-28",
-   "joins": 11
-  },
-  {
-   "day": "2026-10-29",
-   "joins": 18
-  },
   {
    "day": "2026-10-30",
    "joins": 14
@@ -57,226 +33,250 @@
   },
   {
    "day": "2026-11-05",
-   "joins": 27
+   "joins": 19
   },
   {
    "day": "2026-11-06",
+   "joins": 41
+  },
+  {
+   "day": "2026-11-07",
+   "joins": 3
+  },
+  {
+   "day": "2026-11-08",
+   "joins": 7
+  },
+  {
+   "day": "2026-11-09",
+   "joins": 11
+  },
+  {
+   "day": "2026-11-10",
    "joins": 18
+  },
+  {
+   "day": "2026-11-11",
+   "joins": 26
+  },
+  {
+   "day": "2026-11-12",
+   "joins": 14
   }
  ],
  "messages_by_day": [
-  {
-   "day": "2026-10-24",
-   "messages": 331
-  },
-  {
-   "day": "2026-10-25",
-   "messages": 107
-  },
-  {
-   "day": "2026-10-26",
-   "messages": 148
-  },
-  {
-   "day": "2026-10-27",
-   "messages": 360
-  },
-  {
-   "day": "2026-10-28",
-   "messages": 621
-  },
-  {
-   "day": "2026-10-29",
-   "messages": 364
-  },
   {
    "day": "2026-10-30",
    "messages": 209
   },
   {
    "day": "2026-10-31",
-   "messages": 200
+   "messages": 216
   },
   {
    "day": "2026-11-01",
-   "messages": 209
+   "messages": 232
   },
   {
    "day": "2026-11-02",
-   "messages": 237
+   "messages": 263
   },
   {
    "day": "2026-11-03",
-   "messages": 289
+   "messages": 372
   },
   {
    "day": "2026-11-04",
-   "messages": 209
+   "messages": 246
   },
   {
    "day": "2026-11-05",
-   "messages": 273
+   "messages": 308
   },
   {
    "day": "2026-11-06",
-   "messages": 93
+   "messages": 260
+  },
+  {
+   "day": "2026-11-07",
+   "messages": 179
+  },
+  {
+   "day": "2026-11-08",
+   "messages": 235
+  },
+  {
+   "day": "2026-11-09",
+   "messages": 181
+  },
+  {
+   "day": "2026-11-10",
+   "messages": 312
+  },
+  {
+   "day": "2026-11-11",
+   "messages": 253
+  },
+  {
+   "day": "2026-11-12",
+   "messages": 115
   }
  ],
- "active_members_30d": 670,
- "active_members_14d": 336,
- "messages_30d": 10984,
+ "active_members_30d": 689,
+ "active_members_14d": 325,
+ "messages_30d": 9930,
  "top_members": [
   {
    "name": "Janwek",
    "kind": "member",
-   "msgs_30d": 670,
-   "msgs_14d": 234,
+   "msgs_30d": 561,
+   "msgs_14d": 287,
    "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "Rayui",
-   "kind": "member",
-   "msgs_30d": 493,
-   "msgs_14d": 96,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-04"
-  },
-  {
-   "name": "Jade",
-   "kind": "member",
-   "msgs_30d": 485,
-   "msgs_14d": 116,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "Raijin",
-   "kind": "member",
-   "msgs_30d": 415,
-   "msgs_14d": 95,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "mystogan",
-   "kind": "member",
-   "msgs_30d": 389,
-   "msgs_14d": 211,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-04"
-  },
-  {
-   "name": "coco",
-   "kind": "member",
-   "msgs_30d": 358,
-   "msgs_14d": 106,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "radghh",
-   "kind": "member",
-   "msgs_30d": 242,
-   "msgs_14d": 31,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "Adel",
-   "kind": "member",
-   "msgs_30d": 219,
-   "msgs_14d": 54,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "ariasho",
-   "kind": "member",
-   "msgs_30d": 214,
-   "msgs_14d": 63,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
-  },
-  {
-   "name": "Son",
-   "kind": "member",
-   "msgs_30d": 213,
-   "msgs_14d": 80,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "last_active": "2026-11-12"
   },
   {
    "name": "SAINT",
    "kind": "member",
-   "msgs_30d": 204,
-   "msgs_14d": 70,
-   "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "msgs_30d": 452,
+   "msgs_14d": 195,
+   "top_channel": "need-help・🙋",
+   "last_active": "2026-11-12"
   },
   {
-   "name": "Videsh Gupta",
+   "name": "mystogan",
    "kind": "member",
-   "msgs_30d": 197,
-   "msgs_14d": 77,
+   "msgs_30d": 364,
+   "msgs_14d": 83,
    "top_channel": "general-chat",
-   "last_active": "2026-11-04"
+   "last_active": "2026-11-10"
+  },
+  {
+   "name": "Raijin",
+   "kind": "member",
+   "msgs_30d": 353,
+   "msgs_14d": 147,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-11"
+  },
+  {
+   "name": "coco",
+   "kind": "member",
+   "msgs_30d": 307,
+   "msgs_14d": 95,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-12"
+  },
+  {
+   "name": "Jade",
+   "kind": "member",
+   "msgs_30d": 301,
+   "msgs_14d": 66,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-12"
+  },
+  {
+   "name": "Rayui",
+   "kind": "member",
+   "msgs_30d": 289,
+   "msgs_14d": 26,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-10"
   },
   {
    "name": "OG",
    "kind": "member",
-   "msgs_30d": 192,
-   "msgs_14d": 81,
+   "msgs_30d": 199,
+   "msgs_14d": 38,
    "top_channel": "general-chat",
-   "last_active": "2026-11-04"
+   "last_active": "2026-11-10"
+  },
+  {
+   "name": "Videsh Gupta",
+   "kind": "member",
+   "msgs_30d": 184,
+   "msgs_14d": 27,
+   "top_channel": "need-help・🙋",
+   "last_active": "2026-11-12"
   },
   {
    "name": "Kaheruuu",
    "kind": "member",
-   "msgs_30d": 167,
-   "msgs_14d": 101,
+   "msgs_30d": 174,
+   "msgs_14d": 57,
    "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "last_active": "2026-11-11"
   },
   {
-   "name": "Entrepreneur",
+   "name": "Adel",
    "kind": "member",
-   "msgs_30d": 146,
-   "msgs_14d": 0,
+   "msgs_30d": 171,
+   "msgs_14d": 38,
    "top_channel": "general-chat",
-   "last_active": "2026-10-22"
+   "last_active": "2026-11-12"
+  },
+  {
+   "name": "ariasho",
+   "kind": "member",
+   "msgs_30d": 168,
+   "msgs_14d": 41,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-12"
+  },
+  {
+   "name": "Son",
+   "kind": "member",
+   "msgs_30d": 166,
+   "msgs_14d": 86,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-10"
+  },
+  {
+   "name": "Shady",
+   "kind": "member",
+   "msgs_30d": 133,
+   "msgs_14d": 133,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-12"
+  },
+  {
+   "name": "Mitchuya Elf",
+   "kind": "member",
+   "msgs_30d": 127,
+   "msgs_14d": 72,
+   "top_channel": "general-chat",
+   "last_active": "2026-11-11"
   }
  ],
  "team": [
   {
    "name": "clipfather",
    "kind": "staff",
-   "msgs_30d": 1173,
-   "msgs_14d": 393,
+   "msgs_30d": 1119,
+   "msgs_14d": 302,
    "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "last_active": "2026-11-12"
   },
   {
    "name": "Senshi",
    "kind": "staff",
-   "msgs_30d": 1058,
-   "msgs_14d": 381,
+   "msgs_30d": 1001,
+   "msgs_14d": 390,
    "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "last_active": "2026-11-11"
   },
   {
    "name": "Xerster",
    "kind": "mod",
-   "msgs_30d": 373,
-   "msgs_14d": 158,
+   "msgs_30d": 345,
+   "msgs_14d": 133,
    "top_channel": "general-chat",
-   "last_active": "2026-11-05"
+   "last_active": "2026-11-11"
   },
   {
    "name": "seek",
    "kind": "staff",
-   "msgs_30d": 35,
-   "msgs_14d": 8,
+   "msgs_30d": 25,
+   "msgs_14d": 3,
    "top_channel": "general-chat",
    "last_active": "2026-11-04"
   },
@@ -284,7 +284,7 @@
    "name": "HEHE",
    "kind": "mod",
    "msgs_30d": 22,
-   "msgs_14d": 2,
+   "msgs_14d": 1,
    "top_channel": "review-questions",
    "last_active": "2026-10-30"
   },
@@ -307,10 +307,10 @@
   {
    "name": "dynamicskies",
    "kind": "staff",
-   "msgs_30d": 1,
+   "msgs_30d": 0,
    "msgs_14d": 0,
-   "top_channel": "welcome",
-   "last_active": "2026-10-13"
+   "top_channel": null,
+   "last_active": null
   },
   {
    "name": "frank257.",
@@ -339,29 +339,29 @@
  ],
  "member_list_readable": true,
  "stay": {
-  "median_days": 58,
-  "average_days": 54,
-  "active_median_days": 20,
+  "median_days": 64,
+  "average_days": 58,
+  "active_median_days": 21,
   "buckets": [
    {
     "label": "Under 1 week",
-    "members": 113,
-    "active": 92
+    "members": 134,
+    "active": 119
    },
    {
     "label": "1–4 weeks",
-    "members": 380,
-    "active": 361
+    "members": 371,
+    "active": 349
    },
    {
     "label": "1–3 months",
-    "members": 2651,
-    "active": 171
+    "members": 2606,
+    "active": 163
    },
    {
     "label": "3–6 months",
-    "members": 4,
-    "active": 0
+    "members": 112,
+    "active": 2
    },
    {
     "label": "6–12 months",
@@ -375,11 +375,11 @@
    }
   ],
   "churn": {
-   "since": "2026-10-30",
-   "were_here": 3059,
-   "left": 23,
-   "left_pct": 0.8,
-   "joined_and_stayed": 113
+   "since": "2026-11-06",
+   "were_here": 3149,
+   "left": 31,
+   "left_pct": 1.0,
+   "joined_and_stayed": 106
   },
   "churn_history": [
    {
@@ -402,6 +402,13 @@
     "left": 23,
     "left_pct": 0.8,
     "joined_and_stayed": 113
+   },
+   {
+    "since": "2026-11-06",
+    "were_here": 3149,
+    "left": 31,
+    "left_pct": 1.0,
+    "joined_and_stayed": 106
    }
   ]
  },
@@ -409,507 +416,417 @@
   "support": {
    "weeks": [
     {
-     "questions": 163,
-     "team_answered_pct": 44,
-     "anyone_answered_pct": 71,
-     "unanswered_pct": 29,
-     "median_team_reply_min": 12,
-     "within_1h_pct": 34,
-     "start": "2026-10-30",
-     "end": "2026-11-06"
-    },
-    {
-     "questions": 238,
-     "team_answered_pct": 44,
-     "anyone_answered_pct": 73,
-     "unanswered_pct": 27,
-     "median_team_reply_min": 6,
-     "within_1h_pct": 40,
-     "start": "2026-10-23",
-     "end": "2026-10-30"
-    },
-    {
-     "questions": 216,
-     "team_answered_pct": 51,
-     "anyone_answered_pct": 65,
-     "unanswered_pct": 35,
-     "median_team_reply_min": 8,
+     "questions": 100,
+     "team_answered_pct": 63,
+     "anyone_answered_pct": 83,
+     "unanswered_pct": 17,
+     "median_team_reply_min": 14,
      "within_1h_pct": 46,
-     "start": "2026-10-16",
-     "end": "2026-10-23"
+     "start": "2026-11-05",
+     "end": "2026-11-12"
     },
     {
-     "questions": 317,
-     "team_answered_pct": 38,
-     "anyone_answered_pct": 62,
-     "unanswered_pct": 38,
-     "median_team_reply_min": 4,
-     "within_1h_pct": 35,
-     "start": "2026-10-09",
-     "end": "2026-10-16"
+     "questions": 104,
+     "team_answered_pct": 48,
+     "anyone_answered_pct": 75,
+     "unanswered_pct": 25,
+     "median_team_reply_min": 10,
+     "within_1h_pct": 39,
+     "start": "2026-10-29",
+     "end": "2026-11-05"
+    },
+    {
+     "questions": 136,
+     "team_answered_pct": 56,
+     "anyone_answered_pct": 80,
+     "unanswered_pct": 20,
+     "median_team_reply_min": 8,
+     "within_1h_pct": 45,
+     "start": "2026-10-22",
+     "end": "2026-10-29"
+    },
+    {
+     "questions": 106,
+     "team_answered_pct": 75,
+     "anyone_answered_pct": 86,
+     "unanswered_pct": 14,
+     "median_team_reply_min": 15,
+     "within_1h_pct": 60,
+     "start": "2026-10-15",
+     "end": "2026-10-22"
     }
    ],
-   "unanswered_7d": 48,
+   "unanswered_7d": 17,
    "unanswered_list": [
+    {
+     "q": "What is the budget status for the V5 campaign?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-12T02:42+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1570146654517071994"
+    },
+    {
+     "q": "Where can I get clips to use?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-11T21:12+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1570063618865627178"
+    },
+    {
+     "q": "Asking how to get started",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-11T20:13+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1570048754461966420"
+    },
+    {
+     "q": "Why were my 8 videos rejected? Please check ticket",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-11-11T10:45+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1569905851043676262"
+    },
+    {
+     "q": "Can I join the dollarmaxxing campaign?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-11T03:19+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1569793631878119500"
+    },
+    {
+     "q": "Views dropped after restricting India; what should I do?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-11T01:11+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1569761310248542209"
+    },
+    {
+     "q": "How can I become a mod?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-10T20:15+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1569686835800571946"
+    },
+    {
+     "q": "Is there a new campaign live?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-10T16:26+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1569629328541614091"
+    },
+    {
+     "q": "How many days until a withdrawal arrives?",
+     "type": "faq",
+     "channel": "filipino-chat",
+     "asked": "2026-11-09T16:18+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1569264918543466557"
+    },
+    {
+     "q": "Is there a new campaign coming?",
+     "type": "faq",
+     "channel": "filipino-chat",
+     "asked": "2026-11-09T15:21+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1569250542688010313"
+    },
+    {
+     "q": "When is the next campaign coming?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-08T12:51+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568850308526903460"
+    },
+    {
+     "q": "What is the ETA for the new campaign?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-08T05:33+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568740121040392255"
+    },
+    {
+     "q": "What is the campaign rate?",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-07T19:26+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568587481643884585"
+    },
+    {
+     "q": "When will application results be announced?",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-11-07T18:04+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568566686771322952"
+    },
+    {
+     "q": "How long does payout review take? Rules say 7 days.",
+     "type": "faq",
+     "channel": "general-chat",
+     "asked": "2026-11-07T17:44+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568561764478484644"
+    },
+    {
+     "q": "Why haven't my submissions from Nov 1 been reviewed yet?",
+     "type": "account",
+     "channel": "general-chat",
+     "asked": "2026-11-07T08:56+08:00",
+     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1568428918644678739"
+    },
     {
      "q": "Why am I not getting views on my clips?",
      "type": "faq",
      "channel": "general-chat",
      "asked": "2026-11-05T17:19+08:00",
      "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567830687141339159"
-    },
-    {
-     "q": "Asks someone to check a linked channel for their request",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-05T12:11+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567753277104324719"
-    },
-    {
-     "q": "Is a new campaign launching on Friday?",
-     "type": "judgment",
-     "channel": "general-chat",
-     "asked": "2026-11-05T06:22+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567665469618393249"
-    },
-    {
-     "q": "Asking for a pending $24 payout to be sent",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-05T06:03+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567660494381252830"
-    },
-    {
-     "q": "How does a newcomer get started on ClipMarket?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-05T01:27+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567591167703650446"
-    },
-    {
-     "q": "When is the next campaign launching?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-04T21:14+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567527504569176086"
-    },
-    {
-     "q": "How do I join META, USD and AVX campaigns?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-04T21:05+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567525091435221035"
-    },
-    {
-     "q": "What is the USD campaign or server specialised in?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-04T18:59+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567493515745693758"
-    },
-    {
-     "q": "Is this campaign easy or hard to get views on?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-04T13:00+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567403159129956393"
-    },
-    {
-     "q": "Withdrawal options don't include bank transfer for this member",
-     "type": "account",
-     "channel": "filipino-chat",
-     "asked": "2026-11-04T09:11+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1567345462732791919"
-    },
-    {
-     "q": "Asks mods to ban a user",
-     "type": "judgment",
-     "channel": "filipino-chat",
-     "asked": "2026-11-04T08:16+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1567331613132591297"
-    },
-    {
-     "q": "How do I use Discord? Looking for guidance",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-04T04:42+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567277922975223911"
-    },
-    {
-     "q": "Payouts were expected yesterday; when will they be released?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-03T22:57+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567190923312369817"
-    },
-    {
-     "q": "How to get viral on Instagram?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-03T20:20+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567151409168650343"
-    },
-    {
-     "q": "Asks staff to check their direct messages",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-03T06:54+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566948612473102497"
-    },
-    {
-     "q": "How do I start clipping here?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-03T02:46+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566886351075287251"
-    },
-    {
-     "q": "Member says they have a problem and needs help",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-03T02:41+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566885090997575851"
-    },
-    {
-     "q": "Asks staff to check their ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T21:10+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566801576889159854"
-    },
-    {
-     "q": "Asks staff to check their analytics verification",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T20:39+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566793998159450123"
-    },
-    {
-     "q": "Asks staff to check their ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T19:56+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566783095829438536"
-    },
-    {
-     "q": "Asks for a screenshot showing the analytics submission indicator",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-02T19:47+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566780701620043797"
-    },
-    {
-     "q": "How do I verify my analytics on the website?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-02T19:40+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566778942814429339"
-    },
-    {
-     "q": "Asks staff to check their ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T18:20+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566758949703655535"
-    },
-    {
-     "q": "Asks staff to check their ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T16:53+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566736976906944603"
-    },
-    {
-     "q": "Asks staff to check their ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-02T16:28+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566730691507392624"
-    },
-    {
-     "q": "How to submit analytics after the new update",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-01T22:53+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566465273635016777"
-    },
-    {
-     "q": "Asking staff to check their ticket in the support channel",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-01T19:16+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566410519068282941"
-    },
-    {
-     "q": "Did anyone get an age restriction on the sand bug clip?",
-     "type": "faq",
-     "channel": "general-chat",
-     "asked": "2026-11-01T15:57+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566360495437512785"
-    },
-    {
-     "q": "Reports an unspecified problem and wants help",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-01T13:27+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566322813579825153"
-    },
-    {
-     "q": "Tells mod he sent a message on his ticket",
-     "type": "account",
-     "channel": "general-chat",
-     "asked": "2026-11-01T06:47+08:00",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566222163063611586"
     }
    ],
    "unanswered_by_type_7d": {
-    "faq": 24,
-    "account": 22,
-    "judgment": 2
+    "faq": 14,
+    "account": 3
    },
-   "waiting_under_12h": 5,
-   "labels_through": "2026-11-05T22:54:58"
+   "waiting_under_12h": 2,
+   "chases_7d": 54,
+   "chasing_members_7d": 24,
+   "labels_through": "2026-11-12T07:48:28"
   },
   "coverage": [
    {
     "hour": 0,
-    "member_msgs": 785,
-    "team_msgs": 306,
-    "questions": 100,
-    "team_answered_pct": 56
+    "member_msgs": 723,
+    "team_msgs": 327,
+    "questions": 44,
+    "team_answered_pct": 75
    },
    {
     "hour": 1,
-    "member_msgs": 809,
-    "team_msgs": 391,
-    "questions": 71,
-    "team_answered_pct": 45
+    "member_msgs": 727,
+    "team_msgs": 375,
+    "questions": 32,
+    "team_answered_pct": 81
    },
    {
     "hour": 2,
-    "member_msgs": 482,
-    "team_msgs": 262,
-    "questions": 62,
-    "team_answered_pct": 66
+    "member_msgs": 458,
+    "team_msgs": 257,
+    "questions": 29,
+    "team_answered_pct": 76
    },
    {
     "hour": 3,
-    "member_msgs": 553,
-    "team_msgs": 313,
-    "questions": 61,
-    "team_answered_pct": 49
+    "member_msgs": 381,
+    "team_msgs": 246,
+    "questions": 28,
+    "team_answered_pct": 79
    },
    {
     "hour": 4,
-    "member_msgs": 197,
-    "team_msgs": 134,
-    "questions": 31,
-    "team_answered_pct": 68
+    "member_msgs": 157,
+    "team_msgs": 115,
+    "questions": 15,
+    "team_answered_pct": 93
    },
    {
     "hour": 5,
-    "member_msgs": 207,
-    "team_msgs": 77,
-    "questions": 42,
-    "team_answered_pct": 50
+    "member_msgs": 176,
+    "team_msgs": 90,
+    "questions": 17,
+    "team_answered_pct": 59
    },
    {
     "hour": 6,
-    "member_msgs": 221,
-    "team_msgs": 68,
-    "questions": 26,
-    "team_answered_pct": 35
+    "member_msgs": 165,
+    "team_msgs": 62,
+    "questions": 10,
+    "team_answered_pct": 80
    },
    {
     "hour": 7,
-    "member_msgs": 199,
-    "team_msgs": 69,
-    "questions": 25,
-    "team_answered_pct": 52
+    "member_msgs": 157,
+    "team_msgs": 70,
+    "questions": 12,
+    "team_answered_pct": 58
    },
    {
     "hour": 8,
-    "member_msgs": 135,
-    "team_msgs": 35,
-    "questions": 19,
-    "team_answered_pct": 26
+    "member_msgs": 146,
+    "team_msgs": 50,
+    "questions": 9,
+    "team_answered_pct": 67
    },
    {
     "hour": 9,
-    "member_msgs": 152,
-    "team_msgs": 44,
-    "questions": 26,
-    "team_answered_pct": 38
+    "member_msgs": 140,
+    "team_msgs": 25,
+    "questions": 14,
+    "team_answered_pct": 36
    },
    {
     "hour": 10,
-    "member_msgs": 173,
-    "team_msgs": 44,
-    "questions": 18,
-    "team_answered_pct": 11
+    "member_msgs": 168,
+    "team_msgs": 35,
+    "questions": 11,
+    "team_answered_pct": 27
    },
    {
     "hour": 11,
-    "member_msgs": 104,
-    "team_msgs": 8,
-    "questions": 19,
-    "team_answered_pct": 16
+    "member_msgs": 121,
+    "team_msgs": 16,
+    "questions": 12,
+    "team_answered_pct": 33
    },
    {
     "hour": 12,
-    "member_msgs": 112,
-    "team_msgs": 13,
-    "questions": 14,
-    "team_answered_pct": 43
+    "member_msgs": 143,
+    "team_msgs": 26,
+    "questions": 12,
+    "team_answered_pct": 42
    },
    {
     "hour": 13,
-    "member_msgs": 137,
-    "team_msgs": 12,
-    "questions": 23,
-    "team_answered_pct": 17
+    "member_msgs": 118,
+    "team_msgs": 2,
+    "questions": 6,
+    "team_answered_pct": 33
    },
    {
     "hour": 14,
-    "member_msgs": 245,
-    "team_msgs": 4,
-    "questions": 26,
-    "team_answered_pct": 19
+    "member_msgs": 179,
+    "team_msgs": 1,
+    "questions": 13,
+    "team_answered_pct": 23
    },
    {
     "hour": 15,
-    "member_msgs": 207,
-    "team_msgs": 0,
-    "questions": 24,
-    "team_answered_pct": 4
+    "member_msgs": 178,
+    "team_msgs": 1,
+    "questions": 13,
+    "team_answered_pct": 15
    },
    {
     "hour": 16,
-    "member_msgs": 223,
+    "member_msgs": 158,
     "team_msgs": 2,
-    "questions": 42,
-    "team_answered_pct": 21
-   },
-   {
-    "hour": 17,
-    "member_msgs": 181,
-    "team_msgs": 21,
-    "questions": 30,
-    "team_answered_pct": 30
-   },
-   {
-    "hour": 18,
-    "member_msgs": 330,
-    "team_msgs": 68,
-    "questions": 48,
-    "team_answered_pct": 44
-   },
-   {
-    "hour": 19,
-    "member_msgs": 778,
-    "team_msgs": 158,
-    "questions": 70,
-    "team_answered_pct": 51
-   },
-   {
-    "hour": 20,
-    "member_msgs": 401,
-    "team_msgs": 116,
-    "questions": 55,
-    "team_answered_pct": 44
-   },
-   {
-    "hour": 21,
-    "member_msgs": 688,
-    "team_msgs": 151,
-    "questions": 60,
-    "team_answered_pct": 45
-   },
-   {
-    "hour": 22,
-    "member_msgs": 480,
-    "team_msgs": 160,
-    "questions": 52,
+    "questions": 23,
     "team_answered_pct": 35
    },
    {
+    "hour": 17,
+    "member_msgs": 156,
+    "team_msgs": 21,
+    "questions": 23,
+    "team_answered_pct": 35
+   },
+   {
+    "hour": 18,
+    "member_msgs": 301,
+    "team_msgs": 75,
+    "questions": 25,
+    "team_answered_pct": 60
+   },
+   {
+    "hour": 19,
+    "member_msgs": 751,
+    "team_msgs": 150,
+    "questions": 30,
+    "team_answered_pct": 60
+   },
+   {
+    "hour": 20,
+    "member_msgs": 424,
+    "team_msgs": 121,
+    "questions": 34,
+    "team_answered_pct": 62
+   },
+   {
+    "hour": 21,
+    "member_msgs": 639,
+    "team_msgs": 158,
+    "questions": 29,
+    "team_answered_pct": 62
+   },
+   {
+    "hour": 22,
+    "member_msgs": 498,
+    "team_msgs": 162,
+    "questions": 29,
+    "team_answered_pct": 69
+   },
+   {
     "hour": 23,
-    "member_msgs": 517,
-    "team_msgs": 212,
-    "questions": 43,
-    "team_answered_pct": 56
+    "member_msgs": 348,
+    "team_msgs": 131,
+    "questions": 23,
+    "team_answered_pct": 87
    }
   ],
   "coverage_week": [
    {
     "dow": 0,
     "hour": 0,
-    "member_msgs": 40,
-    "team_msgs": 1,
-    "questions": 7,
-    "no_team_reply": 3
+    "member_msgs": 32,
+    "team_msgs": 8,
+    "questions": 2,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 1,
-    "member_msgs": 43,
-    "team_msgs": 16,
-    "questions": 10,
-    "no_team_reply": 5
+    "member_msgs": 25,
+    "team_msgs": 10,
+    "questions": 2,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 2,
-    "member_msgs": 14,
+    "member_msgs": 22,
     "team_msgs": 4,
-    "questions": 2,
-    "no_team_reply": 1
+    "questions": 1,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 3,
-    "member_msgs": 22,
-    "team_msgs": 4,
-    "questions": 2,
-    "no_team_reply": 2
+    "member_msgs": 31,
+    "team_msgs": 7,
+    "questions": 3,
+    "no_team_reply": 1
    },
    {
     "dow": 0,
     "hour": 4,
-    "member_msgs": 12,
-    "team_msgs": 20,
+    "member_msgs": 10,
+    "team_msgs": 8,
     "questions": 2,
     "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 5,
-    "member_msgs": 12,
+    "member_msgs": 13,
     "team_msgs": 2,
-    "questions": 2,
-    "no_team_reply": 2
+    "questions": 1,
+    "no_team_reply": 1
    },
    {
     "dow": 0,
     "hour": 6,
-    "member_msgs": 28,
-    "team_msgs": 2,
-    "questions": 2,
-    "no_team_reply": 2
+    "member_msgs": 12,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 7,
-    "member_msgs": 13,
-    "team_msgs": 1,
-    "questions": 2,
-    "no_team_reply": 2
+    "member_msgs": 1,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 8,
-    "member_msgs": 16,
-    "team_msgs": 5,
+    "member_msgs": 7,
+    "team_msgs": 4,
     "questions": 1,
     "no_team_reply": 1
    },
@@ -924,1007 +841,1007 @@
    {
     "dow": 0,
     "hour": 10,
-    "member_msgs": 19,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 0,
-    "hour": 11,
-    "member_msgs": 16,
-    "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 0,
-    "hour": 12,
-    "member_msgs": 4,
-    "team_msgs": 0,
-    "questions": 0,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 0,
-    "hour": 13,
-    "member_msgs": 17,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 0,
-    "hour": 14,
-    "member_msgs": 23,
-    "team_msgs": 2,
-    "questions": 5,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 0,
-    "hour": 15,
-    "member_msgs": 27,
-    "team_msgs": 0,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 0,
-    "hour": 16,
     "member_msgs": 20,
     "team_msgs": 0,
-    "questions": 8,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 0,
-    "hour": 17,
-    "member_msgs": 13,
-    "team_msgs": 0,
     "questions": 1,
     "no_team_reply": 1
    },
    {
     "dow": 0,
-    "hour": 18,
-    "member_msgs": 56,
-    "team_msgs": 9,
-    "questions": 7,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 0,
-    "hour": 19,
-    "member_msgs": 29,
-    "team_msgs": 17,
-    "questions": 8,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 0,
-    "hour": 20,
-    "member_msgs": 49,
-    "team_msgs": 3,
-    "questions": 4,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 0,
-    "hour": 21,
-    "member_msgs": 133,
-    "team_msgs": 31,
-    "questions": 13,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 0,
-    "hour": 22,
-    "member_msgs": 71,
-    "team_msgs": 25,
-    "questions": 14,
-    "no_team_reply": 10
-   },
-   {
-    "dow": 0,
-    "hour": 23,
-    "member_msgs": 37,
-    "team_msgs": 23,
-    "questions": 7,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 1,
-    "hour": 0,
-    "member_msgs": 73,
-    "team_msgs": 46,
-    "questions": 18,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 1,
-    "member_msgs": 122,
-    "team_msgs": 60,
-    "questions": 16,
-    "no_team_reply": 8
-   },
-   {
-    "dow": 1,
-    "hour": 2,
-    "member_msgs": 62,
-    "team_msgs": 45,
-    "questions": 12,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 3,
-    "member_msgs": 51,
-    "team_msgs": 28,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 1,
-    "hour": 4,
-    "member_msgs": 23,
-    "team_msgs": 9,
-    "questions": 0,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 1,
-    "hour": 5,
-    "member_msgs": 17,
-    "team_msgs": 14,
-    "questions": 5,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 1,
-    "hour": 6,
-    "member_msgs": 22,
-    "team_msgs": 6,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 1,
-    "hour": 7,
-    "member_msgs": 30,
-    "team_msgs": 11,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 1,
-    "hour": 8,
-    "member_msgs": 11,
-    "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 1,
-    "hour": 9,
-    "member_msgs": 23,
-    "team_msgs": 5,
-    "questions": 5,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 10,
-    "member_msgs": 22,
-    "team_msgs": 7,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 1,
     "hour": 11,
-    "member_msgs": 12,
-    "team_msgs": 1,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 1,
-    "hour": 12,
-    "member_msgs": 19,
-    "team_msgs": 1,
-    "questions": 3,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 1,
-    "hour": 13,
-    "member_msgs": 7,
-    "team_msgs": 0,
-    "questions": 0,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 1,
-    "hour": 14,
-    "member_msgs": 62,
-    "team_msgs": 1,
-    "questions": 6,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 1,
-    "hour": 15,
-    "member_msgs": 40,
-    "team_msgs": 0,
-    "questions": 7,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 1,
-    "hour": 16,
-    "member_msgs": 24,
-    "team_msgs": 2,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 1,
-    "hour": 17,
-    "member_msgs": 27,
-    "team_msgs": 6,
-    "questions": 5,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 18,
-    "member_msgs": 60,
-    "team_msgs": 1,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 1,
-    "hour": 19,
-    "member_msgs": 173,
-    "team_msgs": 55,
-    "questions": 12,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 1,
-    "hour": 20,
-    "member_msgs": 52,
-    "team_msgs": 13,
-    "questions": 11,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 21,
-    "member_msgs": 185,
-    "team_msgs": 31,
-    "questions": 15,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 1,
-    "hour": 22,
-    "member_msgs": 77,
-    "team_msgs": 11,
-    "questions": 7,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 1,
-    "hour": 23,
-    "member_msgs": 36,
-    "team_msgs": 20,
-    "questions": 3,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 2,
-    "hour": 0,
-    "member_msgs": 142,
-    "team_msgs": 22,
-    "questions": 15,
-    "no_team_reply": 11
-   },
-   {
-    "dow": 2,
-    "hour": 1,
-    "member_msgs": 92,
-    "team_msgs": 58,
-    "questions": 9,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 2,
-    "hour": 2,
-    "member_msgs": 109,
-    "team_msgs": 63,
-    "questions": 12,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 2,
-    "hour": 3,
-    "member_msgs": 52,
-    "team_msgs": 43,
-    "questions": 12,
-    "no_team_reply": 8
-   },
-   {
-    "dow": 2,
-    "hour": 4,
-    "member_msgs": 39,
-    "team_msgs": 25,
-    "questions": 11,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 2,
-    "hour": 5,
-    "member_msgs": 37,
-    "team_msgs": 20,
-    "questions": 9,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 2,
-    "hour": 6,
-    "member_msgs": 63,
-    "team_msgs": 27,
-    "questions": 8,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 2,
-    "hour": 7,
-    "member_msgs": 20,
-    "team_msgs": 3,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 2,
-    "hour": 8,
-    "member_msgs": 41,
-    "team_msgs": 10,
-    "questions": 6,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 2,
-    "hour": 9,
-    "member_msgs": 25,
-    "team_msgs": 5,
-    "questions": 4,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 2,
-    "hour": 10,
-    "member_msgs": 50,
-    "team_msgs": 8,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 2,
-    "hour": 11,
-    "member_msgs": 19,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 2,
-    "hour": 12,
-    "member_msgs": 18,
-    "team_msgs": 0,
-    "questions": 0,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 2,
-    "hour": 13,
-    "member_msgs": 19,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 2,
-    "hour": 14,
-    "member_msgs": 45,
-    "team_msgs": 0,
-    "questions": 6,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 2,
-    "hour": 15,
-    "member_msgs": 26,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 2,
-    "hour": 16,
-    "member_msgs": 44,
-    "team_msgs": 0,
-    "questions": 5,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 2,
-    "hour": 17,
-    "member_msgs": 37,
-    "team_msgs": 12,
-    "questions": 11,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 2,
-    "hour": 18,
-    "member_msgs": 40,
-    "team_msgs": 6,
-    "questions": 9,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 2,
-    "hour": 19,
-    "member_msgs": 69,
-    "team_msgs": 11,
-    "questions": 9,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 2,
-    "hour": 20,
-    "member_msgs": 77,
-    "team_msgs": 29,
-    "questions": 12,
-    "no_team_reply": 8
-   },
-   {
-    "dow": 2,
-    "hour": 21,
-    "member_msgs": 118,
-    "team_msgs": 5,
-    "questions": 13,
-    "no_team_reply": 11
-   },
-   {
-    "dow": 2,
-    "hour": 22,
-    "member_msgs": 80,
-    "team_msgs": 15,
-    "questions": 10,
-    "no_team_reply": 10
-   },
-   {
-    "dow": 2,
-    "hour": 23,
-    "member_msgs": 76,
-    "team_msgs": 26,
-    "questions": 11,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 3,
-    "hour": 0,
-    "member_msgs": 185,
-    "team_msgs": 80,
-    "questions": 25,
-    "no_team_reply": 9
-   },
-   {
-    "dow": 3,
-    "hour": 1,
-    "member_msgs": 346,
-    "team_msgs": 120,
-    "questions": 11,
-    "no_team_reply": 6
-   },
-   {
-    "dow": 3,
-    "hour": 2,
-    "member_msgs": 81,
-    "team_msgs": 45,
-    "questions": 9,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 3,
-    "member_msgs": 72,
-    "team_msgs": 38,
-    "questions": 8,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 3,
-    "hour": 4,
-    "member_msgs": 22,
-    "team_msgs": 14,
-    "questions": 0,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 3,
-    "hour": 5,
-    "member_msgs": 53,
-    "team_msgs": 25,
-    "questions": 11,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 3,
-    "hour": 6,
-    "member_msgs": 21,
-    "team_msgs": 10,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 7,
-    "member_msgs": 72,
-    "team_msgs": 31,
-    "questions": 12,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 8,
-    "member_msgs": 18,
-    "team_msgs": 4,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 3,
-    "hour": 9,
-    "member_msgs": 37,
-    "team_msgs": 6,
-    "questions": 7,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 3,
-    "hour": 10,
-    "member_msgs": 16,
-    "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 3,
-    "hour": 11,
-    "member_msgs": 23,
-    "team_msgs": 2,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 12,
-    "member_msgs": 17,
-    "team_msgs": 8,
-    "questions": 4,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 3,
-    "hour": 13,
-    "member_msgs": 37,
-    "team_msgs": 2,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 14,
-    "member_msgs": 32,
-    "team_msgs": 0,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 15,
-    "member_msgs": 15,
-    "team_msgs": 0,
-    "questions": 4,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 3,
-    "hour": 16,
-    "member_msgs": 13,
-    "team_msgs": 0,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 3,
-    "hour": 17,
-    "member_msgs": 25,
-    "team_msgs": 1,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 3,
-    "hour": 18,
-    "member_msgs": 54,
-    "team_msgs": 4,
-    "questions": 10,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 3,
-    "hour": 19,
-    "member_msgs": 359,
-    "team_msgs": 31,
-    "questions": 5,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 20,
-    "member_msgs": 57,
-    "team_msgs": 29,
-    "questions": 8,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 3,
-    "hour": 21,
-    "member_msgs": 67,
-    "team_msgs": 29,
-    "questions": 8,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 3,
-    "hour": 22,
-    "member_msgs": 34,
-    "team_msgs": 5,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 3,
-    "hour": 23,
-    "member_msgs": 77,
-    "team_msgs": 27,
-    "questions": 9,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 4,
-    "hour": 0,
-    "member_msgs": 136,
-    "team_msgs": 66,
-    "questions": 7,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 1,
-    "member_msgs": 46,
-    "team_msgs": 47,
-    "questions": 5,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 2,
-    "member_msgs": 59,
-    "team_msgs": 18,
-    "questions": 6,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 3,
-    "member_msgs": 70,
-    "team_msgs": 59,
-    "questions": 3,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 4,
-    "member_msgs": 31,
-    "team_msgs": 10,
-    "questions": 2,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 4,
-    "hour": 5,
-    "member_msgs": 47,
-    "team_msgs": 11,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 6,
-    "member_msgs": 48,
-    "team_msgs": 13,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 7,
-    "member_msgs": 44,
-    "team_msgs": 7,
-    "questions": 2,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 8,
-    "member_msgs": 32,
-    "team_msgs": 16,
-    "questions": 5,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 4,
-    "hour": 9,
-    "member_msgs": 42,
-    "team_msgs": 25,
-    "questions": 8,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 4,
-    "hour": 10,
-    "member_msgs": 41,
-    "team_msgs": 28,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 11,
-    "member_msgs": 15,
-    "team_msgs": 5,
-    "questions": 4,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 4,
-    "hour": 12,
-    "member_msgs": 26,
-    "team_msgs": 4,
-    "questions": 4,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 13,
-    "member_msgs": 12,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 14,
-    "member_msgs": 23,
-    "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 15,
-    "member_msgs": 40,
-    "team_msgs": 0,
-    "questions": 7,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 4,
-    "hour": 16,
-    "member_msgs": 17,
-    "team_msgs": 0,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 17,
-    "member_msgs": 19,
-    "team_msgs": 0,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 4,
-    "hour": 18,
-    "member_msgs": 35,
-    "team_msgs": 8,
-    "questions": 4,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 19,
-    "member_msgs": 64,
-    "team_msgs": 19,
-    "questions": 14,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 20,
-    "member_msgs": 76,
-    "team_msgs": 18,
-    "questions": 10,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 4,
-    "hour": 21,
-    "member_msgs": 66,
-    "team_msgs": 19,
-    "questions": 4,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 4,
-    "hour": 22,
-    "member_msgs": 91,
-    "team_msgs": 41,
-    "questions": 7,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 4,
-    "hour": 23,
-    "member_msgs": 81,
-    "team_msgs": 20,
-    "questions": 3,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 5,
-    "hour": 0,
-    "member_msgs": 123,
-    "team_msgs": 68,
-    "questions": 18,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 5,
-    "hour": 1,
-    "member_msgs": 76,
-    "team_msgs": 53,
-    "questions": 7,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 5,
-    "hour": 2,
-    "member_msgs": 124,
-    "team_msgs": 63,
-    "questions": 17,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 5,
-    "hour": 3,
-    "member_msgs": 153,
-    "team_msgs": 105,
-    "questions": 23,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 5,
-    "hour": 4,
-    "member_msgs": 49,
-    "team_msgs": 53,
-    "questions": 13,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 5,
-    "hour": 5,
-    "member_msgs": 23,
-    "team_msgs": 3,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 5,
-    "hour": 6,
-    "member_msgs": 33,
-    "team_msgs": 10,
-    "questions": 5,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 5,
-    "hour": 7,
-    "member_msgs": 16,
-    "team_msgs": 4,
-    "questions": 3,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 5,
-    "hour": 8,
-    "member_msgs": 12,
-    "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 5,
-    "hour": 9,
     "member_msgs": 9,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
    },
    {
-    "dow": 5,
-    "hour": 10,
+    "dow": 0,
+    "hour": 12,
+    "member_msgs": 6,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 13,
+    "member_msgs": 8,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 14,
+    "member_msgs": 28,
+    "team_msgs": 0,
+    "questions": 4,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 0,
+    "hour": 15,
     "member_msgs": 19,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 0,
+    "hour": 16,
+    "member_msgs": 23,
+    "team_msgs": 0,
+    "questions": 6,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 0,
+    "hour": 17,
+    "member_msgs": 13,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 0,
+    "hour": 18,
+    "member_msgs": 83,
+    "team_msgs": 32,
+    "questions": 4,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 19,
+    "member_msgs": 33,
+    "team_msgs": 14,
+    "questions": 6,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 0,
+    "hour": 20,
+    "member_msgs": 35,
     "team_msgs": 1,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 21,
+    "member_msgs": 96,
+    "team_msgs": 38,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 22,
+    "member_msgs": 42,
+    "team_msgs": 8,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 0,
+    "hour": 23,
+    "member_msgs": 26,
+    "team_msgs": 12,
+    "questions": 4,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 1,
+    "hour": 0,
+    "member_msgs": 92,
+    "team_msgs": 63,
+    "questions": 8,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 1,
+    "hour": 1,
+    "member_msgs": 83,
+    "team_msgs": 59,
+    "questions": 11,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 2,
+    "member_msgs": 76,
+    "team_msgs": 62,
+    "questions": 7,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 1,
+    "hour": 3,
+    "member_msgs": 78,
+    "team_msgs": 49,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 4,
+    "member_msgs": 21,
+    "team_msgs": 9,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 1,
+    "hour": 5,
+    "member_msgs": 22,
+    "team_msgs": 17,
+    "questions": 3,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 6,
+    "member_msgs": 21,
+    "team_msgs": 6,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 1,
+    "hour": 7,
+    "member_msgs": 29,
+    "team_msgs": 15,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 8,
+    "member_msgs": 30,
+    "team_msgs": 7,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 1,
+    "hour": 9,
+    "member_msgs": 18,
+    "team_msgs": 2,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 1,
+    "hour": 10,
+    "member_msgs": 44,
+    "team_msgs": 18,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 11,
+    "member_msgs": 14,
+    "team_msgs": 9,
+    "questions": 3,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 1,
+    "hour": 12,
+    "member_msgs": 29,
+    "team_msgs": 13,
+    "questions": 4,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 1,
+    "hour": 13,
+    "member_msgs": 7,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 14,
+    "member_msgs": 39,
+    "team_msgs": 1,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 15,
+    "member_msgs": 26,
+    "team_msgs": 0,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 1,
+    "hour": 16,
+    "member_msgs": 26,
+    "team_msgs": 2,
+    "questions": 3,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 1,
+    "hour": 17,
+    "member_msgs": 30,
+    "team_msgs": 6,
     "questions": 4,
     "no_team_reply": 3
    },
    {
-    "dow": 5,
+    "dow": 1,
+    "hour": 18,
+    "member_msgs": 65,
+    "team_msgs": 1,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 1,
+    "hour": 19,
+    "member_msgs": 177,
+    "team_msgs": 56,
+    "questions": 6,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 1,
+    "hour": 20,
+    "member_msgs": 74,
+    "team_msgs": 18,
+    "questions": 9,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 1,
+    "hour": 21,
+    "member_msgs": 190,
+    "team_msgs": 31,
+    "questions": 7,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 1,
+    "hour": 22,
+    "member_msgs": 112,
+    "team_msgs": 17,
+    "questions": 6,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 1,
+    "hour": 23,
+    "member_msgs": 66,
+    "team_msgs": 30,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 2,
+    "hour": 0,
+    "member_msgs": 160,
+    "team_msgs": 32,
+    "questions": 7,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 1,
+    "member_msgs": 104,
+    "team_msgs": 65,
+    "questions": 5,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 2,
+    "hour": 2,
+    "member_msgs": 133,
+    "team_msgs": 96,
+    "questions": 7,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 2,
+    "hour": 3,
+    "member_msgs": 64,
+    "team_msgs": 53,
+    "questions": 5,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 2,
+    "hour": 4,
+    "member_msgs": 47,
+    "team_msgs": 28,
+    "questions": 5,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 5,
+    "member_msgs": 44,
+    "team_msgs": 22,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 6,
+    "member_msgs": 68,
+    "team_msgs": 32,
+    "questions": 3,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 2,
+    "hour": 7,
+    "member_msgs": 22,
+    "team_msgs": 7,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 8,
+    "member_msgs": 47,
+    "team_msgs": 19,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 9,
+    "member_msgs": 26,
+    "team_msgs": 5,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 2,
+    "hour": 10,
+    "member_msgs": 52,
+    "team_msgs": 8,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
     "hour": 11,
-    "member_msgs": 12,
-    "team_msgs": 0,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 5,
-    "hour": 12,
-    "member_msgs": 14,
-    "team_msgs": 0,
-    "questions": 1,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 5,
-    "hour": 13,
-    "member_msgs": 18,
+    "member_msgs": 23,
     "team_msgs": 0,
     "questions": 3,
     "no_team_reply": 3
    },
    {
-    "dow": 5,
+    "dow": 2,
+    "hour": 12,
+    "member_msgs": 27,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 13,
+    "member_msgs": 18,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
     "hour": 14,
+    "member_msgs": 36,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 15,
+    "member_msgs": 29,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 16,
+    "member_msgs": 43,
+    "team_msgs": 0,
+    "questions": 4,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 2,
+    "hour": 17,
+    "member_msgs": 36,
+    "team_msgs": 12,
+    "questions": 9,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 2,
+    "hour": 18,
+    "member_msgs": 36,
+    "team_msgs": 6,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 2,
+    "hour": 19,
+    "member_msgs": 77,
+    "team_msgs": 11,
+    "questions": 5,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 2,
+    "hour": 20,
+    "member_msgs": 96,
+    "team_msgs": 30,
+    "questions": 7,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 2,
+    "hour": 21,
+    "member_msgs": 156,
+    "team_msgs": 21,
+    "questions": 10,
+    "no_team_reply": 7
+   },
+   {
+    "dow": 2,
+    "hour": 22,
+    "member_msgs": 108,
+    "team_msgs": 41,
+    "questions": 4,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 2,
+    "hour": 23,
+    "member_msgs": 74,
+    "team_msgs": 29,
+    "questions": 6,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 3,
+    "hour": 0,
+    "member_msgs": 187,
+    "team_msgs": 83,
+    "questions": 11,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 3,
+    "hour": 1,
+    "member_msgs": 337,
+    "team_msgs": 109,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 2,
+    "member_msgs": 46,
+    "team_msgs": 17,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 3,
+    "member_msgs": 62,
+    "team_msgs": 26,
+    "questions": 3,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 4,
+    "member_msgs": 16,
+    "team_msgs": 12,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 5,
+    "member_msgs": 50,
+    "team_msgs": 26,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 3,
+    "hour": 6,
+    "member_msgs": 22,
+    "team_msgs": 10,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 7,
+    "member_msgs": 71,
+    "team_msgs": 30,
+    "questions": 6,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 8,
+    "member_msgs": 26,
+    "team_msgs": 4,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 9,
+    "member_msgs": 35,
+    "team_msgs": 10,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 10,
+    "member_msgs": 16,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 11,
+    "member_msgs": 12,
+    "team_msgs": 2,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 12,
+    "member_msgs": 21,
+    "team_msgs": 9,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 13,
+    "member_msgs": 38,
+    "team_msgs": 2,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 14,
+    "member_msgs": 25,
+    "team_msgs": 0,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 3,
+    "hour": 15,
+    "member_msgs": 32,
+    "team_msgs": 1,
+    "questions": 3,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 3,
+    "hour": 16,
+    "member_msgs": 10,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 17,
+    "member_msgs": 16,
+    "team_msgs": 1,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 3,
+    "hour": 18,
+    "member_msgs": 38,
+    "team_msgs": 4,
+    "questions": 6,
+    "no_team_reply": 4
+   },
+   {
+    "dow": 3,
+    "hour": 19,
+    "member_msgs": 353,
+    "team_msgs": 31,
+    "questions": 4,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 3,
+    "hour": 20,
+    "member_msgs": 47,
+    "team_msgs": 28,
+    "questions": 5,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 3,
+    "hour": 21,
+    "member_msgs": 57,
+    "team_msgs": 21,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 22,
+    "member_msgs": 26,
+    "team_msgs": 4,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 3,
+    "hour": 23,
+    "member_msgs": 40,
+    "team_msgs": 8,
+    "questions": 4,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 0,
+    "member_msgs": 125,
+    "team_msgs": 63,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 1,
+    "member_msgs": 45,
+    "team_msgs": 44,
+    "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 4,
+    "hour": 2,
+    "member_msgs": 55,
+    "team_msgs": 18,
+    "questions": 5,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 3,
+    "member_msgs": 36,
+    "team_msgs": 15,
+    "questions": 4,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 4,
+    "member_msgs": 5,
+    "team_msgs": 1,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 5,
+    "member_msgs": 11,
+    "team_msgs": 10,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 6,
+    "member_msgs": 9,
+    "team_msgs": 4,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 7,
+    "member_msgs": 9,
+    "team_msgs": 5,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 8,
+    "member_msgs": 26,
+    "team_msgs": 15,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 9,
+    "member_msgs": 13,
+    "team_msgs": 5,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 10,
+    "member_msgs": 17,
+    "team_msgs": 8,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 11,
+    "member_msgs": 15,
+    "team_msgs": 5,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 12,
+    "member_msgs": 26,
+    "team_msgs": 4,
+    "questions": 3,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 13,
+    "member_msgs": 9,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 14,
+    "member_msgs": 18,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 15,
     "member_msgs": 27,
     "team_msgs": 0,
     "questions": 3,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 4,
+    "hour": 16,
+    "member_msgs": 15,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 17,
+    "member_msgs": 8,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 18,
+    "member_msgs": 19,
+    "team_msgs": 12,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 19,
+    "member_msgs": 26,
+    "team_msgs": 13,
+    "questions": 4,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 20,
+    "member_msgs": 80,
+    "team_msgs": 18,
+    "questions": 6,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 21,
+    "member_msgs": 39,
+    "team_msgs": 11,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 4,
+    "hour": 22,
+    "member_msgs": 120,
+    "team_msgs": 42,
+    "questions": 10,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 4,
+    "hour": 23,
+    "member_msgs": 58,
+    "team_msgs": 15,
+    "questions": 1,
     "no_team_reply": 1
    },
    {
     "dow": 5,
-    "hour": 15,
+    "hour": 0,
+    "member_msgs": 71,
+    "team_msgs": 43,
+    "questions": 6,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 5,
+    "hour": 1,
+    "member_msgs": 49,
+    "team_msgs": 42,
+    "questions": 5,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 2,
+    "member_msgs": 68,
+    "team_msgs": 34,
+    "questions": 5,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 3,
+    "member_msgs": 76,
+    "team_msgs": 50,
+    "questions": 8,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 4,
+    "member_msgs": 52,
+    "team_msgs": 54,
+    "questions": 4,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 5,
+    "member_msgs": 18,
+    "team_msgs": 6,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 6,
     "member_msgs": 25,
+    "team_msgs": 10,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 7,
+    "member_msgs": 21,
+    "team_msgs": 4,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 8,
+    "member_msgs": 5,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 9,
+    "member_msgs": 32,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 10,
+    "member_msgs": 16,
+    "team_msgs": 1,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 5,
+    "hour": 11,
+    "member_msgs": 31,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 12,
+    "member_msgs": 8,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 13,
+    "member_msgs": 13,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 5,
+    "hour": 14,
+    "member_msgs": 9,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 15,
+    "member_msgs": 21,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
@@ -1932,128 +1849,128 @@
    {
     "dow": 5,
     "hour": 16,
-    "member_msgs": 30,
+    "member_msgs": 27,
     "team_msgs": 0,
-    "questions": 9,
-    "no_team_reply": 5
+    "questions": 6,
+    "no_team_reply": 3
    },
    {
     "dow": 5,
     "hour": 17,
-    "member_msgs": 21,
+    "member_msgs": 19,
     "team_msgs": 0,
-    "questions": 6,
+    "questions": 5,
     "no_team_reply": 4
    },
    {
     "dow": 5,
     "hour": 18,
-    "member_msgs": 45,
-    "team_msgs": 27,
-    "questions": 8,
-    "no_team_reply": 4
-   },
-   {
-    "dow": 5,
-    "hour": 19,
-    "member_msgs": 40,
-    "team_msgs": 14,
-    "questions": 8,
-    "no_team_reply": 3
-   },
-   {
-    "dow": 5,
-    "hour": 20,
-    "member_msgs": 47,
-    "team_msgs": 20,
-    "questions": 8,
-    "no_team_reply": 7
-   },
-   {
-    "dow": 5,
-    "hour": 21,
-    "member_msgs": 76,
-    "team_msgs": 33,
-    "questions": 4,
-    "no_team_reply": 1
-   },
-   {
-    "dow": 5,
-    "hour": 22,
-    "member_msgs": 79,
-    "team_msgs": 55,
-    "questions": 7,
+    "member_msgs": 27,
+    "team_msgs": 5,
+    "questions": 2,
     "no_team_reply": 2
    },
    {
     "dow": 5,
+    "hour": 19,
+    "member_msgs": 31,
+    "team_msgs": 14,
+    "questions": 3,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 5,
+    "hour": 20,
+    "member_msgs": 51,
+    "team_msgs": 21,
+    "questions": 5,
+    "no_team_reply": 3
+   },
+   {
+    "dow": 5,
+    "hour": 21,
+    "member_msgs": 70,
+    "team_msgs": 33,
+    "questions": 3,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
+    "hour": 22,
+    "member_msgs": 52,
+    "team_msgs": 44,
+    "questions": 2,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 5,
     "hour": 23,
-    "member_msgs": 68,
-    "team_msgs": 37,
-    "questions": 7,
-    "no_team_reply": 5
+    "member_msgs": 56,
+    "team_msgs": 35,
+    "questions": 5,
+    "no_team_reply": 1
    },
    {
     "dow": 6,
     "hour": 0,
-    "member_msgs": 86,
-    "team_msgs": 23,
-    "questions": 10,
-    "no_team_reply": 6
+    "member_msgs": 56,
+    "team_msgs": 35,
+    "questions": 6,
+    "no_team_reply": 2
    },
    {
     "dow": 6,
     "hour": 1,
     "member_msgs": 84,
-    "team_msgs": 37,
-    "questions": 13,
-    "no_team_reply": 8
+    "team_msgs": 46,
+    "questions": 4,
+    "no_team_reply": 0
    },
    {
     "dow": 6,
     "hour": 2,
-    "member_msgs": 33,
-    "team_msgs": 24,
-    "questions": 4,
-    "no_team_reply": 2
+    "member_msgs": 58,
+    "team_msgs": 26,
+    "questions": 2,
+    "no_team_reply": 0
    },
    {
     "dow": 6,
     "hour": 3,
-    "member_msgs": 133,
-    "team_msgs": 36,
-    "questions": 10,
-    "no_team_reply": 7
+    "member_msgs": 34,
+    "team_msgs": 46,
+    "questions": 3,
+    "no_team_reply": 0
    },
    {
     "dow": 6,
     "hour": 4,
-    "member_msgs": 21,
+    "member_msgs": 6,
     "team_msgs": 3,
-    "questions": 3,
-    "no_team_reply": 1
+    "questions": 1,
+    "no_team_reply": 0
    },
    {
     "dow": 6,
     "hour": 5,
     "member_msgs": 18,
-    "team_msgs": 2,
-    "questions": 9,
-    "no_team_reply": 3
+    "team_msgs": 7,
+    "questions": 4,
+    "no_team_reply": 2
    },
    {
     "dow": 6,
     "hour": 6,
-    "member_msgs": 6,
+    "member_msgs": 8,
     "team_msgs": 0,
-    "questions": 3,
-    "no_team_reply": 3
+    "questions": 1,
+    "no_team_reply": 0
    },
    {
     "dow": 6,
     "hour": 7,
     "member_msgs": 4,
-    "team_msgs": 12,
+    "team_msgs": 9,
     "questions": 0,
     "no_team_reply": 0
    },
@@ -2061,7 +1978,7 @@
     "dow": 6,
     "hour": 8,
     "member_msgs": 5,
-    "team_msgs": 0,
+    "team_msgs": 1,
     "questions": 0,
     "no_team_reply": 0
    },
@@ -2071,20 +1988,20 @@
     "member_msgs": 10,
     "team_msgs": 1,
     "questions": 1,
-    "no_team_reply": 0
-   },
-   {
-    "dow": 6,
-    "hour": 10,
-    "member_msgs": 6,
-    "team_msgs": 0,
-    "questions": 1,
     "no_team_reply": 1
    },
    {
     "dow": 6,
+    "hour": 10,
+    "member_msgs": 3,
+    "team_msgs": 0,
+    "questions": 0,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 6,
     "hour": 11,
-    "member_msgs": 7,
+    "member_msgs": 17,
     "team_msgs": 0,
     "questions": 2,
     "no_team_reply": 2
@@ -2092,79 +2009,79 @@
    {
     "dow": 6,
     "hour": 12,
+    "member_msgs": 26,
+    "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 6,
+    "hour": 13,
+    "member_msgs": 25,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 0
+   },
+   {
+    "dow": 6,
+    "hour": 14,
+    "member_msgs": 24,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 6,
+    "hour": 15,
+    "member_msgs": 24,
+    "team_msgs": 0,
+    "questions": 1,
+    "no_team_reply": 1
+   },
+   {
+    "dow": 6,
+    "hour": 16,
     "member_msgs": 14,
     "team_msgs": 0,
+    "questions": 2,
+    "no_team_reply": 2
+   },
+   {
+    "dow": 6,
+    "hour": 17,
+    "member_msgs": 34,
+    "team_msgs": 2,
     "questions": 2,
     "no_team_reply": 1
    },
    {
     "dow": 6,
-    "hour": 13,
-    "member_msgs": 27,
-    "team_msgs": 10,
-    "questions": 7,
-    "no_team_reply": 5
-   },
-   {
-    "dow": 6,
-    "hour": 14,
+    "hour": 18,
     "member_msgs": 33,
-    "team_msgs": 1,
-    "questions": 0,
+    "team_msgs": 15,
+    "questions": 5,
     "no_team_reply": 0
    },
    {
     "dow": 6,
-    "hour": 15,
-    "member_msgs": 34,
-    "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 6,
-    "hour": 16,
-    "member_msgs": 75,
-    "team_msgs": 0,
-    "questions": 12,
-    "no_team_reply": 11
-   },
-   {
-    "dow": 6,
-    "hour": 17,
-    "member_msgs": 39,
-    "team_msgs": 2,
-    "questions": 4,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 6,
-    "hour": 18,
-    "member_msgs": 40,
-    "team_msgs": 13,
-    "questions": 7,
-    "no_team_reply": 2
-   },
-   {
-    "dow": 6,
     "hour": 19,
-    "member_msgs": 44,
+    "member_msgs": 54,
     "team_msgs": 11,
-    "questions": 14,
-    "no_team_reply": 7
+    "questions": 2,
+    "no_team_reply": 1
    },
    {
     "dow": 6,
     "hour": 20,
-    "member_msgs": 43,
-    "team_msgs": 4,
-    "questions": 2,
-    "no_team_reply": 2
+    "member_msgs": 41,
+    "team_msgs": 5,
+    "questions": 1,
+    "no_team_reply": 1
    },
    {
     "dow": 6,
     "hour": 21,
-    "member_msgs": 43,
+    "member_msgs": 31,
     "team_msgs": 3,
     "questions": 3,
     "no_team_reply": 2
@@ -2172,55 +2089,46 @@
    {
     "dow": 6,
     "hour": 22,
-    "member_msgs": 48,
-    "team_msgs": 8,
-    "questions": 5,
-    "no_team_reply": 3
+    "member_msgs": 38,
+    "team_msgs": 6,
+    "questions": 4,
+    "no_team_reply": 2
    },
    {
     "dow": 6,
     "hour": 23,
-    "member_msgs": 142,
-    "team_msgs": 59,
-    "questions": 3,
-    "no_team_reply": 1
+    "member_msgs": 28,
+    "team_msgs": 2,
+    "questions": 1,
+    "no_team_reply": 0
    }
   ],
   "safety": {
-   "flags_7d": 0,
+   "flags_7d": 1,
    "weekly": [
+    1,
     0,
     2,
-    4,
-    11
+    2
    ],
-   "by_reason_7d": {},
-   "list": [],
-   "reports_7d": 3,
-   "reports_no_team_reply": 2,
-   "reports_list": [
+   "by_reason_7d": {
+    "Off-platform contact": 1
+   },
+   "list": [
     {
-     "q": "Asks mods to ban a user",
-     "channel": "filipino-chat",
-     "asked": "2026-11-04T08:16+08:00",
-     "status": "no reply",
-     "link": "https://discord.com/channels/1327435543151378514/1554988362253996254/1567331613132591297"
-    },
-    {
-     "q": "Is fake engagement acceptable?",
-     "channel": "general-chat",
-     "asked": "2026-11-04T07:31+08:00",
-     "status": "team replied",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1567320263362871409"
-    },
-    {
-     "q": "Reports an unspecified problem and wants help",
-     "channel": "general-chat",
-     "asked": "2026-11-01T13:27+08:00",
-     "status": "no reply",
-     "link": "https://discord.com/channels/1327435543151378514/1529522230453604523/1566322813579825153"
+     "reasons": [
+      "Off-platform contact"
+     ],
+     "channel": "need-help・🙋",
+     "author": "SAGE",
+     "when": "2026-11-07T01:10+08:00",
+     "excerpt": "Yes I uploaded them to myself on WhatsApp to upload them from PC instead of phone as they …",
+     "link": "https://discord.com/channels/1327435543151378514/1567518093884792852/1568311696899047587"
     }
-   ]
+   ],
+   "reports_7d": 0,
+   "reports_no_team_reply": 0,
+   "reports_list": []
   }
  }
 }
