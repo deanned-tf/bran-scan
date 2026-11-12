@@ -78,20 +78,23 @@ def candidates(s):
     by, est = _unanswered_by_type(sup)
     about = "About " if est else ""
 
-    # 2. Account / ticket follow-ups left without a reply
+    # 2. Members chasing tickets/DMs in public chat ("please check my ticket"), plus account questions left unanswered
+    chases, chasers = sup.get("chases_7d") or 0, sup.get("chasing_members_7d") or 0
     acc = by.get("account") or 0
-    if acc >= 5:
+    if chases >= 5 or acc >= 5:
+        why = (f"{chasers} members posted {chases} \"check my ticket / DM\" nudges in public chat this week"
+               if chases else "")
+        if acc:
+            why += (" and " if why else "") + f"{about.lower()}{acc} account questions got no reply from anyone"
         out.append({
             "id": "ticket-followups",
             "title": "Close the loop on support tickets",
             "action": "Have a mod sweep #general-chat twice a day for \"check my ticket / DM\" messages and reply with the ticket's status, "
                       "and pin one message saying where tickets go and how long they take.",
-            "why": f"{about}{acc} questions this week were members chasing a ticket or account issue and got no reply from anyone. "
-                   "These are members with a real problem waiting on the team.",
-            "expected": f"{about}{acc} fewer unanswered questions a week, and the team-answer rate up by about "
-                        f"{round(100 * acc / weekly_q) if weekly_q else 0} points.",
-            "watch": "No reply from anyone, 7 days: the \"Account\" items in the list shrink.",
-            "score": acc,
+            "why": why[0].upper() + why[1:] + ". These are members with a real problem waiting on the team.",
+            "expected": "Fewer public ticket chases, and members with account problems hear back the same day.",
+            "watch": "Ticket chases (7 days) and the \"Account\" items in the no-reply list both shrink.",
+            "score": max(chasers, acc),
         })
 
     # 3. Repeat FAQs left without a reply

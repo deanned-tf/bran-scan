@@ -268,7 +268,8 @@ ts.appendChild(document.createTextNode(' vs the week before · ' + fmt(w0.questi
 $('h-time').innerHTML = (w0.median_team_reply_min == null ? '–' : w0.median_team_reply_min) + '<small>min</small>';
 $('h-time-sub').textContent = 'Median, when the team replied · ' + (w0.within_1h_pct == null ? '–' : w0.within_1h_pct) + '% of all questions got a team reply within an hour';
 $('h-unans').textContent = fmt(S.unanswered_7d);
-$('h-unans-sub').textContent = (w0.unanswered_pct == null ? '–' : w0.unanswered_pct) + '% of questions · ' + fmt(S.waiting_under_12h) + ' newer ones still waiting';
+$('h-unans-sub').textContent = (w0.unanswered_pct == null ? '–' : w0.unanswered_pct) + '% of true questions · ' + fmt(S.waiting_under_12h) + ' newer ones still waiting' +
+(S.chases_7d != null ? ' · plus ' + fmt(S.chases_7d) + ' "check my ticket" nudges from ' + fmt(S.chasing_members_7d) + ' members (not counted as questions)' : '');
 
 var F = H.safety || { list: [], reports_list: [] };
 $('h-rep').textContent = fmt(F.reports_7d);
