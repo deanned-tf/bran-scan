@@ -6,15 +6,19 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "count (free, no AI), backfill (label everything, half price), resume (collect an existing batch)"
+        description: "count (free, no AI), relabel (re-label recent days, about $0.50 per 1,000 messages), backfill (label everything, half price), resume (collect an existing batch)"
         required: true
         default: count
         type: choice
-        options: [count, backfill, resume, roles, answers, stats]
+        options: [count, backfill, resume, roles, answers, stats, relabel]
       batch_id:
         description: "For resume: the existing batch id"
         required: false
         default: ""
+      days:
+        description: "For relabel: how many recent days to re-label with the current prompt"
+        required: false
+        default: "30"
 
 permissions:
   contents: write
@@ -37,6 +41,7 @@ jobs:
       COMMUNITY_NAME: ClipMarket
       COMMUNITY_DESC: "ClipMarket is a platform where clippers post short clips of TV and movie pilots for paid campaigns; the ClipMarket team and reviewers run it"
       BATCH_ID: ${{ inputs.batch_id }}
+      RELABEL_DAYS: ${{ inputs.days }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

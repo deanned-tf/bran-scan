@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "sample (last 14 days), backfill (whole history, half price), resume (collect an existing batch), fast (whole history at full speed), nightly"
+        description: "sample (last 14 days), backfill (whole history, half price), resume (collect an existing batch), fast (whole history at full speed), nightly, relabel (re-label the last 30 days with the current prompt)"
         required: true
         default: sample
         type: choice
-        options: [sample, backfill, resume, fast, nightly]
+        options: [sample, backfill, resume, fast, nightly, relabel]
       batch_id:
         description: "For resume/fast: the existing batch id"
         required: false

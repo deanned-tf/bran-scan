@@ -166,6 +166,13 @@ Bullet style:
 - No emojis anywhere else: not in headings, not mid-sentence, not at the end.
 - No arrows or symbols like ↗ or →; write plain sentences.
 
+Unanswered questions: only call something unanswered or "no reply" if it is a true question \
+about the product, campaigns, payouts, accounts, rules or the community, and nobody (team or \
+member) gave a real answer or next step anywhere later in the transcript, even without a reply link. \
+Greetings, small talk, rhetorical or sarcastic questions, venting, banter and "anyone else?" \
+chatter are not questions. Repeated pings or "check my ticket" nudges from one person are one \
+item: describe them as chasing a ticket, not as new questions.
+
 Hard limits (the whole digest must stay under 15 lines):
 - At most 10 bullets in total across all sections, most urgent first. Fewer is better.
 - Each bullet is a single line of no more than about 25 words. No sub-bullets.

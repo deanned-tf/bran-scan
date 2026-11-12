@@ -65,6 +65,27 @@ def _excerpt(text, n=90):
     return t[:n] + ("…" if len(t) > n else "")
 
 
+REPEAT_HOURS = 6   # the same member asking the same kind of thing again within this window counts once
+
+
+def merge_repeats(info):
+    """One member re-asking or re-pinging (same question type, within REPEAT_HOURS) is one
+    question, not five. The group keeps the first ask and counts as answered if any ask was."""
+    out, last = [], {}
+    for q, d, any_, asked in sorted(info, key=lambda x: x[3]):
+        key = (q["au"], q.get("q"))
+        g = last.get(key)
+        if g is not None and asked - out[g][3] <= timedelta(hours=REPEAT_HOURS):
+            gq, gd, gany, gasked = out[g]
+            times = [t for t in ((gasked + gd) if gd is not None else None,
+                                 (asked + d) if d is not None else None) if t is not None]
+            out[g] = (gq, (min(times) - gasked) if times else None, gany or any_, gasked)
+            continue
+        last[key] = len(out)
+        out.append((q, d, any_, asked))
+    return out
+
+
 def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
     link = lambda cid, mid: f"https://discord.com/channels/{guild_id}/{cid}/{mid}"
     joined = {m["user"]["id"]: _ts(m["joined_at"]) for m in members if m.get("joined_at")}
@@ -118,7 +139,7 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
         first = min(team_times) if team_times else None
         return (first - asked if first and first >= asked else None), anyone, asked
 
-    info = [(q, *answers(q)) for q in questions]
+    info = merge_repeats([(q, *answers(q)) for q in questions])
     ready = [(q, d, any_, asked) for q, d, any_, asked in info if asked <= now - timedelta(hours=PENDING_HOURS)]
 
     def window(lo_days, hi_days):
@@ -143,6 +164,10 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
     unanswered_list = [{"q": x[0].get("qt"), "type": x[0].get("q"), "channel": x[0]["ch"].split(" > ")[0],
                         "asked": x[3].astimezone(MANILA).isoformat(timespec="minutes"),
                         "link": link(x[0]["cid"], x[0]["id"])} for x in unanswered[:30]]
+    # Nudges about a ticket or DM ("please check my ticket"): not questions, but a sign support is slow
+    chases = [r for r in labels.values()
+              if r.get("chase") and r["kind"] == "member" and r["au"] not in roles and r.get("src") != "ticket"
+              and _ts(r["ts"] + "+00:00") >= week_ago]
     waiting = sum(1 for q, d, any_, asked in info if asked > now - timedelta(hours=PENDING_HOURS) and not any_)
 
     # Coverage by hour of day (Manila), last 30 days
@@ -237,7 +262,8 @@ def compute(per_channel, roles, kind_of, members, guild_id, now, data_dir):
     return {
         "support": {"weeks": weeks, "unanswered_7d": len(unanswered), "unanswered_list": unanswered_list,
                     "unanswered_by_type_7d": dict(Counter(x[0].get("q") for x in unanswered)),
-                    "waiting_under_12h": waiting, "labels_through": max((r["ts"] for r in labels.values()), default=None)},
+                    "waiting_under_12h": waiting,
+                    "chases_7d": len(chases), "chasing_members_7d": len({r["au"] for r in chases}), "labels_through": max((r["ts"] for r in labels.values()), default=None)},
         "coverage": hours,
         "coverage_week": week_grid,
         "safety": {"flags_7d": sum(1 for x, _ in items if x["ts"] >= week_ago), "weekly": weekly_flags,

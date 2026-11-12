@@ -4,6 +4,8 @@ Community-dashboard labeling job.
   python -m community.run sample    # themes + label the last 14 days (direct API, cents)
   python -m community.run backfill  # label the whole history (Batch API, half price)
   python -m community.run nightly   # label only what's new since the last run
+  python -m community.run relabel   # re-label the last RELABEL_DAYS (default 30) with the
+                                    # current prompt, overwriting those labels (direct API)
   python -m community.run tickets   # one-time: label the last TICKET_DAYS (default 90) of
                                     # private ticket threads (Mava), once Bran can see them
 
@@ -138,6 +140,10 @@ def main(mode):
         per_channel = fetch(dc, after_ids=state["last_id"],
                             since_ms=(time.time() - days * 86400) * 1000, only_private=True)
         print(f"Private ticket threads visible: {len(dc.private_ids)}", flush=True)
+    elif mode in ("relabel", "sample"):
+        days = int(os.environ.get("RELABEL_DAYS" if mode == "relabel" else "SAMPLE_DAYS",
+                                  "30" if mode == "relabel" else "14"))
+        per_channel = fetch(dc, since_ms=(time.time() - days * 86400) * 1000)
     else:
         per_channel = fetch(dc)
     if dc.private_meta:
@@ -160,12 +166,6 @@ def main(mode):
         # Rebuild exactly the work that was submitted: only messages that existed then.
         created = resume_batch.created_at.astimezone(timezone.utc).isoformat()
         per_channel = {cid: (lab, [m for m in ms if m["timestamp"] < created])
-                       for cid, (lab, ms) in per_channel.items()}
-        per_channel = {k: v for k, v in per_channel.items() if v[1]}
-
-    if mode == "sample":
-        cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
-        per_channel = {cid: (lab, [m for m in ms if m["timestamp"] >= cutoff])
                        for cid, (lab, ms) in per_channel.items()}
         per_channel = {k: v for k, v in per_channel.items() if v[1]}
 

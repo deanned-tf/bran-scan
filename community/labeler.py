@@ -14,7 +14,7 @@ MODEL = "claude-sonnet-5-5"
 MANILA = timezone(timedelta(hours=8))
 CHUNK = 60          # messages labelled per request
 BEFORE_CTX = 8      # earlier messages shown for context only
-AFTER_CTX = 15      # later messages shown so answers can be found
+AFTER_CTX = 40      # later messages shown so answers can be found (busy chats answer late)
 
 AREAS = ["payouts", "task_review", "tasks_projects", "account_verification",
          "platform_app", "community_social", "other"]
@@ -77,11 +77,23 @@ Fields (omit any that would be null or false):
 - "n": line number
 - "t": theme id from the list above
 - "a": product area (only if the message is about the product)
-- "q": if the message asks a real question or asks for help: "faq" (general answer exists, e.g. how \
-something works), "account" (needs a look at this member's own account, payout or submission), or \
-"judgment" (dispute, complaint needing a decision, sensitive case)
-- "qt": for questions, a neutral paraphrase in English, max 12 words, no names
-- "ans": for questions, the line number of the first message that actually answers it (any line), else omit
+- "q": ONLY for a true question: the member genuinely wants information or help about __NAME__ \
+(how it works, campaigns, tasks, rules, payouts, their account or submissions) or about the community \
+or the work itself (e.g. clipping or posting tips, server channels, roles, events), and someone on the \
+team or a knowledgeable member could answer it. Types: "faq" (general answer exists, e.g. how something \
+works), "account" (needs a look at this member's own account, payout or submission), or "judgment" \
+(dispute, complaint needing a decision, sensitive case).
+  NOT questions (never set "q"): greetings and small talk ("how are you?", "anyone here?", "gm"), \
+rhetorical or sarcastic questions and venting ("are the mods asleep?", "why is this so hard"), jokes and \
+banter, questions to a friend about something unrelated to __NAME__, polls or "anyone else?" chatter that \
+expects no answer, and questions the same member answers themselves.
+- "chase": true (instead of "q") when the message only nudges about a request made elsewhere and asks \
+nothing new, e.g. "please check my ticket", "sent you a DM", "any update?", pinging staff by name. If \
+it also asks a new, specific question, use "q" instead.
+- "qt": for questions and chases, a neutral paraphrase in English, max 12 words, no names
+- "ans": for questions, the line number of the first message that actually answers it (any line), else \
+omit. A real answer gives the information or a clear next step; "same here", "idk", an emoji or another \
+question is not an answer.
 - "s": sentiment toward __NAME__ or the community: -1, 0 or 1 (omit if 0)
 - "f": product feedback type: "request", "bug", "praise" or "complaint"
 - "ft": for feedback, a neutral paraphrase in English, max 12 words, no names
@@ -117,11 +129,17 @@ def parse(text, chunk):
         n = it.get("n")
         if not isinstance(n, int) or not (lo <= n <= hi):
             continue
-        rec = {k: it[k] for k in ("t", "a", "q", "qt", "s", "f", "ft", "quote") if it.get(k) not in (None, False, "", 0)}
+        rec = {k: it[k] for k in ("t", "a", "q", "chase", "qt", "s", "f", "ft", "quote") if it.get(k) not in (None, False, "", 0)}
         if "t" in rec and str(rec["t"]).isdigit():
             rec["t"] = f"T{rec['t']}"
         if rec.get("q") not in (None, "faq", "account", "judgment"):
             rec.pop("q", None)
+        if rec.get("q"):
+            rec.pop("chase", None)          # a real question wins over a nudge
+        elif rec.get("chase") is not True:
+            rec.pop("chase", None)
+        if not rec.get("q") and not rec.get("chase"):
+            rec.pop("qt", None)
         if rec.get("f") not in (None, "request", "bug", "praise", "complaint"):
             rec.pop("f", None)
         a = it.get("ans")
