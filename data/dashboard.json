@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-12T07:25:42+00:00",
+ "generated_at": "2026-11-13T02:36:33+00:00",
  "data_through": "Nov 10, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41414,
@@ -3275,7 +3275,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3289,7 +3289,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
+   "channel": "🎉・events",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3615,18 +3615,18 @@
  },
  "grouped_at": "2026-11-09T01:42:46+00:00",
  "tldr": {
-  "summary": "Activity fell over the last 30 days: messages dropped 40% to 217, active members 31% to 51, and new members 48% to 11. Payout timing was the biggest topic and kept rising, while new projects and announcements more than doubled. Chit-chat shrank sharply, and review-turnaround and support-contact talk nearly vanished. Some members are asking for more projects, saying the current one gives duplicate work, and objecting to the withdrawal cap on a paused project. Staff answered most of the 58 questions, but the median wait was about 2.7 hours, and account questions (31% of the total) were left unanswered more often than FAQ-type ones. The team should post clear payout timelines and project-pause or withdrawal guidance, and check that account questions get answered.",
+  "summary": "Over the last 30 days the community sent 217 messages (down 40%), with 51 active members (down 31%) and 11 new members (down 48%). Payout timing and delays was the biggest topic and is still rising (79 mentions vs 58), and new projects and announcements more than doubled (58 vs 24). Some members asked for more projects, reported duplicate work, and objected to the withdrawal cap while a project is paused. Chit-chat and review-turnaround talk both dropped sharply, but staff answered 84% of the 58 questions with a median wait of about 2.7 hours, and community members answered only 9%. About two-thirds of questions were FAQ-type, so clearer payout-timing and credits-value answers in pinned posts could cut the load, and the team should also say when new work is coming.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks sit alongside complaints about delays, scarce tasks, and withdrawal limits.",
+  "mood_reason": "Payout confirmations and thanks, alongside complaints about delays and scarce work.",
   "spikes": {
-   "2022-07": "Off-topic chat and greetings surge",
-   "2022-08": "Peak casual chatter, off-topic banter",
-   "2022-09": "Chit-chat still elevated, cooling",
-   "2022-10": "Lingering social chatter, tapering off",
-   "2023-04": "Massive chit-chat and off-topic burst",
-   "2023-06": "Social chat plus earnings questions",
-   "2023-07": "Chit-chat and submission-rules questions",
-   "2025-09": "Likely new-member influx and onboarding"
+   "2022-07": "Casual chat and off-topic surge",
+   "2022-08": "Peak chit-chat and off-topic activity",
+   "2022-09": "Chit-chat and off-topic continued",
+   "2022-10": "Smaller chit-chat and off-topic wave",
+   "2023-04": "Largest chit-chat and off-topic burst",
+   "2023-06": "Chat plus earnings discussion",
+   "2023-07": "Chat and submission-rule questions",
+   "2025-09": "New member onboarding wave"
   }
  }
 }
