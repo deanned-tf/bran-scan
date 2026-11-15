@@ -2986,5 +2986,14 @@
   "archived_at": "2026-11-13T04:32:58.107000+00:00",
   "last_message_id": "1570657701904650291",
   "messages": 8
+ },
+ "1559524346676903976": {
+  "name": "mngysh",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-14T09:19:52.910000+00:00",
+  "last_message_id": "1560219710232993885",
+  "messages": 33
  }
 }
