@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-16T02:00:07+00:00",
+ "generated_at": "2026-11-16T08:02:56+00:00",
  "as_of": "Nov 16, 2026",
- "labels_through": "2026-11-15T01:15:54",
+ "labels_through": "2026-11-16T01:49:20",
  "window_days": 28,
  "compared_to": "2026-11-09",
  "kpis": {
-  "clippers_window": 127,
-  "mentions_window": 826,
-  "concerns_active": 35,
-  "unanswered_7d": 48,
+  "clippers_window": 129,
+  "mentions_window": 834,
+  "concerns_active": 36,
+  "unanswered_7d": 49,
   "product_share": 11
  },
  "sources": {
-  "discord_messages": 25615,
-  "ticket_threads": 333,
+  "discord_messages": 25792,
+  "ticket_threads": 336,
   "tickets_open": 0,
-  "tickets_closed": 333,
-  "ticket_items": 1110,
+  "tickets_closed": 336,
+  "ticket_items": 1111,
   "first_date": "2026-07-22"
  },
  "build_sooner": [
@@ -47,7 +47,7 @@
   {
    "id": "C31",
    "kind": "up",
-   "text": "Instagram restricts or age-gates my clips, hurting views: score up 36 → 55"
+   "text": "Instagram restricts or age-gates my clips, hurting views: score up 36 → 59"
   },
   {
    "id": "C21",
@@ -89,24 +89,24 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 120,
-   "items_prev": 149,
-   "items_7d": 24,
+   "items_window": 119,
+   "items_prev": 150,
+   "items_7d": 23,
    "items_all": 289,
    "reach_window": 34,
    "reach_prev": 27,
-   "reach_7d": 15,
+   "reach_7d": 14,
    "reach_all": 48,
    "tickets_window": 1,
-   "discord_window": 119,
-   "questions_window": 119,
+   "discord_window": 118,
+   "questions_window": 118,
    "answered_window": 92,
-   "unanswered_7d": 6,
-   "oldest_unanswered_h": 163,
+   "unanswered_7d": 5,
+   "oldest_unanswered_h": 144,
    "unanswered_samples": [
-    "Is there a new campaign coming?",
     "Is there a new campaign live?",
-    "When does the v9 campaign launch?"
+    "When does the v9 campaign launch?",
+    "Is campaign v8 back?"
    ],
    "support_load_window": 106,
    "weekly": [
@@ -124,7 +124,7 @@
    "since_fix": 0,
    "first_seen": "2026-08-12",
    "last_seen": "2026-11-14",
-   "trend_ratio": 0.81,
+   "trend_ratio": 0.79,
    "samples": [
     {
      "text": "When will the PBB campaign launch?",
@@ -150,15 +150,15 @@
    "score_parts": {
     "reach": 0.97,
     "severity": 0.6,
-    "persistence": 0.52,
+    "persistence": 0.51,
     "support_load": 0.9
    },
-   "score": 76,
-   "share_window": 14.5,
+   "score": 75,
+   "share_window": 14.3,
    "signals": [
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets",
-    "6 questions waiting on the team this week"
+    "5 questions waiting on the team this week"
    ],
    "rank": 1
   },
@@ -176,11 +176,11 @@
    "new": false,
    "status": "recurring",
    "items_window": 68,
-   "items_prev": 89,
+   "items_prev": 88,
    "items_7d": 1,
    "items_all": 262,
    "reach_window": 29,
-   "reach_prev": 37,
+   "reach_prev": 36,
    "reach_7d": 1,
    "reach_all": 84,
    "tickets_window": 26,
@@ -188,7 +188,7 @@
    "questions_window": 65,
    "answered_window": 45,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 42,
+   "oldest_unanswered_h": 48,
    "unanswered_samples": [
     "Can I request a payout early?"
    ],
@@ -208,7 +208,7 @@
    "since_fix": 0,
    "first_seen": "2026-08-21",
    "last_seen": "2026-11-14",
-   "trend_ratio": 0.77,
+   "trend_ratio": 0.78,
    "samples": [
     {
      "text": "Can I request a payout early?",
@@ -258,26 +258,26 @@
    "fixed_on": null,
    "new": false,
    "status": "unanswered",
-   "items_window": 62,
-   "items_prev": 82,
-   "items_7d": 13,
-   "items_all": 258,
+   "items_window": 65,
+   "items_prev": 81,
+   "items_7d": 16,
+   "items_all": 262,
    "reach_window": 38,
-   "reach_prev": 47,
+   "reach_prev": 46,
    "reach_7d": 10,
-   "reach_all": 132,
+   "reach_all": 133,
    "tickets_window": 0,
-   "discord_window": 62,
-   "questions_window": 61,
-   "answered_window": 21,
+   "discord_window": 65,
+   "questions_window": 64,
+   "answered_window": 24,
    "unanswered_7d": 10,
-   "oldest_unanswered_h": 164,
+   "oldest_unanswered_h": 133,
    "unanswered_samples": [
-    "How can I get views on Instagram?",
     "Can I join the dollarmaxxing campaign?",
-    "Asking how to get started"
+    "Asking how to get started",
+    "Where can I get clips to use?"
    ],
-   "support_load_window": 25,
+   "support_load_window": 28,
    "weekly": [
     20,
     13,
@@ -285,45 +285,45 @@
     15,
     17,
     17,
-    13,
-    0
+    14,
+    3
    ],
-   "weeks_active_6": 5,
+   "weeks_active_6": 6,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-14",
-   "trend_ratio": 0.76,
+   "last_seen": "2026-11-15",
+   "trend_ratio": 0.8,
    "samples": [
     {
+     "text": "Can the account used for the elephant campaign post this campaign's content?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
+     "text": "Where can I find the content to clip?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
+     "text": "Can one page be used for all campaigns or separate accounts?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
      "text": "How do I join the USD campaign?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "How do I start clipping?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "How does clipping on this platform work?",
-     "date": "2026-11-13",
-     "src": "discord"
-    },
-    {
-     "text": "Are the clips for edits the ones in the content folder?",
-     "date": "2026-11-13",
+     "date": "2026-11-15",
      "src": "discord"
     }
    ],
    "score_parts": {
     "reach": 1.0,
     "severity": 0.6,
-    "persistence": 0.5,
-    "support_load": 0.63
+    "persistence": 0.6,
+    "support_load": 0.65
    },
-   "score": 71,
-   "share_window": 7.5,
+   "score": 73,
+   "share_window": 7.8,
    "signals": [
     "Keeps coming back after support answers it",
     "10 questions waiting on the team this week"
@@ -343,26 +343,26 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 86,
-   "items_prev": 183,
-   "items_7d": 27,
-   "items_all": 376,
-   "reach_window": 34,
+   "items_window": 87,
+   "items_prev": 182,
+   "items_7d": 28,
+   "items_all": 377,
+   "reach_window": 35,
    "reach_prev": 44,
-   "reach_7d": 11,
-   "reach_all": 88,
-   "tickets_window": 25,
+   "reach_7d": 12,
+   "reach_all": 89,
+   "tickets_window": 26,
    "discord_window": 61,
-   "questions_window": 83,
-   "answered_window": 68,
+   "questions_window": 84,
+   "answered_window": 69,
    "unanswered_7d": 4,
-   "oldest_unanswered_h": 162,
+   "oldest_unanswered_h": 168,
    "unanswered_samples": [
     "How many days until a withdrawal arrives?",
     "How did you get your withdrawal approved?",
     "Withdrawal request still not processed after 4 days"
    ],
-   "support_load_window": 123,
+   "support_load_window": 125,
    "weekly": [
     54,
     44,
@@ -371,15 +371,20 @@
     24,
     17,
     27,
-    0
+    1
    ],
-   "weeks_active_6": 5,
+   "weeks_active_6": 6,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-30",
-   "last_seen": "2026-11-13",
-   "trend_ratio": 0.47,
+   "last_seen": "2026-11-16",
+   "trend_ratio": 0.48,
    "samples": [
+    {
+     "text": "How long is In review, how often views update, will full views count?",
+     "date": "2026-11-16",
+     "src": "ticket"
+    },
     {
      "text": "Will payouts be reviewed tonight?",
      "date": "2026-11-13",
@@ -394,20 +399,15 @@
      "text": "How many days does the transfer take?",
      "date": "2026-11-13",
      "src": "discord"
-    },
-    {
-     "text": "How long until the withdrawal arrives in my account?",
-     "date": "2026-11-13",
-     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.97,
+    "reach": 0.98,
     "severity": 1.0,
-    "persistence": 0.42,
+    "persistence": 0.5,
     "support_load": 0.93
    },
-   "score": 69,
+   "score": 70,
    "share_window": 10.4,
    "signals": [
     "Money, trust or fraud",
@@ -491,7 +491,7 @@
     "support_load": 1.0
    },
    "score": 66,
-   "share_window": 9.8,
+   "share_window": 9.7,
    "signals": [
     "Keeps coming back after support answers it",
     "Rising: 81 mentions vs 31 the 4 weeks before",
@@ -525,7 +525,7 @@
    "questions_window": 21,
    "answered_window": 15,
    "unanswered_7d": 2,
-   "oldest_unanswered_h": 140,
+   "oldest_unanswered_h": 146,
    "unanswered_samples": [
     "Must onscreen text show throughout the whole video or just briefly?",
     "Will mixing PBB footage into a clip still get views/pass rules?"
@@ -609,7 +609,7 @@
    "questions_window": 23,
    "answered_window": 8,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 129,
+   "oldest_unanswered_h": 135,
    "unanswered_samples": [
     "Views dropped after restricting India; what should I do?"
    ],
@@ -692,7 +692,7 @@
    "questions_window": 25,
    "answered_window": 19,
    "unanswered_7d": 2,
-   "oldest_unanswered_h": 140,
+   "oldest_unanswered_h": 146,
    "unanswered_samples": [
     "Where do I find the campaign code to add to videos?",
     "Are the listed clip codes the campaign codes to use?"
@@ -831,6 +831,93 @@
    "rank": 9
   },
   {
+   "id": "C31",
+   "name": "Instagram restricts or age-gates my clips, hurting views",
+   "description": "Clippers find their Instagram accounts or big clips restricted or age-gated, don't know why or how to lift it, wonder if it's a platform bug, and worry about losing the views that count toward pay.",
+   "area": "other",
+   "root_cause": "communication_gap",
+   "severity": 4,
+   "feature": "Guide to Instagram restrictions and age-gates, with steps to clear them and how views are handled",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 20,
+   "items_prev": 10,
+   "items_7d": 12,
+   "items_all": 30,
+   "reach_window": 11,
+   "reach_prev": 5,
+   "reach_7d": 9,
+   "reach_all": 15,
+   "tickets_window": 6,
+   "discord_window": 14,
+   "questions_window": 20,
+   "answered_window": 9,
+   "unanswered_7d": 7,
+   "oldest_unanswered_h": 41,
+   "unanswered_samples": [
+    "Is anyone else getting low Instagram views in the last 24 hours?",
+    "What is the max views on Instagram for V9?",
+    "Is anyone else affected by Instagram issues too?"
+   ],
+   "support_load_window": 22,
+   "weekly": [
+    0,
+    5,
+    5,
+    0,
+    7,
+    1,
+    10,
+    2
+   ],
+   "weeks_active_6": 5,
+   "recurring_after_answers": true,
+   "since_fix": 0,
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-11-15",
+   "trend_ratio": 1.91,
+   "samples": [
+    {
+     "text": "How to fix being unable to post on Instagram due to restriction?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
+     "text": "Is Instagram shadow banning accounts or just broken right now?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
+     "text": "Are everyone's Instagram views dropping, or just mine?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
+    {
+     "text": "How do I get Instagram posts to get through?",
+     "date": "2026-11-14",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.68,
+    "severity": 0.8,
+    "persistence": 0.89,
+    "support_load": 0.6
+   },
+   "score": 59,
+   "share_window": 2.4,
+   "signals": [
+    "Keeps coming back after support answers it",
+    "Rising: 20 mentions vs 10 the 4 weeks before",
+    "Raised in both Discord and tickets",
+    "7 questions waiting on the team this week"
+   ],
+   "rank": 10
+  },
+  {
    "id": "C15",
    "name": "Can't tell why my clip was rejected",
    "description": "Rejections arrive with vague or no reasons (including duplicate flags despite changed text, or comment and edit suspicions) and feel automatic or inconsistent, with no easy way to appeal.",
@@ -856,7 +943,7 @@
    "questions_window": 16,
    "answered_window": 12,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 119,
+   "oldest_unanswered_h": 125,
    "unanswered_samples": [
     "Why were my 8 videos rejected? Please check ticket"
    ],
@@ -906,12 +993,12 @@
     "support_load": 0.66
    },
    "score": 59,
-   "share_window": 2.1,
+   "share_window": 2.0,
    "signals": [
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets"
    ],
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "C11",
@@ -926,26 +1013,26 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 32,
+   "items_window": 33,
    "items_prev": 115,
    "items_7d": 12,
-   "items_all": 178,
-   "reach_window": 26,
+   "items_all": 179,
+   "reach_window": 27,
    "reach_prev": 34,
    "reach_7d": 10,
-   "reach_all": 62,
+   "reach_all": 63,
    "tickets_window": 0,
-   "discord_window": 32,
+   "discord_window": 33,
    "questions_window": 19,
    "answered_window": 12,
    "unanswered_7d": 4,
-   "oldest_unanswered_h": 105,
+   "oldest_unanswered_h": 111,
    "unanswered_samples": [
     "Has the campaign budget been refilled?",
     "Posted V8 early release with 2.7k views; what should I do now?",
     "Is the V8 campaign gone?"
    ],
-   "support_load_window": 19,
+   "support_load_window": 20,
    "weekly": [
     30,
     17,
@@ -953,16 +1040,21 @@
     15,
     8,
     2,
-    13,
+    14,
     0
    ],
    "weeks_active_6": 5,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-31",
-   "last_seen": "2026-11-12",
-   "trend_ratio": 0.28,
+   "last_seen": "2026-11-15",
+   "trend_ratio": 0.29,
    "samples": [
+    {
+     "text": "wants real movies/TV shows to promote in campaigns",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
     {
      "text": "Can we still submit clips for Pilot v6?",
      "date": "2026-11-12",
@@ -977,26 +1069,21 @@
      "text": "Is the V8 campaign gone?",
      "date": "2026-11-12",
      "src": "discord"
-    },
-    {
-     "text": "Posted V8 early release with 2.7k views; what should I do now?",
-     "date": "2026-11-12",
-     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.9,
+    "reach": 0.91,
     "severity": 0.8,
     "persistence": 0.42,
-    "support_load": 0.58
+    "support_load": 0.59
    },
    "score": 57,
-   "share_window": 3.9,
+   "share_window": 4.0,
    "signals": [
     "Keeps coming back after support answers it",
     "4 questions waiting on the team this week"
    ],
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "C17",
@@ -1013,11 +1100,11 @@
    "status": "recurring",
    "items_window": 35,
    "items_prev": 55,
-   "items_7d": 4,
+   "items_7d": 3,
    "items_all": 130,
    "reach_window": 14,
    "reach_prev": 25,
-   "reach_7d": 3,
+   "reach_7d": 2,
    "reach_all": 47,
    "tickets_window": 14,
    "discord_window": 21,
@@ -1077,93 +1164,6 @@
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets"
    ],
-   "rank": 12
-  },
-  {
-   "id": "C31",
-   "name": "Instagram restricts or age-gates my clips, hurting views",
-   "description": "Clippers find their Instagram accounts or big clips restricted or age-gated, don't know why or how to lift it, wonder if it's a platform bug, and worry about losing the views that count toward pay.",
-   "area": "other",
-   "root_cause": "communication_gap",
-   "severity": 4,
-   "feature": "Guide to Instagram restrictions and age-gates, with steps to clear them and how views are handled",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "unanswered",
-   "items_window": 17,
-   "items_prev": 10,
-   "items_7d": 9,
-   "items_all": 27,
-   "reach_window": 9,
-   "reach_prev": 5,
-   "reach_7d": 7,
-   "reach_all": 14,
-   "tickets_window": 6,
-   "discord_window": 11,
-   "questions_window": 17,
-   "answered_window": 9,
-   "unanswered_7d": 6,
-   "oldest_unanswered_h": 35,
-   "unanswered_samples": [
-    "Is anyone else getting low Instagram views in the last 24 hours?",
-    "What is the max views on Instagram for V9?",
-    "Is anyone else affected by Instagram issues too?"
-   ],
-   "support_load_window": 22,
-   "weekly": [
-    0,
-    5,
-    5,
-    0,
-    7,
-    1,
-    9,
-    0
-   ],
-   "weeks_active_6": 4,
-   "recurring_after_answers": true,
-   "since_fix": 0,
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-11-14",
-   "trend_ratio": 1.64,
-   "samples": [
-    {
-     "text": "How do I get Instagram posts to get through?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "Has anyone's Instagram posts started getting through yet?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "Are you affected by Instagram problems too?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "Is anyone else affected by Instagram issues too?",
-     "date": "2026-11-14",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.63,
-    "severity": 0.8,
-    "persistence": 0.71,
-    "support_load": 0.6
-   },
-   "score": 55,
-   "share_window": 2.1,
-   "signals": [
-    "Keeps coming back after support answers it",
-    "Rising: 17 mentions vs 10 the 4 weeks before",
-    "Raised in both Discord and tickets",
-    "6 questions waiting on the team this week"
-   ],
    "rank": 13
   },
   {
@@ -1192,7 +1192,7 @@
    "questions_window": 11,
    "answered_window": 5,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 91,
+   "oldest_unanswered_h": 97,
    "unanswered_samples": [
     "Views stuck around 2k; why?"
    ],
@@ -1436,7 +1436,7 @@
    "questions_window": 11,
    "answered_window": 10,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 133,
+   "oldest_unanswered_h": 139,
    "unanswered_samples": [
     "Can a ticket be created in this channel?"
    ],
@@ -1519,7 +1519,7 @@
    "questions_window": 9,
    "answered_window": 8,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 103,
+   "oldest_unanswered_h": 109,
    "unanswered_samples": [
     "What is the budget status for the V5 campaign?"
    ],
@@ -1683,7 +1683,7 @@
    "questions_window": 12,
    "answered_window": 7,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 42,
+   "oldest_unanswered_h": 48,
    "unanswered_samples": [
     "Stuck at 7k views on V8, can't request payout"
    ],
@@ -1733,7 +1733,7 @@
     "support_load": 0.49
    },
    "score": 47,
-   "share_window": 1.5,
+   "share_window": 1.4,
    "signals": [
     "Raised in both Discord and tickets"
    ],
@@ -2085,7 +2085,7 @@
    "questions_window": 3,
    "answered_window": 2,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 69,
+   "oldest_unanswered_h": 75,
    "unanswered_samples": [
     "Does the page show 'no access' for others too?"
    ],
@@ -2167,7 +2167,7 @@
    "questions_window": 9,
    "answered_window": 8,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 106,
+   "oldest_unanswered_h": 112,
    "unanswered_samples": [
     "Clip was sent to the wrong campaign, please check support chat and fix"
    ],
@@ -2250,7 +2250,7 @@
    "questions_window": 5,
    "answered_window": 2,
    "unanswered_7d": 1,
-   "oldest_unanswered_h": 133,
+   "oldest_unanswered_h": 139,
    "unanswered_samples": [
     "Is there a limit on how many clips can be submitted per hour?"
    ],
@@ -2731,7 +2731,7 @@
    "questions_window": 5,
    "answered_window": 0,
    "unanswered_7d": 4,
-   "oldest_unanswered_h": 54,
+   "oldest_unanswered_h": 60,
    "unanswered_samples": [
     "How do I add my X account?",
     "How many X accounts can be added?",
@@ -2960,22 +2960,24 @@
    "added_on": "2026-11-02",
    "fixed_on": null,
    "new": false,
-   "status": "quiet",
-   "items_window": 0,
+   "status": "unanswered",
+   "items_window": 1,
    "items_prev": 3,
-   "items_7d": 0,
-   "items_all": 3,
-   "reach_window": 0,
+   "items_7d": 1,
+   "items_all": 4,
+   "reach_window": 1,
    "reach_prev": 2,
-   "reach_7d": 0,
-   "reach_all": 2,
+   "reach_7d": 1,
+   "reach_all": 3,
    "tickets_window": 0,
-   "discord_window": 0,
-   "questions_window": 0,
+   "discord_window": 1,
+   "questions_window": 1,
    "answered_window": 0,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 24,
+   "unanswered_samples": [
+    "Has the campaign hit its max win cap again?"
+   ],
    "support_load_window": 0,
    "weekly": [
     0,
@@ -2984,16 +2986,21 @@
     0,
     0,
     0,
-    0,
+    1,
     0
    ],
-   "weeks_active_6": 0,
+   "weeks_active_6": 1,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-10-09",
-   "last_seen": "2026-10-11",
-   "trend_ratio": 0.25,
+   "last_seen": "2026-11-15",
+   "trend_ratio": 0.5,
    "samples": [
+    {
+     "text": "Has the campaign hit its max win cap again?",
+     "date": "2026-11-15",
+     "src": "discord"
+    },
     {
      "text": "Is there a maximum payout cap now?",
      "date": "2026-10-11",
@@ -3011,13 +3018,13 @@
     }
    ],
    "score_parts": {
-    "reach": 0.0,
+    "reach": 0.19,
     "severity": 0.6,
-    "persistence": 0.0,
+    "persistence": 0.08,
     "support_load": 0.0
    },
-   "score": 0,
-   "share_window": 0.0,
+   "score": 25,
+   "share_window": 0.1,
    "signals": [],
    "rank": 36
   }

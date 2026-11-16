@@ -426,7 +426,7 @@
  "2026-11-16": {
   "C12": {
    "status": "recurring",
-   "score": 76,
+   "score": 75,
    "rank": 1,
    "reach": 34
   },
@@ -438,15 +438,15 @@
   },
   "C26": {
    "status": "unanswered",
-   "score": 71,
+   "score": 73,
    "rank": 3,
    "reach": 38
   },
   "C4": {
    "status": "recurring",
-   "score": 69,
+   "score": 70,
    "rank": 4,
-   "reach": 34
+   "reach": 35
   },
   "C8": {
    "status": "recurring",
@@ -478,29 +478,29 @@
    "rank": 9,
    "reach": 10
   },
+  "C31": {
+   "status": "unanswered",
+   "score": 59,
+   "rank": 10,
+   "reach": 11
+  },
   "C15": {
    "status": "recurring",
    "score": 59,
-   "rank": 10,
+   "rank": 11,
    "reach": 10
   },
   "C11": {
    "status": "recurring",
    "score": 57,
-   "rank": 11,
-   "reach": 26
+   "rank": 12,
+   "reach": 27
   },
   "C17": {
    "status": "recurring",
    "score": 57,
-   "rank": 12,
-   "reach": 14
-  },
-  "C31": {
-   "status": "unanswered",
-   "score": 55,
    "rank": 13,
-   "reach": 9
+   "reach": 14
   },
   "C1": {
    "status": "unanswered",
@@ -635,10 +635,10 @@
    "reach": 3
   },
   "C33": {
-   "status": "quiet",
-   "score": 0,
+   "status": "unanswered",
+   "score": 25,
    "rank": 36,
-   "reach": 0
+   "reach": 1
   }
  }
 }
