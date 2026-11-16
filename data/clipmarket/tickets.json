@@ -2995,5 +2995,32 @@
   "archived_at": "2026-11-14T09:19:52.910000+00:00",
   "last_message_id": "1560219710232993885",
   "messages": 33
+ },
+ "1571678398147862550": {
+  "name": "certifiedgabbyyy",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-16T00:31:22.702000+00:00",
+  "last_message_id": "1571684067831713803",
+  "messages": 15
+ },
+ "1571674799338430594": {
+  "name": "certifiedgabbyyy",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-15T23:56:16.706000+00:00",
+  "last_message_id": "1571675232001859738",
+  "messages": 6
+ },
+ "1551605905085178031": {
+  "name": "daleeen.",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": false,
+  "archived_at": "2026-11-15T20:22:30.209000+00:00",
+  "last_message_id": "1560748664941584481",
+  "messages": 8
  }
 }
