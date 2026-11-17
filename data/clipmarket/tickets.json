@@ -3022,5 +3022,41 @@
   "archived_at": "2026-11-15T20:22:30.209000+00:00",
   "last_message_id": "1560748664941584481",
   "messages": 8
+ },
+ "1571460846163329035": {
+  "name": "lware7",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-16T18:29:12.040000+00:00",
+  "last_message_id": "1571955308526305414",
+  "messages": 42
+ },
+ "1571903296178888805": {
+  "name": "diorboi0586",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-16T16:38:17.421000+00:00",
+  "last_message_id": "1571927397178282135",
+  "messages": 18
+ },
+ "1571865689227010110": {
+  "name": "thescene_mediahub.",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-16T14:07:56.737000+00:00",
+  "last_message_id": "1571889563566084148",
+  "messages": 8
+ },
+ "1571752507267358750": {
+  "name": "myst666",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-16T11:54:59.066000+00:00",
+  "last_message_id": "1571856102591696927",
+  "messages": 16
  }
 }
