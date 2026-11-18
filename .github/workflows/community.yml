@@ -45,6 +45,7 @@ jobs:
             python -m community.aggregate data/sample_labels data/dashboard_sample.json
           else
             python -m community.aggregate data/labels data/dashboard.json
+            python -m community.build_vt_embed data/vt_site_embed.html
           fi
         env:
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
