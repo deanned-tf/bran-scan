@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-17T04:27:28+00:00",
- "data_through": "Nov 17, 2026",
+ "generated_at": "2026-11-18T03:41:03+00:00",
+ "data_through": "Nov 18, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41439,
+ "total_messages": 41442,
  "themes_list": [
   {
    "id": "T1",
@@ -84,20 +84,20 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 155,
-     "change": -56
+     "value": 149,
+     "change": -53
     },
     "active_members": {
-     "value": 42,
-     "change": -36
+     "value": 40,
+     "change": -37
     },
     "new_members": {
-     "value": 11,
-     "change": -39
+     "value": 10,
+     "change": -44
     },
     "questions": {
-     "value": 32,
-     "change": -64
+     "value": 31,
+     "change": -63
     }
    },
    "themes": [
@@ -105,11 +105,19 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 53,
-     "before": 40,
-     "change": 32,
+     "count": 54,
+     "before": 29,
+     "change": 86,
      "trend": "rising",
      "quotes": [
+      {
+       "text": "hey!! we launched a new project called MCRP-X, which is for X submissions only. submissions from other platforms haven't been brought back",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-11-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1572383995222695980"
+      },
       {
        "text": "# 🎬 New Project: X Movie Clip Research Project\n\nHey @everyone! 👋\n\nWe're launching the **X Movie Clip Research Project**, a mini-version of MCRP focused only on **X (Twitter)**. The mission is the same one you already know: find accounts pos",
        "who": "Senshi",
@@ -117,22 +125,6 @@
        "channel": "🚨・announcements",
        "date": "2026-11-14",
        "url": "https://discord.com/channels/992805709978812476/992807612787736646/1571209110953918687"
-      },
-      {
-       "text": "We need more task we have been doing this current task for 3 years now",
-       "who": "Malo",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-08-19",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
-      },
-      {
-       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
-       "who": "Vanny",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-08-16",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
       }
      ]
     },
@@ -140,9 +132,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 38,
-     "before": 77,
-     "change": -51,
+     "count": 31,
+     "before": 73,
+     "change": -58,
      "trend": "fading",
      "quotes": [
       {
@@ -176,8 +168,8 @@
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
      "count": 19,
-     "before": 77,
-     "change": -75,
+     "before": 61,
+     "change": -69,
      "trend": "fading",
      "quotes": []
     },
@@ -266,8 +258,8 @@
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
      "count": 4,
-     "before": 48,
-     "change": -92,
+     "before": 47,
+     "change": -91,
      "trend": "fading",
      "quotes": [
       {
@@ -301,8 +293,8 @@
      "name": "Task and project rules and how to submit",
      "description": "Guidance on what qualifies (movie clips, language, email or contact info, user IDs, reports, podcasts), how to submit, edit submissions and use the Notes field.",
      "count": 3,
-     "before": 7,
-     "change": -57,
+     "before": 6,
+     "change": -50,
      "trend": "fading",
      "quotes": [
       {
@@ -336,8 +328,8 @@
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
      "count": 3,
-     "before": 28,
-     "change": -89,
+     "before": 24,
+     "change": -88,
      "trend": "fading",
      "quotes": [
       {
@@ -537,17 +529,17 @@
     }
    ],
    "support": {
-    "questions": 32,
+    "questions": 31,
     "by_type": {
      "faq": {
       "count": 24,
-      "share": 75,
+      "share": 77,
       "unanswered": 21
      },
      "account": {
-      "count": 7,
-      "share": 22,
-      "unanswered": 14
+      "count": 6,
+      "share": 19,
+      "unanswered": 17
      },
      "judgment": {
       "count": 1,
@@ -556,42 +548,42 @@
      }
     },
     "answered_by": {
-     "staff": {
-      "count": 22,
-      "share": 69
-     },
      "unanswered": {
       "count": 6,
       "share": 19
      },
+     "staff": {
+      "count": 21,
+      "share": 68
+     },
      "community": {
       "count": 4,
-      "share": 12
+      "share": 13
      }
     },
-    "median_wait_min": 151,
-    "median_wait_day_min": 206,
-    "median_wait_overnight_min": 94,
-    "overnight_share": 50
+    "median_wait_min": 128,
+    "median_wait_day_min": 244,
+    "median_wait_overnight_min": 88,
+    "overnight_share": 55
    }
   },
   "90d": {
    "pulse": {
     "messages": {
-     "value": 1028,
-     "change": -56
+     "value": 992,
+     "change": -58
     },
     "active_members": {
-     "value": 160,
+     "value": 156,
      "change": -88
     },
     "new_members": {
-     "value": 66,
+     "value": 62,
      "change": -95
     },
     "questions": {
-     "value": 227,
-     "change": 16
+     "value": 219,
+     "change": 7
     }
    },
    "themes": [
@@ -600,8 +592,8 @@
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
      "count": 212,
-     "before": 152,
-     "change": 39,
+     "before": 148,
+     "change": 43,
      "trend": "rising",
      "quotes": [
       {
@@ -634,19 +626,46 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 135,
-     "before": 132,
-     "change": 2,
+     "count": 132,
+     "before": 135,
+     "change": -2,
      "trend": "steady",
      "quotes": []
+    },
+    {
+     "id": "T12",
+     "name": "New projects, announcements and roles",
+     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
+     "count": 112,
+     "before": 48,
+     "change": 133,
+     "trend": "rising",
+     "quotes": [
+      {
+       "text": "hey!! we launched a new project called MCRP-X, which is for X submissions only. submissions from other platforms haven't been brought back",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-11-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1572383995222695980"
+      },
+      {
+       "text": "# 🎬 New Project: X Movie Clip Research Project\n\nHey @everyone! 👋\n\nWe're launching the **X Movie Clip Research Project**, a mini-version of MCRP focused only on **X (Twitter)**. The mission is the same one you already know: find accounts pos",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🚨・announcements",
+       "date": "2026-11-14",
+       "url": "https://discord.com/channels/992805709978812476/992807612787736646/1571209110953918687"
+      }
+     ]
     },
     {
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 112,
-     "before": 92,
-     "change": 22,
+     "count": 104,
+     "before": 100,
+     "change": 4,
      "trend": "steady",
      "quotes": [
       {
@@ -676,39 +695,12 @@
      ]
     },
     {
-     "id": "T12",
-     "name": "New projects, announcements and roles",
-     "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 112,
-     "before": 45,
-     "change": 149,
-     "trend": "rising",
-     "quotes": [
-      {
-       "text": "# 🎬 New Project: X Movie Clip Research Project\n\nHey @everyone! 👋\n\nWe're launching the **X Movie Clip Research Project**, a mini-version of MCRP focused only on **X (Twitter)**. The mission is the same one you already know: find accounts pos",
-       "who": "Senshi",
-       "kind": "staff",
-       "channel": "🚨・announcements",
-       "date": "2026-11-14",
-       "url": "https://discord.com/channels/992805709978812476/992807612787736646/1571209110953918687"
-      },
-      {
-       "text": "We need more task we have been doing this current task for 3 years now",
-       "who": "Malo",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-08-19",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
-      }
-     ]
-    },
-    {
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 91,
-     "before": 112,
-     "change": -19,
+     "count": 87,
+     "before": 115,
+     "change": -24,
      "trend": "steady",
      "quotes": [
       {
@@ -728,16 +720,6 @@
        "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
       }
      ]
-    },
-    {
-     "id": "T15",
-     "name": "Other",
-     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 63,
-     "before": 1441,
-     "change": -96,
-     "trend": "fading",
-     "quotes": []
     },
     {
      "id": "T7",
@@ -767,12 +749,22 @@
      ]
     },
     {
+     "id": "T15",
+     "name": "Other",
+     "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
+     "count": 48,
+     "before": 1450,
+     "change": -97,
+     "trend": "fading",
+     "quotes": []
+    },
+    {
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 42,
+     "count": 41,
      "before": 95,
-     "change": -56,
+     "change": -57,
      "trend": "fading",
      "quotes": [
       {
@@ -805,9 +797,9 @@
      "id": "T10",
      "name": "Platform bugs, outages and account access",
      "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
-     "count": 36,
-     "before": 51,
-     "change": -29,
+     "count": 34,
+     "before": 53,
+     "change": -36,
      "trend": "fading",
      "quotes": [
       {
@@ -840,9 +832,9 @@
      "id": "T4",
      "name": "Rejections, approval rates and verifier quality",
      "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
-     "count": 34,
-     "before": 41,
-     "change": -17,
+     "count": 33,
+     "before": 42,
+     "change": -21,
      "trend": "steady",
      "quotes": [
       {
@@ -910,9 +902,9 @@
      "id": "T9",
      "name": "Giveaways, events and surveys",
      "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
-     "count": 24,
-     "before": 44,
-     "change": -45,
+     "count": 22,
+     "before": 46,
+     "change": -52,
      "trend": "fading",
      "quotes": [
       {
@@ -1015,17 +1007,17 @@
     }
    ],
    "support": {
-    "questions": 227,
+    "questions": 219,
     "by_type": {
      "faq": {
-      "count": 154,
+      "count": 150,
       "share": 68,
       "unanswered": 10
      },
      "account": {
-      "count": 62,
-      "share": 27,
-      "unanswered": 21
+      "count": 58,
+      "share": 26,
+      "unanswered": 16
      },
      "judgment": {
       "count": 11,
@@ -1035,41 +1027,41 @@
     },
     "answered_by": {
      "staff": {
-      "count": 179,
-      "share": 79
-     },
-     "unanswered": {
-      "count": 30,
-      "share": 13
+      "count": 176,
+      "share": 80
      },
      "community": {
       "count": 18,
       "share": 8
+     },
+     "unanswered": {
+      "count": 25,
+      "share": 11
      }
     },
-    "median_wait_min": 67,
-    "median_wait_day_min": 98,
-    "median_wait_overnight_min": 38,
+    "median_wait_min": 66,
+    "median_wait_day_min": 96,
+    "median_wait_overnight_min": 35,
     "overnight_share": 36
    }
   },
   "1y": {
    "pulse": {
     "messages": {
-     "value": 9123,
-     "change": 136
+     "value": 9083,
+     "change": 132
     },
     "active_members": {
-     "value": 2430,
-     "change": 308
+     "value": 2424,
+     "change": 299
     },
     "new_members": {
-     "value": 2371,
-     "change": 305
+     "value": 2359,
+     "change": 295
     },
     "questions": {
-     "value": 1210,
-     "change": 162
+     "value": 1206,
+     "change": 159
     }
    },
    "themes": [
@@ -1077,9 +1069,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 3054,
-     "before": 1140,
-     "change": 168,
+     "count": 3035,
+     "before": 1159,
+     "change": 162,
      "trend": "rising",
      "quotes": []
     },
@@ -1087,8 +1079,8 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 1180,
-     "before": 666,
+     "count": 1179,
+     "before": 667,
      "change": 77,
      "trend": "rising",
      "quotes": []
@@ -1132,9 +1124,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 782,
-     "before": 450,
-     "change": 74,
+     "count": 769,
+     "before": 463,
+     "change": 66,
      "trend": "rising",
      "quotes": [
       {
@@ -1159,9 +1151,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 523,
-     "before": 171,
-     "change": 206,
+     "count": 518,
+     "before": 176,
+     "change": 194,
      "trend": "rising",
      "quotes": [
       {
@@ -1194,11 +1186,19 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 445,
-     "before": 164,
+     "count": 447,
+     "before": 165,
      "change": 171,
      "trend": "rising",
      "quotes": [
+      {
+       "text": "hey!! we launched a new project called MCRP-X, which is for X submissions only. submissions from other platforms haven't been brought back",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-11-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1572383995222695980"
+      },
       {
        "text": "# 🎬 New Project: X Movie Clip Research Project\n\nHey @everyone! 👋\n\nWe're launching the **X Movie Clip Research Project**, a mini-version of MCRP focused only on **X (Twitter)**. The mission is the same one you already know: find accounts pos",
        "who": "Senshi",
@@ -1214,14 +1214,6 @@
        "channel": "💬・general-chat",
        "date": "2026-08-19",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
-      },
-      {
-       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
-       "who": "Vanny",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-08-16",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
       }
      ]
     },
@@ -1229,9 +1221,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 419,
-     "before": 167,
-     "change": 151,
+     "count": 415,
+     "before": 171,
+     "change": 143,
      "trend": "rising",
      "quotes": [
       {
@@ -1501,15 +1493,15 @@
     }
    ],
    "support": {
-    "questions": 1210,
+    "questions": 1206,
     "by_type": {
      "faq": {
-      "count": 910,
+      "count": 907,
       "share": 75,
       "unanswered": 19
      },
      "account": {
-      "count": 250,
+      "count": 249,
       "share": 21,
       "unanswered": 26
      },
@@ -1520,29 +1512,29 @@
      }
     },
     "answered_by": {
-     "unanswered": {
-      "count": 254,
-      "share": 21
+     "community": {
+      "count": 201,
+      "share": 17
      },
      "staff": {
-      "count": 753,
+      "count": 752,
       "share": 62
      },
-     "community": {
-      "count": 203,
-      "share": 17
+     "unanswered": {
+      "count": 253,
+      "share": 21
      }
     },
-    "median_wait_min": 25,
+    "median_wait_min": 24,
     "median_wait_day_min": 24,
-    "median_wait_overnight_min": 26,
+    "median_wait_overnight_min": 25,
     "overnight_share": 37
    }
   },
   "all": {
    "pulse": {
     "messages": {
-     "value": 41439,
+     "value": 41442,
      "change": 100
     },
     "active_members": {
@@ -1554,7 +1546,7 @@
      "change": 100
     },
     "questions": {
-     "value": 2233,
+     "value": 2234,
      "change": 100
     }
    },
@@ -1698,11 +1690,19 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 1051,
+     "count": 1054,
      "before": 0,
      "change": 100,
      "trend": "rising",
      "quotes": [
+      {
+       "text": "hey!! we launched a new project called MCRP-X, which is for X submissions only. submissions from other platforms haven't been brought back",
+       "who": "Xerster",
+       "kind": "staff",
+       "channel": "💬・general-chat",
+       "date": "2026-11-17",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1572383995222695980"
+      },
       {
        "text": "# 🎬 New Project: X Movie Clip Research Project\n\nHey @everyone! 👋\n\nWe're launching the **X Movie Clip Research Project**, a mini-version of MCRP focused only on **X (Twitter)**. The mission is the same one you already know: find accounts pos",
        "who": "Senshi",
@@ -1718,14 +1718,6 @@
        "channel": "💬・general-chat",
        "date": "2026-08-19",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1539731479146270880"
-      },
-      {
-       "text": "You should open more projects this one i am only getting duplicates work is not good at all",
-       "who": "Vanny",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-08-16",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538529969062416506"
       }
      ]
     },
@@ -1995,10 +1987,10 @@
     }
    ],
    "support": {
-    "questions": 2233,
+    "questions": 2234,
     "by_type": {
      "faq": {
-      "count": 1774,
+      "count": 1775,
       "share": 79,
       "unanswered": 20
      },
@@ -2015,7 +2007,7 @@
     },
     "answered_by": {
      "staff": {
-      "count": 1248,
+      "count": 1249,
       "share": 56
      },
      "unanswered": {
@@ -2854,15 +2846,15 @@
   },
   {
    "month": "2026-11",
-   "messages": 52,
-   "active_members": 13,
+   "messages": 55,
+   "active_members": 14,
    "themes": {
     "T1": 7,
     "T2": 3,
     "T5": 3,
     "T6": 2,
     "T7": 3,
-    "T12": 30,
+    "T12": 33,
     "T15": 4
    }
   }
@@ -2903,14 +2895,14 @@
    60,
    53,
    78,
-   67,
+   68,
    43
   ],
   [
    39,
    22,
    17,
-   23,
+   25,
    32,
    15,
    32,
@@ -2925,18 +2917,18 @@
    39,
    19,
    18,
-   44,
+   43,
    25,
-   24,
-   33,
-   38,
+   20,
+   32,
+   37,
    47,
-   71,
+   68,
    64
   ],
   [
-   57,
-   12,
+   56,
+   11,
    16,
    28,
    17,
@@ -2987,31 +2979,31 @@
   },
   {
    "area": "Submission review",
-   "mentions": 89,
-   "negative": 54,
+   "mentions": 84,
+   "negative": 57,
    "positive": 1,
-   "neutral": 45
+   "neutral": 42
   },
   {
    "area": "Tasks & projects",
-   "mentions": 85,
-   "negative": 6,
+   "mentions": 83,
+   "negative": 4,
    "positive": 14,
-   "neutral": 80
+   "neutral": 82
   },
   {
    "area": "Website & app",
-   "mentions": 40,
-   "negative": 50,
-   "positive": 5,
-   "neutral": 45
+   "mentions": 29,
+   "negative": 59,
+   "positive": 3,
+   "neutral": 38
   },
   {
    "area": "Account & verification",
-   "mentions": 13,
-   "negative": 15,
+   "mentions": 11,
+   "negative": 18,
    "positive": 0,
-   "neutral": 85
+   "neutral": 82
   }
  ],
  "product_1y": [
@@ -3024,14 +3016,14 @@
   },
   {
    "area": "Submission review",
-   "mentions": 672,
+   "mentions": 669,
    "negative": 47,
    "positive": 4,
    "neutral": 49
   },
   {
    "area": "Tasks & projects",
-   "mentions": 666,
+   "mentions": 662,
    "negative": 7,
    "positive": 5,
    "neutral": 88
@@ -3060,8 +3052,8 @@
    },
    {
     "name": "Brbsgln",
-    "active_days": 4,
-    "messages": 6
+    "active_days": 3,
+    "messages": 5
    },
    {
     "name": "Bauxsin",
@@ -3152,6 +3144,11 @@
     "last_seen": "Sep 18"
    },
    {
+    "name": "Wael",
+    "active_days_before": 11,
+    "last_seen": "Oct 27"
+   },
+   {
     "name": "CalebbbbZayan",
     "active_days_before": 10,
     "last_seen": "Oct 19"
@@ -3172,11 +3169,6 @@
     "last_seen": "Oct 08"
    },
    {
-    "name": "Maulana",
-    "active_days_before": 7,
-    "last_seen": "Sep 25"
-   },
-   {
     "name": "Lady Jamy",
     "active_days_before": 7,
     "last_seen": "Oct 26"
@@ -3185,19 +3177,19 @@
  },
  "earners": {
   "earners_total": 143,
-  "active_30d": 20,
-  "gave_feedback_90d": 23,
-  "feedback_items_90d": 44,
+  "active_30d": 18,
+  "gave_feedback_90d": 20,
+  "feedback_items_90d": 38,
   "themes_vs_everyone": [
    {
     "theme": "Payout timing and delays",
-    "earners": 22,
-    "everyone": 18
+    "earners": 23,
+    "everyone": 19
    },
    {
     "theme": "New projects, announcements and roles",
     "earners": 14,
-    "everyone": 11
+    "everyone": 12
    },
    {
     "theme": "Giveaways, events and surveys",
@@ -3205,14 +3197,14 @@
     "everyone": 1
    },
    {
-    "theme": "Payout methods, credits value and rewards",
-    "earners": 3,
-    "everyone": 5
-   },
-   {
     "theme": "Welcome messages and new member onboarding",
     "earners": 1,
     "everyone": 3
+   },
+   {
+    "theme": "Payout methods, credits value and rewards",
+    "earners": 3,
+    "everyone": 6
    }
   ],
   "feedback_quotes": [
@@ -3251,15 +3243,15 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 137,
-   "change": -58,
+   "messages": 131,
+   "change": -55,
    "top_theme": "T12",
    "unanswered": 16
   },
   {
    "channel": "💸・proofs",
    "messages": 12,
-   "change": -25,
+   "change": -14,
    "top_theme": "T7",
    "unanswered": null
   },
@@ -3285,13 +3277,6 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
@@ -3300,6 +3285,13 @@
   },
   {
    "channel": "🎉・events",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3616,18 +3608,18 @@
  },
  "grouped_at": "2026-11-16T01:58:09+00:00",
  "tldr": {
-  "summary": "Activity fell sharply: 155 messages (down 56%), 42 active members (down 36%), 11 new members (down 39%) and 32 questions (down 64%). Talk shifted to new projects and announcements (53 messages, up from 40), led by the launch of a smaller X-only clip research project. Payout timing (38, down from 77) and review turnaround (4, down from 48) dropped off, but a few members are asking for more tasks, how to get credits, and why withdrawals are capped at $5 while a project is paused. About three-quarters of questions were FAQ-type and 6 went unanswered, with a median wait of about 2.5 hours (3.4 hours in the daytime), so the team should add clear FAQ answers on credit value, the withdrawal cap and the project pause, and tighten daytime coverage.",
+  "summary": "Over the last 30 days the community mostly discussed the new X-only movie clip project and related announcements (54 messages, up from 29), while payout timing (31, down from 73), review turnaround (4, down from 47) and casual chat all fell sharply. Overall activity dropped: messages are down 53% to 149, active members down 37% to 40, new members down 44% to 10, and questions down 63% to 31. Most questions were basic FAQ items, such as how credits work and what the payout cap is. About 19% went unanswered, and the median wait was 128 minutes, longer during the day (244) than overnight (88). The team should post clear answers on credits value, the withdrawal cap while projects are paused, and which submission platforms are currently accepted, and look at daytime response coverage.",
   "mood": "mixed",
-  "mood_reason": "Payout worries eased, but members want more tasks and withdrawal clarity.",
+  "mood_reason": "Payout worries easing, but activity is down and credits and cap confusion remains.",
   "spikes": {
    "2022-07": "Chit-chat and off-topic surge",
-   "2022-08": "Peak casual and off-topic chatter",
-   "2022-09": "Continued chit-chat, off-topic talk",
-   "2022-10": "Fading chit-chat and off-topic",
-   "2023-04": "Largest chit-chat burst",
-   "2023-06": "Casual chat, earnings talk",
-   "2023-07": "Chat plus task rules questions",
-   "2025-09": "Uncategorized chatter, new member welcomes"
+   "2022-08": "Peak casual chat and off-topic",
+   "2022-09": "Chit-chat and off-topic activity",
+   "2022-10": "Chit-chat and off-topic activity",
+   "2023-04": "Largest chit-chat and off-topic burst",
+   "2023-06": "Chat, off-topic, earnings talk",
+   "2023-07": "Chat plus how-to-submit questions",
+   "2025-09": "New member onboarding wave"
   }
  }
 }
