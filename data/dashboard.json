@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-19T03:19:30+00:00",
+ "generated_at": "2026-11-20T03:05:53+00:00",
  "data_through": "Nov 19, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41446,
+ "total_messages": 41449,
  "themes_list": [
   {
    "id": "T1",
@@ -84,16 +84,16 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 128,
+     "value": 127,
      "change": -62
     },
     "active_members": {
-     "value": 33,
+     "value": 32,
      "change": -53
     },
     "new_members": {
      "value": 8,
-     "change": -62
+     "change": -58
     },
     "questions": {
      "value": 26,
@@ -105,10 +105,10 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 49,
-     "before": 34,
-     "change": 44,
-     "trend": "rising",
+     "count": 46,
+     "before": 37,
+     "change": 24,
+     "trend": "steady",
      "quotes": [
       {
        "text": "hey!! we launched a new project called MCRP-X, which is for X submissions only. submissions from other platforms haven't been brought back",
@@ -167,9 +167,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 19,
-     "before": 60,
-     "change": -68,
+     "count": 18,
+     "before": 59,
+     "change": -69,
      "trend": "fading",
      "quotes": []
     },
@@ -177,9 +177,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 14,
+     "count": 15,
      "before": 11,
-     "change": 27,
+     "change": 36,
      "trend": "rising",
      "quotes": [
       {
@@ -247,9 +247,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 6,
+     "count": 7,
      "before": 10,
-     "change": -40,
+     "change": -30,
      "trend": "fading",
      "quotes": []
     },
@@ -257,9 +257,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 4,
-     "before": 24,
-     "change": -83,
+     "count": 5,
+     "before": 23,
+     "change": -78,
      "trend": "fading",
      "quotes": [
       {
@@ -355,7 +355,7 @@
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
      "count": 1,
-     "before": 50,
+     "before": 45,
      "change": -98,
      "trend": "fading",
      "quotes": [
@@ -390,7 +390,7 @@
      "name": "Rejections, approval rates and verifier quality",
      "description": "Disputes over rejected leads with no stated reason, strict or unfair verifiers, duplicates, and tips for getting approved.",
      "count": 0,
-     "before": 14,
+     "before": 13,
      "change": -100,
      "trend": "fading",
      "quotes": [
@@ -570,20 +570,20 @@
   "90d": {
    "pulse": {
     "messages": {
-     "value": 941,
-     "change": -60
+     "value": 935,
+     "change": -61
     },
     "active_members": {
-     "value": 150,
+     "value": 145,
      "change": -89
     },
     "new_members": {
-     "value": 58,
-     "change": -95
+     "value": 57,
+     "change": -96
     },
     "questions": {
-     "value": 208,
-     "change": -3
+     "value": 205,
+     "change": -6
     }
    },
    "themes": [
@@ -636,9 +636,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 111,
-     "before": 49,
-     "change": 127,
+     "count": 110,
+     "before": 50,
+     "change": 120,
      "trend": "rising",
      "quotes": [
       {
@@ -663,9 +663,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 96,
-     "before": 102,
-     "change": -6,
+     "count": 92,
+     "before": 106,
+     "change": -13,
      "trend": "steady",
      "quotes": [
       {
@@ -699,9 +699,9 @@
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
      "count": 85,
-     "before": 112,
-     "change": -24,
-     "trend": "steady",
+     "before": 113,
+     "change": -25,
+     "trend": "fading",
      "quotes": [
       {
        "text": "Why can't I create a ticket?",
@@ -726,7 +726,7 @@
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
      "count": 46,
-     "before": 1450,
+     "before": 1451,
      "change": -97,
      "trend": "fading",
      "quotes": []
@@ -762,9 +762,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 39,
-     "before": 98,
-     "change": -60,
+     "count": 38,
+     "before": 100,
+     "change": -62,
      "trend": "fading",
      "quotes": [
       {
@@ -1007,10 +1007,10 @@
     }
    ],
    "support": {
-    "questions": 208,
+    "questions": 205,
     "by_type": {
      "faq": {
-      "count": 138,
+      "count": 135,
       "share": 66,
       "unanswered": 11
      },
@@ -1027,7 +1027,7 @@
     },
     "answered_by": {
      "staff": {
-      "count": 165,
+      "count": 162,
       "share": 79
      },
      "community": {
@@ -1036,32 +1036,32 @@
      },
      "unanswered": {
       "count": 26,
-      "share": 12
+      "share": 13
      }
     },
-    "median_wait_min": 73,
-    "median_wait_day_min": 124,
+    "median_wait_min": 69,
+    "median_wait_day_min": 123,
     "median_wait_overnight_min": 35,
-    "overnight_share": 37
+    "overnight_share": 38
    }
   },
   "1y": {
    "pulse": {
     "messages": {
-     "value": 9054,
-     "change": 130
+     "value": 9049,
+     "change": 129
     },
     "active_members": {
-     "value": 2422,
-     "change": 296
+     "value": 2420,
+     "change": 294
     },
     "new_members": {
-     "value": 2356,
-     "change": 292
+     "value": 2354,
+     "change": 290
     },
     "questions": {
-     "value": 1203,
-     "change": 155
+     "value": 1202,
+     "change": 154
     }
    },
    "themes": [
@@ -1069,9 +1069,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 3030,
-     "before": 1164,
-     "change": 160,
+     "count": 3028,
+     "before": 1167,
+     "change": 159,
      "trend": "rising",
      "quotes": []
     },
@@ -1079,8 +1079,8 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 1175,
-     "before": 671,
+     "count": 1174,
+     "before": 672,
      "change": 75,
      "trend": "rising",
      "quotes": []
@@ -1124,8 +1124,8 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 765,
-     "before": 468,
+     "count": 764,
+     "before": 470,
      "change": 63,
      "trend": "rising",
      "quotes": [
@@ -1151,9 +1151,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 518,
-     "before": 176,
-     "change": 194,
+     "count": 517,
+     "before": 177,
+     "change": 192,
      "trend": "rising",
      "quotes": [
       {
@@ -1221,9 +1221,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 413,
+     "count": 414,
      "before": 174,
-     "change": 137,
+     "change": 138,
      "trend": "rising",
      "quotes": [
       {
@@ -1388,9 +1388,9 @@
      "id": "T7",
      "name": "Payout methods, credits value and rewards",
      "description": "Discussion of redeeming credits for Nitro, gift cards, PayPal or Wise, credit-to-dollar rate, and requests for new reward options.",
-     "count": 177,
-     "before": 194,
-     "change": -9,
+     "count": 176,
+     "before": 195,
+     "change": -10,
      "trend": "steady",
      "quotes": [
       {
@@ -1493,10 +1493,10 @@
     }
    ],
    "support": {
-    "questions": 1203,
+    "questions": 1202,
     "by_type": {
      "faq": {
-      "count": 903,
+      "count": 902,
       "share": 75,
       "unanswered": 19
      },
@@ -1513,7 +1513,7 @@
     },
     "answered_by": {
      "community": {
-      "count": 198,
+      "count": 197,
       "share": 16
      },
      "unanswered": {
@@ -1534,7 +1534,7 @@
   "all": {
    "pulse": {
     "messages": {
-     "value": 41446,
+     "value": 41449,
      "change": 100
     },
     "active_members": {
@@ -1565,7 +1565,7 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 5517,
+     "count": 5518,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1585,7 +1585,7 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 1375,
+     "count": 1376,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1830,7 +1830,7 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 654,
+     "count": 655,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -2846,18 +2846,18 @@
   },
   {
    "month": "2026-11",
-   "messages": 59,
+   "messages": 62,
    "active_members": 16,
    "themes": {
     "T1": 7,
-    "T2": 4,
+    "T2": 5,
     "T5": 3,
     "T6": 2,
     "T7": 3,
     "T10": 2,
-    "T11": 1,
+    "T11": 2,
     "T12": 33,
-    "T15": 4
+    "T15": 5
    }
   }
  ],
@@ -2924,7 +2924,7 @@
    20,
    32,
    37,
-   47,
+   50,
    68,
    64
   ],
@@ -2988,7 +2988,7 @@
   },
   {
    "area": "Submission review",
-   "mentions": 78,
+   "mentions": 75,
    "negative": 60,
    "positive": 1,
    "neutral": 39
@@ -3018,7 +3018,7 @@
   },
   {
    "area": "Submission review",
-   "mentions": 669,
+   "mentions": 668,
    "negative": 47,
    "positive": 4,
    "neutral": 49
@@ -3049,8 +3049,8 @@
   "most_active": [
    {
     "name": "BlckDck",
-    "active_days": 7,
-    "messages": 11
+    "active_days": 6,
+    "messages": 9
    },
    {
     "name": "Bauxsin",
@@ -3168,7 +3168,7 @@
  },
  "earners": {
   "earners_total": 143,
-  "active_30d": 12,
+  "active_30d": 11,
   "gave_feedback_90d": 18,
   "feedback_items_90d": 34,
   "themes_vs_everyone": [
@@ -3234,7 +3234,7 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 118,
+   "messages": 117,
    "change": -62,
    "top_theme": "T12",
    "unanswered": 19
@@ -3275,14 +3275,14 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎉・events",
    "messages": 0,
    "change": null,
    "top_theme": null,
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3599,18 +3599,18 @@
  },
  "grouped_at": "2026-11-16T01:58:09+00:00",
  "tldr": {
-  "summary": "Activity fell sharply in the last 30 days: 128 messages (down 62%), 33 active members (down 53%) and 8 new members (down 62%). Conversation centered on the launch of an X-only version of the movie clip project, with other platforms not yet restored. Members also posted payout confirmations and asked about credits and withdrawal limits, including a complaint about the $5 cap while the project is paused. Payout-timing talk dropped from 82 to 22 messages and review-queue talk from 50 to 1, so the earlier backlog complaints have largely stopped. Of 26 questions, 6 (23%) got no answer, and the median wait was 96 minutes, rising to 235 minutes during the day. About 81% were FAQ-type, such as how credits work, so a pinned credits and withdrawal explainer and better daytime coverage would help.",
+  "summary": "The last 30 days were much quieter: messages fell 62% to 127, active members fell 53% to 32, and questions fell 71% to 26. Most talk was about the new X-only project (MCRP-X), with other platforms not yet restored. New-member welcomes and FAQ pointers also rose. Payout timing fell from 82 to 22 mentions and review-queue talk from 45 to 1, though a few members still asked how credits convert and objected to the $5 withdrawal cap. The team should act on support: 6 of 26 questions (23%) went unanswered, mostly FAQ-type, and the one judgment question got no reply. Median wait was 96 minutes, and daytime waits (235 min) were far longer than overnight (87 min), so daytime coverage and a pinned credits-to-dollars explainer would help.",
   "mood": "mixed",
-  "mood_reason": "Payout worries eased, but activity dropped and withdrawal-cap frustration remains.",
+  "mood_reason": "Payout thanks and launch interest, but volume down and withdrawal-cap complaints",
   "spikes": {
    "2022-07": "Casual chat and off-topic surge",
-   "2022-08": "Peak casual chat, off-topic talk",
-   "2022-09": "Chit-chat tapering off",
-   "2022-10": "Lingering casual conversation",
+   "2022-08": "Peak casual chat and off-topic",
+   "2022-09": "Casual chatter continuing, tapering",
+   "2022-10": "Fading casual and off-topic chat",
    "2023-04": "Largest casual chat burst",
-   "2023-06": "Chit-chat and earnings expectations",
-   "2023-07": "Chat plus task rules questions",
-   "2025-09": "Miscellaneous topics, onboarding wave"
+   "2023-06": "Chat plus earnings expectation questions",
+   "2023-07": "Chat and how-to-submit questions",
+   "2025-09": "Onboarding wave plus miscellaneous chatter"
   }
  }
 }
