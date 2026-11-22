@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-21T03:10:43+00:00",
+ "generated_at": "2026-11-22T02:10:03+00:00",
  "data_through": "Nov 21, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41458,
+ "total_messages": 41463,
  "themes_list": [
   {
    "id": "T1",
@@ -84,20 +84,20 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 129,
-     "change": -59
+     "value": 133,
+     "change": -58
     },
     "active_members": {
-     "value": 33,
-     "change": -49
+     "value": 32,
+     "change": -50
     },
     "new_members": {
      "value": 8,
-     "change": -58
+     "change": -53
     },
     "questions": {
-     "value": 26,
-     "change": -70
+     "value": 27,
+     "change": -69
     }
    },
    "themes": [
@@ -129,22 +129,12 @@
      ]
     },
     {
-     "id": "T1",
-     "name": "Casual chit-chat and greetings",
-     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 18,
-     "before": 54,
-     "change": -67,
-     "trend": "fading",
-     "quotes": []
-    },
-    {
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 18,
-     "before": 86,
-     "change": -79,
+     "count": 20,
+     "before": 87,
+     "change": -77,
      "trend": "fading",
      "quotes": [
       {
@@ -172,6 +162,16 @@
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1550483637248462880"
       }
      ]
+    },
+    {
+     "id": "T1",
+     "name": "Casual chit-chat and greetings",
+     "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
+     "count": 18,
+     "before": 53,
+     "change": -66,
+     "trend": "fading",
+     "quotes": []
     },
     {
      "id": "T2",
@@ -244,6 +244,33 @@
      ]
     },
     {
+     "id": "T11",
+     "name": "Support tickets and staff contact",
+     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
+     "count": 7,
+     "before": 18,
+     "change": -61,
+     "trend": "fading",
+     "quotes": [
+      {
+       "text": "Why can't I create a ticket?",
+       "who": "Leo_",
+       "kind": "member",
+       "channel": "💬・general-chat",
+       "date": "2026-06-06",
+       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
+      },
+      {
+       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
+       "who": "Senshi",
+       "kind": "staff",
+       "channel": "🌐・community-and-support",
+       "date": "2025-09-22",
+       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
+      }
+     ]
+    },
+    {
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
@@ -285,33 +312,6 @@
        "channel": "💬・general-chat",
        "date": "2026-08-15",
        "url": "https://discord.com/channels/992805709978812476/992805710419197982/1538227012705976331"
-      }
-     ]
-    },
-    {
-     "id": "T11",
-     "name": "Support tickets and staff contact",
-     "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 5,
-     "before": 21,
-     "change": -76,
-     "trend": "fading",
-     "quotes": [
-      {
-       "text": "Why can't I create a ticket?",
-       "who": "Leo_",
-       "kind": "member",
-       "channel": "💬・general-chat",
-       "date": "2026-06-06",
-       "url": "https://discord.com/channels/992805709978812476/992805710419197982/1512676634602377247"
-      },
-      {
-       "text": "# How can I contact support?\nYou can reach our support team by creating a ticket in the <#993626038007505026> channel, or you can email us directly at `support@viraltasks.com`. Our team is always happy to assist you!\n# What happens if I hav",
-       "who": "Senshi",
-       "kind": "staff",
-       "channel": "🌐・community-and-support",
-       "date": "2025-09-22",
-       "url": "https://discord.com/channels/992805709978812476/1416774405106962452/1419620102940135454"
       }
      ]
     },
@@ -529,16 +529,16 @@
     }
    ],
    "support": {
-    "questions": 26,
+    "questions": 27,
     "by_type": {
      "faq": {
-      "count": 21,
-      "share": 81,
-      "unanswered": 24
+      "count": 20,
+      "share": 74,
+      "unanswered": 20
      },
      "account": {
-      "count": 4,
-      "share": 15,
+      "count": 6,
+      "share": 22,
       "unanswered": 0
      },
      "judgment": {
@@ -548,42 +548,42 @@
      }
     },
     "answered_by": {
-     "unanswered": {
-      "count": 6,
-      "share": 23
-     },
      "staff": {
-      "count": 16,
-      "share": 62
+      "count": 18,
+      "share": 67
      },
      "community": {
       "count": 4,
       "share": 15
+     },
+     "unanswered": {
+      "count": 5,
+      "share": 19
      }
     },
     "median_wait_min": 127,
     "median_wait_day_min": 253,
-    "median_wait_overnight_min": 87,
-    "overnight_share": 58
+    "median_wait_overnight_min": 59,
+    "overnight_share": 59
    }
   },
   "90d": {
    "pulse": {
     "messages": {
-     "value": 913,
-     "change": -62
+     "value": 896,
+     "change": -63
     },
     "active_members": {
-     "value": 143,
-     "change": -89
+     "value": 140,
+     "change": -90
     },
     "new_members": {
-     "value": 54,
+     "value": 53,
      "change": -96
     },
     "questions": {
-     "value": 203,
-     "change": -7
+     "value": 205,
+     "change": -6
     }
    },
    "themes": [
@@ -591,9 +591,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 205,
-     "before": 147,
-     "change": 39,
+     "count": 208,
+     "before": 146,
+     "change": 42,
      "trend": "rising",
      "quotes": [
       {
@@ -698,9 +698,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 82,
+     "count": 84,
      "before": 114,
-     "change": -28,
+     "change": -26,
      "trend": "fading",
      "quotes": [
       {
@@ -1007,17 +1007,17 @@
     }
    ],
    "support": {
-    "questions": 203,
+    "questions": 205,
     "by_type": {
      "faq": {
       "count": 135,
-      "share": 67,
+      "share": 66,
       "unanswered": 11
      },
      "account": {
-      "count": 57,
-      "share": 28,
-      "unanswered": 16
+      "count": 59,
+      "share": 29,
+      "unanswered": 15
      },
      "judgment": {
       "count": 11,
@@ -1031,7 +1031,7 @@
       "share": 8
      },
      "staff": {
-      "count": 160,
+      "count": 162,
       "share": 79
      },
      "unanswered": {
@@ -1041,27 +1041,27 @@
     },
     "median_wait_min": 74,
     "median_wait_day_min": 124,
-    "median_wait_overnight_min": 38,
+    "median_wait_overnight_min": 36,
     "overnight_share": 37
    }
   },
   "1y": {
    "pulse": {
     "messages": {
-     "value": 9009,
+     "value": 9005,
      "change": 125
     },
     "active_members": {
-     "value": 2412,
-     "change": 287
+     "value": 2411,
+     "change": 286
     },
     "new_members": {
-     "value": 2345,
-     "change": 283
+     "value": 2344,
+     "change": 282
     },
     "questions": {
      "value": 1194,
-     "change": 148
+     "change": 147
     }
    },
    "themes": [
@@ -1069,8 +1069,8 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 3016,
-     "before": 1179,
+     "count": 3015,
+     "before": 1180,
      "change": 156,
      "trend": "rising",
      "quotes": []
@@ -1089,9 +1089,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 934,
-     "before": 176,
-     "change": 431,
+     "count": 933,
+     "before": 180,
+     "change": 418,
      "trend": "rising",
      "quotes": [
       {
@@ -1124,9 +1124,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 760,
-     "before": 474,
-     "change": 60,
+     "count": 758,
+     "before": 476,
+     "change": 59,
      "trend": "rising",
      "quotes": [
       {
@@ -1151,9 +1151,9 @@
      "id": "T3",
      "name": "Submission review turnaround and pending queue",
      "description": "Questions and complaints about how long verifications take, submissions stuck pending, and review backlog announcements.",
-     "count": 513,
-     "before": 181,
-     "change": 183,
+     "count": 512,
+     "before": 182,
+     "change": 181,
      "trend": "rising",
      "quotes": [
       {
@@ -1221,9 +1221,9 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 407,
+     "count": 409,
      "before": 181,
-     "change": 125,
+     "change": 126,
      "trend": "rising",
      "quotes": [
       {
@@ -1423,9 +1423,9 @@
      "id": "T9",
      "name": "Giveaways, events and surveys",
      "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
-     "count": 109,
-     "before": 81,
-     "change": 35,
+     "count": 108,
+     "before": 82,
+     "change": 32,
      "trend": "rising",
      "quotes": [
       {
@@ -1496,12 +1496,12 @@
     "questions": 1194,
     "by_type": {
      "faq": {
-      "count": 896,
+      "count": 894,
       "share": 75,
       "unanswered": 19
      },
      "account": {
-      "count": 248,
+      "count": 250,
       "share": 21,
       "unanswered": 26
      },
@@ -1512,13 +1512,13 @@
      }
     },
     "answered_by": {
-     "staff": {
-      "count": 747,
-      "share": 63
-     },
      "community": {
       "count": 194,
       "share": 16
+     },
+     "staff": {
+      "count": 747,
+      "share": 63
      },
      "unanswered": {
       "count": 253,
@@ -1534,7 +1534,7 @@
   "all": {
    "pulse": {
     "messages": {
-     "value": 41458,
+     "value": 41463,
      "change": 100
     },
     "active_members": {
@@ -1546,7 +1546,7 @@
      "change": 100
     },
     "questions": {
-     "value": 2238,
+     "value": 2240,
      "change": 100
     }
    },
@@ -1655,7 +1655,7 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 1172,
+     "count": 1175,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1830,7 +1830,7 @@
      "id": "T11",
      "name": "Support tickets and staff contact",
      "description": "Pointing people to create tickets, ticket problems, DMs to staff, and support email follow-ups.",
-     "count": 655,
+     "count": 657,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1987,7 +1987,7 @@
     }
    ],
    "support": {
-    "questions": 2238,
+    "questions": 2240,
     "by_type": {
      "faq": {
       "count": 1777,
@@ -1995,7 +1995,7 @@
       "unanswered": 20
      },
      "account": {
-      "count": 384,
+      "count": 386,
       "share": 17,
       "unanswered": 24
      },
@@ -2007,7 +2007,7 @@
     },
     "answered_by": {
      "staff": {
-      "count": 1251,
+      "count": 1253,
       "share": 56
      },
      "unanswered": {
@@ -2846,16 +2846,16 @@
   },
   {
    "month": "2026-11",
-   "messages": 71,
+   "messages": 76,
    "active_members": 17,
    "themes": {
     "T1": 9,
     "T2": 5,
     "T5": 6,
-    "T6": 2,
+    "T6": 5,
     "T7": 3,
     "T10": 2,
-    "T11": 2,
+    "T11": 4,
     "T12": 37,
     "T15": 5
    }
@@ -2882,7 +2882,7 @@
    18,
    9,
    32,
-   60,
+   59,
    131,
    117
   ],
@@ -2950,11 +2950,11 @@
    19,
    17,
    22,
-   23,
+   24,
    30,
    52,
    67,
-   65
+   69
   ],
   [
    77,
@@ -2974,9 +2974,9 @@
  "product_90d": [
   {
    "area": "Payouts",
-   "mentions": 192,
-   "negative": 9,
-   "positive": 34,
+   "mentions": 195,
+   "negative": 10,
+   "positive": 33,
    "neutral": 57
   },
   {
@@ -3011,7 +3011,7 @@
  "product_1y": [
   {
    "area": "Payouts",
-   "mentions": 898,
+   "mentions": 899,
    "negative": 15,
    "positive": 23,
    "neutral": 62
@@ -3053,6 +3053,11 @@
     "messages": 9
    },
    {
+    "name": "Daytime",
+    "active_days": 4,
+    "messages": 7
+   },
+   {
     "name": "Bauxsin",
     "active_days": 3,
     "messages": 5
@@ -3061,11 +3066,6 @@
     "name": "vikas",
     "active_days": 3,
     "messages": 5
-   },
-   {
-    "name": "Daytime",
-    "active_days": 3,
-    "messages": 4
    },
    {
     "name": "Malo",
@@ -3175,7 +3175,7 @@
    {
     "theme": "Payout timing and delays",
     "earners": 25,
-    "everyone": 20
+    "everyone": 22
    },
    {
     "theme": "New projects, announcements and roles",
@@ -3184,13 +3184,13 @@
    },
    {
     "theme": "Rejections, approval rates and verifier quality",
-    "earners": 6,
+    "earners": 7,
     "everyone": 5
    },
    {
     "theme": "Casual chit-chat and greetings",
     "earners": 14,
-    "everyone": 16
+    "everyone": 17
    },
    {
     "theme": "Platform bugs, outages and account access",
@@ -3234,8 +3234,8 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 120,
-   "change": -58,
+   "messages": 124,
+   "change": -56,
    "top_theme": "T12",
    "unanswered": 19
   },
@@ -3247,13 +3247,6 @@
    "unanswered": null
   },
   {
-   "channel": "🚨・announcements",
-   "messages": 2,
-   "change": -75,
-   "top_theme": "T15",
-   "unanswered": null
-  },
-  {
    "channel": "⚡・viral-tasks",
    "messages": 2,
    "change": 100,
@@ -3261,17 +3254,17 @@
    "unanswered": null
   },
   {
-   "channel": "📜・community-guidelines",
-   "messages": 1,
-   "change": 100,
+   "channel": "🚨・announcements",
+   "messages": 2,
+   "change": -75,
    "top_theme": "T15",
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
-   "top_theme": null,
+   "channel": "📜・community-guidelines",
+   "messages": 1,
+   "change": 100,
+   "top_theme": "T15",
    "unanswered": null
   },
   {
@@ -3283,6 +3276,13 @@
   },
   {
    "channel": "🎉・events",
+   "messages": 0,
+   "change": null,
+   "top_theme": null,
+   "unanswered": null
+  },
+  {
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3599,18 +3599,18 @@
  },
  "grouped_at": "2026-11-16T01:58:09+00:00",
  "tldr": {
-  "summary": "Activity fell sharply: messages dropped 59% to 129, active members fell 49% to 33, and new members fell 58% to 8. The main topic was the launch of an X-only movie clip project, with announcements and roles rising from 36 to 50 mentions, along with the news that submissions from other platforms have not returned. Payout timing talk fell from 86 to 18 mentions and review-queue talk from 39 to none, and members mostly confirmed receiving payouts. Questions fell 70% to 26, and 81% were basic FAQ items such as how to earn credits and what they are worth. Six questions (23%) went unanswered, including the only judgment call, median wait was 127 minutes, and daytime waits (253 min) were much longer than overnight (87 min). The team should pin clear answers on credits and the 500 credits = $5 rate, tighten daytime coverage, and explain the $5 withdrawal cap and the pause on other platforms, since a member has questioned them.",
+  "summary": "Activity roughly halved in the last 30 days: 133 messages (down 58%), 32 active members (down 50%), 8 new members (down 53%) and 27 questions (down 69%). Conversation centered on the launch of a new X-only project and its announcements, which rose to 50 messages from 36. Payout timing talk fell from 87 to 20 messages, and review-queue talk dropped from 39 to none. Of the 27 questions, 5 went unanswered (4 FAQ-type, 1 judgment call), and median wait was 127 minutes, slower by day (253 min) than overnight (59 min). The team should add daytime coverage, clarify that other platforms are not yet back, explain the $5 withdrawal cap and how credits are earned, and check why some members cannot create tickets.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks and launch interest, but sharp activity drop and withdrawal complaints",
+  "mood_reason": "Payout worries eased, but activity halved and confusion over the pause persists.",
   "spikes": {
-   "2022-07": "Early casual and off-topic chat surge",
-   "2022-08": "Peak casual chat and off-topic talk",
-   "2022-09": "Chat tapering after summer peak",
-   "2022-10": "Lingering casual and off-topic chat",
-   "2023-04": "Large casual chat burst",
-   "2023-06": "Casual chat plus earnings talk",
-   "2023-07": "Chat and task-rules questions",
-   "2025-09": "Miscellaneous topics and new member welcomes"
+   "2022-07": "Heavy casual chat and off-topic",
+   "2022-08": "Peak chit-chat and off-topic banter",
+   "2022-09": "Chit-chat and off-topic continued",
+   "2022-10": "Fading general chatter",
+   "2023-04": "Massive chit-chat surge, likely event",
+   "2023-06": "Chit-chat plus earnings talk",
+   "2023-07": "Chit-chat and task rules questions",
+   "2025-09": "New member wave and onboarding"
   }
  }
 }
