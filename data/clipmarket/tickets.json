@@ -3076,5 +3076,32 @@
   "archived_at": "2026-11-20T01:44:02.055000+00:00",
   "last_message_id": "1573151903251046404",
   "messages": 15
+ },
+ "1573853435688648855": {
+  "name": "certifiedgabbyyy",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-22T00:12:07.452000+00:00",
+  "last_message_id": "1573853547647209624",
+  "messages": 6
+ },
+ "1573853240364241008": {
+  "name": "certifiedgabbyyy",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-22T00:11:35.044000+00:00",
+  "last_message_id": "1573853412683157575",
+  "messages": 6
+ },
+ "1560992561403797644": {
+  "name": "krishna_br",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-21T14:56:42.823000+00:00",
+  "last_message_id": "1562840165163081898",
+  "messages": 57
  }
 }
