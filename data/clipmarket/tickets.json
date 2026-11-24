@@ -3103,5 +3103,14 @@
   "archived_at": "2026-11-21T14:56:42.823000+00:00",
   "last_message_id": "1562840165163081898",
   "messages": 57
+ },
+ "1572397484997738546": {
+  "name": "mngysh",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-11-23T14:16:32.070000+00:00",
+  "last_message_id": "1574428436871520307",
+  "messages": 26
  }
 }
