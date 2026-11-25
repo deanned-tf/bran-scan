@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T23:34:20+00:00",
+ "generated_at": "2026-11-25T04:52:59+00:00",
  "data_through": "Nov 24, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41468,
@@ -3268,7 +3268,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎉・events",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3282,7 +3282,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3720,18 +3720,18 @@
  },
  "grouped_at": "2026-11-23T02:40:18+00:00",
  "tldr": {
-  "summary": "Activity fell sharply versus the prior 30 days: 126 messages (down 58%), 31 active members (down 52%) and 9 new members (down 44%). Most conversation was about the new X-only project and announcements, which held steady, while welcome and onboarding posts and task-rule questions rose slightly. Payout timing talk dropped from 81 to 16 messages and review-queue talk from 36 to zero, though some members still raised the withdrawal cap while the project is paused, how credits convert to money, and trouble creating a ticket. Of 27 questions, mostly FAQ-type, 5 went unanswered, and daytime replies took a median of 260 minutes against 80 overnight, so the team should add daytime coverage, pin a clear credits explanation, and check that ticket creation works.",
+  "summary": "Over the last 30 days the community mostly discussed new projects and announcements, especially the launch of an X-only mini project (other platforms are not yet back), and welcome and onboarding messages rose. Overall activity fell sharply: messages are down 58% to 126, active members down 52% to 31, new members down 44% to 9, and questions down 67% to 27. Payout timing talk dropped from 81 to 16 mentions and review-queue talk from 36 to 0, so earlier backlog complaints seem to have eased. The remaining questions are about earning credits, the withdrawal cap while projects are paused, and creating support tickets. About 74% of questions are FAQ-type, 5 went unanswered (including the only judgment question), and the median wait is 260 minutes in the daytime versus 80 overnight, so the team should pin clear FAQ answers on credits and tickets and check daytime coverage.",
   "mood": "mixed",
-  "mood_reason": "Payout complaints eased, but activity dropped and some confusion remains.",
+  "mood_reason": "Payout complaints eased, but activity and questions dropped sharply",
   "spikes": {
    "2022-07": "Casual chat and off-topic surge",
-   "2022-08": "Peak chit-chat and off-topic volume",
-   "2022-09": "Casual chat and off-topic surge",
-   "2022-10": "Chit-chat and off-topic activity",
-   "2023-04": "Largest chit-chat and off-topic burst",
-   "2023-06": "Chat plus earnings expectations",
-   "2023-07": "Chat and task rules questions",
-   "2025-09": "Onboarding wave, mixed topics"
+   "2022-08": "Peak casual chat and off-topic",
+   "2022-09": "Chat activity tapering off",
+   "2022-10": "Lingering casual chat activity",
+   "2023-04": "Largest casual chat burst",
+   "2023-06": "Earnings expectations discussion",
+   "2023-07": "Task rules and submission questions",
+   "2025-09": "New member wave and onboarding"
   }
  }
 }
