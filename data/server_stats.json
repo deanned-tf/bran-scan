@@ -1,20 +1,12 @@
 {
  "server": "Viral Tasks | Earn from Brand Research",
- "generated_at": "2026-11-18T05:58:14+00:00",
- "members_total": 2597,
- "members_reported_by_discord": 2604,
+ "generated_at": "2026-11-20T04:18:03+00:00",
+ "members_total": 2595,
+ "members_reported_by_discord": 2602,
  "online_now": 74,
- "new_members_14d": 26,
- "new_members_prev_14d": 18,
+ "new_members_14d": 20,
+ "new_members_prev_14d": 22,
  "joins_by_day": [
-  {
-   "day": "2026-11-05",
-   "joins": 6
-  },
-  {
-   "day": "2026-11-06",
-   "joins": 1
-  },
   {
    "day": "2026-11-07",
    "joins": 0
@@ -61,18 +53,18 @@
   },
   {
    "day": "2026-11-18",
-   "joins": 4
+   "joins": 5
+  },
+  {
+   "day": "2026-11-19",
+   "joins": 1
+  },
+  {
+   "day": "2026-11-20",
+   "joins": 0
   }
  ],
  "messages_by_day": [
-  {
-   "day": "2026-11-05",
-   "messages": 3
-  },
-  {
-   "day": "2026-11-06",
-   "messages": 0
-  },
   {
    "day": "2026-11-07",
    "messages": 3
@@ -119,21 +111,21 @@
   },
   {
    "day": "2026-11-18",
-   "messages": 2
+   "messages": 4
+  },
+  {
+   "day": "2026-11-19",
+   "messages": 5
+  },
+  {
+   "day": "2026-11-20",
+   "messages": 0
   }
  ],
- "active_members_30d": 37,
- "active_members_14d": 12,
- "messages_30d": 146,
+ "active_members_30d": 32,
+ "active_members_14d": 14,
+ "messages_30d": 126,
  "top_members": [
-  {
-   "name": "BlckDck",
-   "kind": "member",
-   "msgs_30d": 12,
-   "msgs_14d": 0,
-   "top_channel": "💬・general-chat",
-   "last_active": "2026-11-02"
-  },
   {
    "name": "Andrew",
    "kind": "member",
@@ -141,6 +133,14 @@
    "msgs_14d": 4,
    "top_channel": "💬・general-chat",
    "last_active": "2026-11-16"
+  },
+  {
+   "name": "BlckDck",
+   "kind": "member",
+   "msgs_30d": 9,
+   "msgs_14d": 0,
+   "top_channel": "💬・general-chat",
+   "last_active": "2026-11-02"
   },
   {
    "name": "Rai💗",
@@ -151,6 +151,14 @@
    "last_active": "2026-10-28"
   },
   {
+   "name": "Vikas",
+   "kind": "member",
+   "msgs_30d": 5,
+   "msgs_14d": 5,
+   "top_channel": "💬・general-chat",
+   "last_active": "2026-11-18"
+  },
+  {
    "name": "Bauxsin",
    "kind": "member",
    "msgs_30d": 5,
@@ -159,44 +167,12 @@
    "last_active": "2026-11-16"
   },
   {
-   "name": "Brbsgln",
-   "kind": "member",
-   "msgs_30d": 5,
-   "msgs_14d": 0,
-   "top_channel": "💬・general-chat",
-   "last_active": "2026-10-31"
-  },
-  {
    "name": "Daytime",
    "kind": "member",
    "msgs_30d": 4,
-   "msgs_14d": 4,
+   "msgs_14d": 2,
    "top_channel": "💬・general-chat",
    "last_active": "2026-11-14"
-  },
-  {
-   "name": "Vikas",
-   "kind": "member",
-   "msgs_30d": 4,
-   "msgs_14d": 4,
-   "top_channel": "💬・general-chat",
-   "last_active": "2026-11-09"
-  },
-  {
-   "name": "friasha",
-   "kind": "member",
-   "msgs_30d": 3,
-   "msgs_14d": 0,
-   "top_channel": "💬・general-chat",
-   "last_active": "2026-10-26"
-  },
-  {
-   "name": "Wael",
-   "kind": "member",
-   "msgs_30d": 3,
-   "msgs_14d": 0,
-   "top_channel": "💬・general-chat",
-   "last_active": "2026-10-27"
   },
   {
    "name": "Cristine",
@@ -239,30 +215,54 @@
    "last_active": "2026-11-09"
   },
   {
-   "name": "CalebbbbZayan",
+   "name": "Wael",
    "kind": "member",
    "msgs_30d": 2,
    "msgs_14d": 0,
    "top_channel": "💬・general-chat",
-   "last_active": "2026-10-19"
+   "last_active": "2026-10-27"
+  },
+  {
+   "name": "cravby",
+   "kind": "member",
+   "msgs_30d": 2,
+   "msgs_14d": 0,
+   "top_channel": "💬・general-chat",
+   "last_active": "2026-10-28"
+  },
+  {
+   "name": "MrKnight",
+   "kind": "member",
+   "msgs_30d": 1,
+   "msgs_14d": 1,
+   "top_channel": "💬・general-chat",
+   "last_active": "2026-11-14"
+  },
+  {
+   "name": "Charles",
+   "kind": "member",
+   "msgs_30d": 1,
+   "msgs_14d": 1,
+   "top_channel": "💬・general-chat",
+   "last_active": "2026-11-15"
   }
  ],
  "team": [
   {
    "name": "Xerster",
    "kind": "staff",
-   "msgs_30d": 35,
+   "msgs_30d": 31,
    "msgs_14d": 10,
    "top_channel": "💬・general-chat",
-   "last_active": "2026-11-17"
+   "last_active": "2026-11-18"
   },
   {
    "name": "Senshi",
    "kind": "staff",
-   "msgs_30d": 18,
-   "msgs_14d": 13,
+   "msgs_30d": 20,
+   "msgs_14d": 16,
    "top_channel": "💬・general-chat",
-   "last_active": "2026-11-16"
+   "last_active": "2026-11-19"
   },
   {
    "name": "LostInDevelopment™",
@@ -273,7 +273,7 @@
    "last_active": "2026-10-21"
   },
   {
-   "name": "Lostinskies Alt",
+   "name": "Max027",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -297,7 +297,15 @@
    "last_active": null
   },
   {
-   "name": "frank257.",
+   "name": "Lostinskies Alt",
+   "kind": "staff",
+   "msgs_30d": 0,
+   "msgs_14d": 0,
+   "top_channel": null,
+   "last_active": null
+  },
+  {
+   "name": "Senshi",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -321,15 +329,7 @@
    "last_active": null
   },
   {
-   "name": "Max027",
-   "kind": "staff",
-   "msgs_30d": 0,
-   "msgs_14d": 0,
-   "top_channel": null,
-   "last_active": null
-  },
-  {
-   "name": "Senshi",
+   "name": "frank257.",
    "kind": "staff",
    "msgs_30d": 0,
    "msgs_14d": 0,
@@ -339,14 +339,14 @@
  ],
  "member_list_readable": true,
  "stay": {
-  "median_days": 128,
-  "average_days": 216,
-  "active_median_days": 100,
+  "median_days": 130,
+  "average_days": 217,
+  "active_median_days": 97,
   "buckets": [
    {
     "label": "Under 1 week",
-    "members": 14,
-    "active": 1
+    "members": 12,
+    "active": 2
    },
    {
     "label": "1–4 weeks",
@@ -355,31 +355,31 @@
    },
    {
     "label": "1–3 months",
-    "members": 212,
-    "active": 9
+    "members": 189,
+    "active": 8
    },
    {
     "label": "3–6 months",
-    "members": 1190,
-    "active": 7
+    "members": 1213,
+    "active": 4
    },
    {
     "label": "6–12 months",
-    "members": 731,
-    "active": 7
+    "members": 729,
+    "active": 6
    },
    {
     "label": "Over a year",
-    "members": 416,
-    "active": 8
+    "members": 418,
+    "active": 7
    }
   ],
   "churn": {
-   "since": "2026-11-13",
-   "were_here": 2592,
-   "left": 7,
-   "left_pct": 0.3,
-   "joined_and_stayed": 12
+   "since": "2026-11-18",
+   "were_here": 2597,
+   "left": 4,
+   "left_pct": 0.2,
+   "joined_and_stayed": 2
   },
   "churn_history": [
    {
@@ -402,6 +402,13 @@
     "left": 7,
     "left_pct": 0.3,
     "joined_and_stayed": 12
+   },
+   {
+    "since": "2026-11-18",
+    "were_here": 2597,
+    "left": 4,
+    "left_pct": 0.2,
+    "joined_and_stayed": 2
    }
   ]
  },
@@ -409,44 +416,44 @@
   "support": {
    "weeks": [
     {
-     "questions": 5,
+     "questions": 9,
      "team_answered_pct": 100,
      "anyone_answered_pct": 100,
      "unanswered_pct": 0,
-     "median_team_reply_min": 235,
-     "within_1h_pct": 20,
-     "start": "2026-11-11",
-     "end": "2026-11-18"
+     "median_team_reply_min": 254,
+     "within_1h_pct": 22,
+     "start": "2026-11-13",
+     "end": "2026-11-20"
     },
     {
-     "questions": 3,
+     "questions": 2,
      "team_answered_pct": 100,
+     "anyone_answered_pct": 100,
+     "unanswered_pct": 0,
+     "median_team_reply_min": 1220,
+     "within_1h_pct": 0,
+     "start": "2026-11-06",
+     "end": "2026-11-13"
+    },
+    {
+     "questions": 2,
+     "team_answered_pct": 50,
      "anyone_answered_pct": 100,
      "unanswered_pct": 0,
      "median_team_reply_min": 592,
      "within_1h_pct": 0,
-     "start": "2026-11-04",
-     "end": "2026-11-11"
+     "start": "2026-10-30",
+     "end": "2026-11-06"
     },
     {
-     "questions": 1,
-     "team_answered_pct": 0,
+     "questions": 7,
+     "team_answered_pct": 100,
      "anyone_answered_pct": 100,
      "unanswered_pct": 0,
-     "median_team_reply_min": null,
-     "within_1h_pct": 0,
-     "start": "2026-10-28",
-     "end": "2026-11-04"
-    },
-    {
-     "questions": 9,
-     "team_answered_pct": 89,
-     "anyone_answered_pct": 100,
-     "unanswered_pct": 0,
-     "median_team_reply_min": 168,
-     "within_1h_pct": 22,
-     "start": "2026-10-21",
-     "end": "2026-10-28"
+     "median_team_reply_min": 181,
+     "within_1h_pct": 29,
+     "start": "2026-10-23",
+     "end": "2026-10-30"
     }
    ],
    "unanswered_7d": 0,
@@ -455,28 +462,28 @@
    "waiting_under_12h": 0,
    "chases_7d": 0,
    "chasing_members_7d": 0,
-   "labels_through": "2026-11-17T22:52:37"
+   "labels_through": "2026-11-19T10:59:46"
   },
   "coverage": [
    {
     "hour": 0,
-    "member_msgs": 6,
-    "team_msgs": 7,
+    "member_msgs": 4,
+    "team_msgs": 6,
     "questions": 1,
     "team_answered_pct": null
    },
    {
     "hour": 1,
-    "member_msgs": 9,
+    "member_msgs": 7,
     "team_msgs": 7,
-    "questions": 2,
+    "questions": 1,
     "team_answered_pct": null
    },
    {
     "hour": 2,
-    "member_msgs": 3,
+    "member_msgs": 2,
     "team_msgs": 3,
-    "questions": 3,
+    "questions": 2,
     "team_answered_pct": null
    },
    {
@@ -489,7 +496,7 @@
    {
     "hour": 4,
     "member_msgs": 2,
-    "team_msgs": 4,
+    "team_msgs": 1,
     "questions": 0,
     "team_answered_pct": null
    },
@@ -497,26 +504,26 @@
     "hour": 5,
     "member_msgs": 3,
     "team_msgs": 3,
-    "questions": 0,
+    "questions": 1,
     "team_answered_pct": null
    },
    {
     "hour": 6,
     "member_msgs": 3,
     "team_msgs": 2,
-    "questions": 1,
+    "questions": 2,
     "team_answered_pct": null
    },
    {
     "hour": 7,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "team_answered_pct": null
    },
    {
     "hour": 8,
-    "member_msgs": 2,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "team_answered_pct": null
@@ -532,7 +539,7 @@
     "hour": 10,
     "member_msgs": 2,
     "team_msgs": 1,
-    "questions": 0,
+    "questions": 1,
     "team_answered_pct": null
    },
    {
@@ -558,21 +565,21 @@
    },
    {
     "hour": 14,
+    "member_msgs": 0,
+    "team_msgs": 0,
+    "questions": 0,
+    "team_answered_pct": null
+   },
+   {
+    "hour": 15,
     "member_msgs": 1,
     "team_msgs": 0,
     "questions": 1,
     "team_answered_pct": null
    },
    {
-    "hour": 15,
-    "member_msgs": 2,
-    "team_msgs": 0,
-    "questions": 2,
-    "team_answered_pct": null
-   },
-   {
     "hour": 16,
-    "member_msgs": 3,
+    "member_msgs": 2,
     "team_msgs": 0,
     "questions": 2,
     "team_answered_pct": null
@@ -580,20 +587,20 @@
    {
     "hour": 17,
     "member_msgs": 2,
-    "team_msgs": 1,
+    "team_msgs": 0,
     "questions": 1,
     "team_answered_pct": null
    },
    {
     "hour": 18,
-    "member_msgs": 8,
-    "team_msgs": 5,
+    "member_msgs": 5,
+    "team_msgs": 8,
     "questions": 1,
     "team_answered_pct": null
    },
    {
     "hour": 19,
-    "member_msgs": 4,
+    "member_msgs": 3,
     "team_msgs": 1,
     "questions": 1,
     "team_answered_pct": null
@@ -601,7 +608,7 @@
    {
     "hour": 20,
     "member_msgs": 9,
-    "team_msgs": 7,
+    "team_msgs": 8,
     "questions": 1,
     "team_answered_pct": null
    },
@@ -614,9 +621,9 @@
    },
    {
     "hour": 22,
-    "member_msgs": 8,
-    "team_msgs": 3,
-    "questions": 3,
+    "member_msgs": 5,
+    "team_msgs": 2,
+    "questions": 2,
     "team_answered_pct": null
    },
    {
@@ -743,32 +750,32 @@
    {
     "dow": 0,
     "hour": 14,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
-    "questions": 1,
+    "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 15,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
-    "questions": 1,
+    "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 16,
-    "member_msgs": 2,
+    "member_msgs": 0,
     "team_msgs": 0,
-    "questions": 1,
+    "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 0,
     "hour": 17,
     "member_msgs": 0,
-    "team_msgs": 1,
+    "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
    },
@@ -783,7 +790,7 @@
    {
     "dow": 0,
     "hour": 19,
-    "member_msgs": 2,
+    "member_msgs": 1,
     "team_msgs": 1,
     "questions": 0,
     "no_team_reply": 0
@@ -807,10 +814,10 @@
    {
     "dow": 0,
     "hour": 22,
-    "member_msgs": 7,
+    "member_msgs": 4,
     "team_msgs": 0,
-    "questions": 2,
-    "no_team_reply": 1
+    "questions": 1,
+    "no_team_reply": 0
    },
    {
     "dow": 0,
@@ -823,25 +830,25 @@
    {
     "dow": 1,
     "hour": 0,
-    "member_msgs": 4,
-    "team_msgs": 4,
+    "member_msgs": 2,
+    "team_msgs": 3,
     "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 1,
     "hour": 1,
-    "member_msgs": 2,
+    "member_msgs": 0,
     "team_msgs": 0,
-    "questions": 1,
+    "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 1,
     "hour": 2,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
-    "questions": 1,
+    "questions": 0,
     "no_team_reply": 0
    },
    {
@@ -856,14 +863,14 @@
     "dow": 1,
     "hour": 4,
     "member_msgs": 1,
-    "team_msgs": 3,
+    "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
    },
    {
     "dow": 1,
     "hour": 5,
-    "member_msgs": 3,
+    "member_msgs": 2,
     "team_msgs": 2,
     "questions": 0,
     "no_team_reply": 0
@@ -879,7 +886,7 @@
    {
     "dow": 1,
     "hour": 7,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
@@ -887,7 +894,7 @@
    {
     "dow": 1,
     "hour": 8,
-    "member_msgs": 2,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
@@ -903,7 +910,7 @@
    {
     "dow": 1,
     "hour": 10,
-    "member_msgs": 1,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
@@ -967,7 +974,7 @@
    {
     "dow": 1,
     "hour": 18,
-    "member_msgs": 3,
+    "member_msgs": 0,
     "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
@@ -1000,7 +1007,7 @@
     "dow": 1,
     "hour": 22,
     "member_msgs": 0,
-    "team_msgs": 1,
+    "team_msgs": 0,
     "questions": 0,
     "no_team_reply": 0
    },
@@ -1065,7 +1072,7 @@
     "hour": 6,
     "member_msgs": 1,
     "team_msgs": 1,
-    "questions": 0,
+    "questions": 1,
     "no_team_reply": 0
    },
    {
@@ -1143,9 +1150,9 @@
    {
     "dow": 2,
     "hour": 16,
-    "member_msgs": 0,
+    "member_msgs": 1,
     "team_msgs": 0,
-    "questions": 0,
+    "questions": 1,
     "no_team_reply": 0
    },
    {
@@ -1176,7 +1183,7 @@
     "dow": 2,
     "hour": 20,
     "member_msgs": 0,
-    "team_msgs": 0,
+    "team_msgs": 1,
     "questions": 0,
     "no_team_reply": 0
    },
@@ -1247,9 +1254,9 @@
    {
     "dow": 3,
     "hour": 5,
-    "member_msgs": 0,
+    "member_msgs": 1,
     "team_msgs": 0,
-    "questions": 0,
+    "questions": 1,
     "no_team_reply": 0
    },
    {
@@ -1287,9 +1294,9 @@
    {
     "dow": 3,
     "hour": 10,
-    "member_msgs": 0,
+    "member_msgs": 1,
     "team_msgs": 1,
-    "questions": 0,
+    "questions": 1,
     "no_team_reply": 0
    },
    {
@@ -1352,7 +1359,7 @@
     "dow": 3,
     "hour": 18,
     "member_msgs": 0,
-    "team_msgs": 0,
+    "team_msgs": 3,
     "questions": 0,
     "no_team_reply": 0
    },
