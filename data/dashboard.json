@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T04:07:27+00:00",
+ "generated_at": "2026-11-27T04:12:15+00:00",
  "data_through": "Nov 25, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41469,
@@ -3268,7 +3268,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3282,7 +3282,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3720,18 +3720,18 @@
  },
  "grouped_at": "2026-11-23T02:40:18+00:00",
  "tldr": {
-  "summary": "Activity fell sharply over the last 30 days: messages dropped 60% to 115, active members 54% to 28, new members 50% to 8, and questions 72% to 23. Most conversation was about the new X-only project (MCRP-X) and the fact that submissions from other platforms haven't returned. There were also payout confirmations, plus some confusion about how credits convert and about the $5 withdrawal cap during the pause. Payout-timing talk fell from 84 to 13 messages and review-queue talk from 30 to 0, so the earlier backlog complaints appear to have eased. Of 23 questions, 5 (22%) went unanswered, and the median wait was 87 minutes, but it was 265 minutes for daytime questions even though 74% of questions came in overnight. The team should cover daytime support, answer the unanswered judgment question, and post a clear explanation of credits-to-dollars (500 credits = $5), the withdrawal cap, and the ticket-creation problem.",
+  "summary": "Activity fell sharply in the last 30 days: 115 messages (down 60%), 28 active members (down 54%) and 8 new members (down 50%). Most talk was about the new X-only project MCRP-X and the fact that other platforms haven't returned. Payout timing (13 messages, from 84) and review turnaround (0, from 30) nearly vanished as topics, though a few members objected to the $5 withdrawal cap while the project is paused and asked why they have no credits after submitting. Support questions fell 72% to 23, but 5 (22%) went unanswered, including the only judgment question. Median wait was 87 minutes, and daytime waits (265 min) were far longer than overnight (80 min). The team should check why some members can't create tickets, answer the withdrawal cap and credits questions in the FAQ, and improve daytime coverage.",
   "mood": "mixed",
-  "mood_reason": "Payout thanks offset by credit and withdrawal-cap confusion",
+  "mood_reason": "Payouts arriving and thanks given, but complaints about the pause, cap and tickets",
   "spikes": {
-   "2022-07": "Heavy casual chatter, off-topic talk",
-   "2022-08": "Peak casual and off-topic chat",
-   "2022-09": "Chat cooling after summer peak",
-   "2022-10": "Residual casual and off-topic chat",
-   "2023-04": "Largest burst of casual chatter",
-   "2023-06": "Chat plus earnings expectations questions",
-   "2023-07": "Chat and task rules questions",
-   "2025-09": "Miscellaneous talk and member onboarding"
+   "2022-07": "Early casual chat surge",
+   "2022-08": "Peak greetings and off-topic chat",
+   "2022-09": "Chat continuing after peak",
+   "2022-10": "Chatter tapering off",
+   "2023-04": "Huge casual and off-topic burst",
+   "2023-06": "Smaller chat, earnings expectations",
+   "2023-07": "Chatter plus submission rule questions",
+   "2025-09": "Welcomes and miscellaneous chat"
   }
  }
 }
