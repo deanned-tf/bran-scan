@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T03:52:05+00:00",
+ "generated_at": "2026-11-29T03:00:41+00:00",
  "data_through": "Nov 25, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41469,
@@ -3268,7 +3268,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎉・events",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3282,7 +3282,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3720,18 +3720,18 @@
  },
  "grouped_at": "2026-11-23T02:40:18+00:00",
  "tldr": {
-  "summary": "Over the last 30 days the community mostly discussed new projects and announcements, mainly the launch of an X-only movie clip project while submissions from other platforms remain paused. Activity fell sharply against the prior 30 days: messages down 60% to 115, active members down 54% to 28, new members down 50% to 8, and questions down 72% to 23. Payout timing talk dropped from 84 to 13 messages and review-queue talk from 30 to 0, but a few members still complained about the $5 withdrawal cap during the pause and about not seeing credits after submitting. Five of 23 questions (22%) went unanswered, including the only judgment-type question, and daytime median wait (265 min) was far worse than overnight (80 min), so the team should improve daytime coverage, look into a report that a member couldn't create a ticket, and clarify the pause, the withdrawal cap and how credits are earned.",
+  "summary": "Conversation in the last 30 days centered on the launch of the X-only movie clip project and related announcements (47 messages, steady). Overall activity fell sharply: messages dropped 60% to 115, active members 54% to 28, new members 50% to 8, and questions 72% to 23. Payout timing complaints fell from 84 messages to 13 and review-queue talk disappeared, but members are still asking how to get credits, why they can't create a ticket, and why withdrawals are capped during the project pause. Of 23 questions, 5 went unanswered (including the one judgment question and 4 of 16 FAQ questions). Daytime replies are slow, with a median wait of about 265 minutes versus 80 overnight, so the team should add daytime coverage, check that ticket creation works, and post a clear note on the credits and withdrawal cap.",
   "mood": "mixed",
-  "mood_reason": "Payout worries eased, but activity and engagement fell sharply",
+  "mood_reason": "Payout complaints fading, but activity and engagement sharply down",
   "spikes": {
-   "2022-07": "Early chit-chat surge",
-   "2022-08": "Peak casual and off-topic chatter",
-   "2022-09": "Chatter tapering after peak",
-   "2022-10": "Chatter continuing to fade",
-   "2023-04": "Largest chit-chat burst, likely event",
-   "2023-06": "Smaller chatter, earnings talk",
-   "2023-07": "Chatter plus task rules questions",
-   "2025-09": "New member influx, onboarding"
+   "2022-07": "Early casual chat surge",
+   "2022-08": "Peak chit-chat and off-topic talk",
+   "2022-09": "Casual chat tapering off",
+   "2022-10": "Lingering chit-chat and off-topic",
+   "2023-04": "Huge burst of casual chat",
+   "2023-06": "Chit-chat plus earnings expectations",
+   "2023-07": "Chat and task rules questions",
+   "2025-09": "New member onboarding wave"
   }
  }
 }
