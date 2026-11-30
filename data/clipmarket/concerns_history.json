@@ -858,5 +858,223 @@
    "rank": 36,
    "reach": 0
   }
+ },
+ "2026-11-30": {
+  "C12": {
+   "status": "recurring",
+   "score": 78,
+   "rank": 1,
+   "reach": 28
+  },
+  "C4": {
+   "status": "recurring",
+   "score": 71,
+   "rank": 2,
+   "reach": 26
+  },
+  "C26": {
+   "status": "recurring",
+   "score": 70,
+   "rank": 3,
+   "reach": 27
+  },
+  "C20": {
+   "status": "recurring",
+   "score": 67,
+   "rank": 4,
+   "reach": 13
+  },
+  "C5": {
+   "status": "recurring",
+   "score": 64,
+   "rank": 5,
+   "reach": 8
+  },
+  "C1": {
+   "status": "recurring",
+   "score": 61,
+   "rank": 6,
+   "reach": 15
+  },
+  "C11": {
+   "status": "recurring",
+   "score": 58,
+   "rank": 7,
+   "reach": 20
+  },
+  "C16": {
+   "status": "quiet",
+   "score": 58,
+   "rank": 8,
+   "reach": 11
+  },
+  "C31": {
+   "status": "unanswered",
+   "score": 55,
+   "rank": 9,
+   "reach": 14
+  },
+  "C10": {
+   "status": "recurring",
+   "score": 55,
+   "rank": 10,
+   "reach": 11
+  },
+  "C27": {
+   "status": "quiet",
+   "score": 54,
+   "rank": 11,
+   "reach": 6
+  },
+  "C14": {
+   "status": "recurring",
+   "score": 53,
+   "rank": 12,
+   "reach": 6
+  },
+  "C17": {
+   "status": "recurring",
+   "score": 52,
+   "rank": 13,
+   "reach": 9
+  },
+  "C15": {
+   "status": "quiet",
+   "score": 47,
+   "rank": 14,
+   "reach": 5
+  },
+  "C7": {
+   "status": "quiet",
+   "score": 44,
+   "rank": 15,
+   "reach": 3
+  },
+  "C23": {
+   "status": "recurring",
+   "score": 44,
+   "rank": 16,
+   "reach": 3
+  },
+  "C8": {
+   "status": "unanswered",
+   "score": 43,
+   "rank": 17,
+   "reach": 5
+  },
+  "C21": {
+   "status": "quiet",
+   "score": 42,
+   "rank": 18,
+   "reach": 4
+  },
+  "C2": {
+   "status": "quiet",
+   "score": 41,
+   "rank": 19,
+   "reach": 3
+  },
+  "C24": {
+   "status": "recurring",
+   "score": 40,
+   "rank": 20,
+   "reach": 4
+  },
+  "C3": {
+   "status": "quiet",
+   "score": 39,
+   "rank": 21,
+   "reach": 2
+  },
+  "C25": {
+   "status": "recurring",
+   "score": 38,
+   "rank": 22,
+   "reach": 3
+  },
+  "C19": {
+   "status": "recurring",
+   "score": 37,
+   "rank": 23,
+   "reach": 4
+  },
+  "C35": {
+   "status": "quiet",
+   "score": 35,
+   "rank": 24,
+   "reach": 2
+  },
+  "C18": {
+   "status": "recurring",
+   "score": 34,
+   "rank": 25,
+   "reach": 2
+  },
+  "C29": {
+   "status": "quiet",
+   "score": 31,
+   "rank": 26,
+   "reach": 8
+  },
+  "C28": {
+   "status": "quiet",
+   "score": 31,
+   "rank": 27,
+   "reach": 1
+  },
+  "C6": {
+   "status": "quiet",
+   "score": 30,
+   "rank": 28,
+   "reach": 1
+  },
+  "C13": {
+   "status": "quiet",
+   "score": 29,
+   "rank": 29,
+   "reach": 2
+  },
+  "C9": {
+   "status": "quiet",
+   "score": 29,
+   "rank": 30,
+   "reach": 1
+  },
+  "C36": {
+   "status": "quiet",
+   "score": 27,
+   "rank": 31,
+   "reach": 4
+  },
+  "C33": {
+   "status": "quiet",
+   "score": 26,
+   "rank": 32,
+   "reach": 1
+  },
+  "C22": {
+   "status": "quiet",
+   "score": 0,
+   "rank": 33,
+   "reach": 0
+  },
+  "C30": {
+   "status": "quiet",
+   "score": 0,
+   "rank": 34,
+   "reach": 0
+  },
+  "C32": {
+   "status": "quiet",
+   "score": 0,
+   "rank": 35,
+   "reach": 0
+  },
+  "C34": {
+   "status": "quiet",
+   "score": 0,
+   "rank": 36,
+   "reach": 0
+  }
  }
 }
