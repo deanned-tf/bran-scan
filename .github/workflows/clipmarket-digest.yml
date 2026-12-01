@@ -1,8 +1,6 @@
 name: ClipMarket Discord digest
 
 on:
-  schedule:
-    - cron: "32 22 * * *"  # 6:32 AM Manila, same time as the Viral Tasks digest
   workflow_dispatch: {}
 
 jobs:
