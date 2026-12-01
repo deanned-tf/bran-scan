@@ -22,3 +22,4 @@ jobs:
           DISCORD_GUILD_ID: ${{ secrets.CM_GUILD_ID }}
           SLACK_WEBHOOK_URL: ${{ secrets.CM_SLACK_WEBHOOK_URL }}
           DIGEST_LABEL: "ClipMarket Discord digest"
+          DIGEST_FOCUS: "red_flags"
