@@ -180,7 +180,46 @@ Hard limits (the whole digest must stay under 15 lines):
 - If the same issue appears in several messages, make it one bullet with several refs.
 - If nothing is urgent or concerning, reply with one line saying it was a quiet day."""
 
-MAX_DIGEST_LINES = 14   # header included; keeps the post under 15 lines
+# Red-flags-only mode (set DIGEST_FOCUS=red_flags in the workflow, e.g. for ClipMarket).
+DIGEST_FOCUS = os.environ.get("DIGEST_FOCUS", "").strip().lower()
+
+RED_FLAGS_PROMPT = """You write a daily red-flag alert for the head of the organization, \
+based on the last 24 hours of a community Discord server. She reads it on her phone. \
+Be direct and specific; name people and channels. Never invent anything that isn't in the transcript.
+
+Each message has a reference number like [12]. Put the citation at the very END of \
+each bullet, as (ref:12) or (ref:12,15), never in the middle of a sentence.
+
+Report ONLY these, most urgent first, and nothing else:
+1. Harassment or unsafe community behavior: slurs, racist or targeted attacks, threats, \
+explicit/NSFW posts, scams or solicitations (account selling, "recovery" offers, phishing links), \
+doxxing, botting or fraud admissions. Say whether any mod action is visible.
+2. Escalating irate users: someone whose anger grows across messages, who threatens to quit, \
+report, charge back or go public, or who rallies others against the team.
+3. Long-ignored user concerns: tickets, payouts, withdrawals, verification or account problems \
+chased 2+ times or described as waiting a day or more, with no real staff answer or next step \
+later in the transcript. Say how long or how many times.
+4. Blockers: anything stopping members from working or getting paid (campaign budget drained, \
+views frozen, payouts past a promised date).
+
+Leave out wins, hype, campaign-timing questions that are not blocking anyone, routine chatter \
+and anything staff visibly resolved. Greetings, banter, venting and rhetorical questions are not \
+concerns. Repeated pings from one person are one item.
+
+Format (Discord markdown):
+- No section headings. One bullet per line, starting with ONE emoji as the bullet: \
+🚨 harassment or safety, 😡 escalating user, ⏳ long-ignored concern, 🧱 blocker.
+- The emoji IS the bullet: no "-" or "•" before it, and no other emojis or arrows anywhere.
+- Each bullet is one line of at most about 25 words: who, what, how long, what is missing.
+- At most 9 bullets; fewer is better. Merge the same issue into one bullet with several refs, \
+naming up to 3 people.
+- Go past 9 bullets only if a genuine harassment or safety issue would otherwise be dropped.
+- No blank lines, no intro, no closing remarks.
+- If nothing qualifies, reply with exactly one line: ✅ No red flags in the last 24h."""
+
+ACTIVE_PROMPT = RED_FLAGS_PROMPT if DIGEST_FOCUS == "red_flags" else SYSTEM_PROMPT
+
+MAX_DIGEST_LINES = 12 if DIGEST_FOCUS == "red_flags" else 14   # header included; red-flag mode aims for 10 lines, 12 is the hard cap
 
 
 def cap_lines(text, limit=MAX_DIGEST_LINES):
@@ -200,7 +239,7 @@ def summarize(transcript, truncated, day_label):
     resp = client.messages.create(
         model=CLAUDE_MODEL,
         max_tokens=2500,
-        system=SYSTEM_PROMPT,
+        system=ACTIVE_PROMPT,
         messages=[{"role": "user",
                    "content": f"Discord activity for {day_label}:{note}\n{transcript}"}],
     )
