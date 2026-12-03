@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:47:54+00:00",
+ "generated_at": "2026-12-03T02:18:03+00:00",
  "data_through": "Dec 01, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41474,
@@ -3270,14 +3270,14 @@
    "unanswered": null
   },
   {
-   "channel": "💸・proofs",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
-   "change": -100,
+   "change": null,
    "top_theme": null,
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3291,9 +3291,9 @@
    "unanswered": null
   },
   {
-   "channel": "🎫・support",
+   "channel": "💸・proofs",
    "messages": 0,
-   "change": null,
+   "change": -100,
    "top_theme": null,
    "unanswered": null
   }
@@ -3625,18 +3625,18 @@
  },
  "grouped_at": "2026-11-30T03:22:09+00:00",
  "tldr": {
-  "summary": "Conversation was dominated by new project announcements and roles (39 messages, steady), especially the launch of an X-only mini project, along with a new thread of rules and how-to-submit questions (6, up from 0). Overall activity fell sharply: messages down 68% to 86, active members down 65% to 20, and questions down 69% to 22, driven by payout timing talk dropping from 82 to 7 messages, review-queue talk from 21 to 0, and chit-chat from 38 to 10. Staff answered 68% of questions and 5 (23%) went unanswered, including the only judgment question. Community members answered just 2, and the median wait was 88 minutes overall but 265 minutes during the day, when staff coverage looks thinner than overnight. The team should pin clear guidance on which submission platforms count now, since one member with several submissions asked why they had 0 credits, and should improve daytime coverage.",
+  "summary": "Activity fell sharply in the last 30 days: 86 messages (down 68%), 20 active members (down 65%) and 7 new members (down 46%). Nearly half of messages were about new projects and announcements, mainly the launch of an X-only mini project, and questions about task rules and how to submit rose from none to 6. Payout timing talk dropped from 82 messages to 7, and review-queue talk dropped from 21 to 0. Of 22 questions, 5 went unanswered and the community answered only 2, with staff handling most. Daytime questions waited a median of 265 minutes versus 80 overnight, and the one judgment question and several account questions got no reply, so the team should tighten daytime coverage. Most questions were FAQ-type, including a new member confused about getting credits after several submissions, so the FAQ should spell out how credits are earned and which platforms are accepted.",
   "mood": "quiet",
-  "mood_reason": "Activity down sharply; payout complaints nearly gone",
+  "mood_reason": "Low volume, mostly announcements, with a few unanswered newcomer questions.",
   "spikes": {
-   "2022-07": "Early casual chit-chat surge",
-   "2022-08": "Peak chit-chat and off-topic talk",
-   "2022-09": "Chit-chat continuing, off-topic",
-   "2022-10": "Chatter tapering off",
-   "2023-04": "Large casual chat burst",
-   "2023-06": "Chit-chat plus earnings talk",
-   "2023-07": "Chit-chat and submission rules",
-   "2025-09": "New member onboarding wave"
+   "2022-07": "Casual chatter and off-topic surge",
+   "2022-08": "Peak chit-chat and off-topic activity",
+   "2022-09": "Chit-chat and off-topic tapering",
+   "2022-10": "Lingering casual chatter, off-topic",
+   "2023-04": "Large burst of casual chatter",
+   "2023-06": "Chit-chat and earnings expectations",
+   "2023-07": "Chit-chat and task rule questions",
+   "2025-09": "New member onboarding and mixed chatter"
   }
  }
 }
