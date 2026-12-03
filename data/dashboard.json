@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:18:03+00:00",
+ "generated_at": "2026-12-03T21:30:28+00:00",
  "data_through": "Dec 01, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41474,
@@ -3270,9 +3270,9 @@
    "unanswered": null
   },
   {
-   "channel": "🎬・movie-clip-research-project",
+   "channel": "💸・proofs",
    "messages": 0,
-   "change": null,
+   "change": -100,
    "top_theme": null,
    "unanswered": null
   },
@@ -3291,9 +3291,9 @@
    "unanswered": null
   },
   {
-   "channel": "💸・proofs",
+   "channel": "🎬・movie-clip-research-project",
    "messages": 0,
-   "change": -100,
+   "change": null,
    "top_theme": null,
    "unanswered": null
   }
@@ -3625,18 +3625,18 @@
  },
  "grouped_at": "2026-11-30T03:22:09+00:00",
  "tldr": {
-  "summary": "Activity fell sharply in the last 30 days: 86 messages (down 68%), 20 active members (down 65%) and 7 new members (down 46%). Nearly half of messages were about new projects and announcements, mainly the launch of an X-only mini project, and questions about task rules and how to submit rose from none to 6. Payout timing talk dropped from 82 messages to 7, and review-queue talk dropped from 21 to 0. Of 22 questions, 5 went unanswered and the community answered only 2, with staff handling most. Daytime questions waited a median of 265 minutes versus 80 overnight, and the one judgment question and several account questions got no reply, so the team should tighten daytime coverage. Most questions were FAQ-type, including a new member confused about getting credits after several submissions, so the FAQ should spell out how credits are earned and which platforms are accepted.",
+  "summary": "Activity fell sharply over the last 30 days: messages dropped 68% to 86, active members 65% to 20, and questions 69% to 22. New members fell 46% to 7. Most conversation was about new projects and announcements, including the launch of an X-only movie clip project, while payout timing talk fell from 82 messages to 7 and review-queue talk from 21 to 0. Questions about task rules and how to submit are new (0 to 6), and one member with several submissions asked why they had 0 credits, which suggests the FAQ and onboarding may not make the X-only scope and credit flow clear. Five of 22 questions (23%) went unanswered, including the only judgment question, and the median wait was 88 minutes, with daytime waits (265 min) far longer than overnight (80 min), so the team should check daytime support coverage.",
   "mood": "quiet",
-  "mood_reason": "Low volume, mostly announcements, with a few unanswered newcomer questions.",
+  "mood_reason": "Activity down about two-thirds; payout complaints largely faded",
   "spikes": {
-   "2022-07": "Casual chatter and off-topic surge",
-   "2022-08": "Peak chit-chat and off-topic activity",
-   "2022-09": "Chit-chat and off-topic tapering",
-   "2022-10": "Lingering casual chatter, off-topic",
-   "2023-04": "Large burst of casual chatter",
-   "2023-06": "Chit-chat and earnings expectations",
-   "2023-07": "Chit-chat and task rule questions",
-   "2025-09": "New member onboarding and mixed chatter"
+   "2022-07": "Casual chit-chat and off-topic surge",
+   "2022-08": "Peak casual and off-topic chatter",
+   "2022-09": "Chit-chat continuing, off-topic banter",
+   "2022-10": "Chit-chat tapering off",
+   "2023-04": "Largest chit-chat burst",
+   "2023-06": "Chatter and earnings expectations talk",
+   "2023-07": "Chatter and submission rules questions",
+   "2025-09": "Mixed chatter and new member welcomes"
   }
  }
 }
