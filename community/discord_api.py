@@ -33,10 +33,22 @@ class Discord:
         self.private_meta = {}
 
     def get(self, path, params=None):
-        for _ in range(8):
-            r = requests.get(API + path, headers=self.headers, params=params, timeout=30)
+        # Retry rate limits (429), Discord server hiccups (5xx) and network
+        # timeouts with a growing wait, so one slow reply doesn't fail the run.
+        r = None
+        for attempt in range(8):
+            try:
+                r = requests.get(API + path, headers=self.headers, params=params, timeout=30)
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+                if attempt == 7:
+                    raise
+                time.sleep(min(2 ** attempt, 30))
+                continue
             if r.status_code == 429:
                 time.sleep(float(r.json().get("retry_after", 1)) + 0.25)
+                continue
+            if r.status_code >= 500 and attempt < 7:
+                time.sleep(min(2 ** attempt, 30))
                 continue
             return r
         r.raise_for_status()
