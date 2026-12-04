@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-27T05:20:30+00:00",
+ "generated_at": "2026-12-04T11:40:15+00:00",
  "recommendations": [
   {
    "id": "ticket-followups",
    "title": "Close the loop on support tickets",
    "action": "Have a mod sweep #general-chat twice a day for \"check my ticket / DM\" messages and reply with the ticket's status, and pin one message saying where tickets go and how long they take.",
-   "why": "19 members posted 48 \"check my ticket / DM\" nudges in public chat this week and 1 account questions got no reply from anyone. These are members with a real problem waiting on the team.",
+   "why": "22 members posted 40 \"check my ticket / DM\" nudges in public chat this week and 1 account questions got no reply from anyone. These are members with a real problem waiting on the team.",
    "expected": "Fewer public ticket chases, and members with account problems hear back the same day.",
    "watch": "Ticket chases (7 days) and the \"Account\" items in the no-reply list both shrink.",
-   "score": 19
+   "score": 22
   },
   {
    "id": "faq-autoreply",
    "title": "Answer the repeat questions once, for good",
    "action": "Pin the top FAQ answers (payout timing, review and payout view thresholds, campaign drops) in #general-chat and have mods reply with a link to them.",
-   "why": "15 general questions this week got no reply, mostly ones the FAQ already answers.",
-   "expected": "15 fewer unanswered questions a week, and less mod time spent repeating themselves.",
+   "why": "20 general questions this week got no reply, mostly ones the FAQ already answers.",
+   "expected": "20 fewer unanswered questions a week, and less mod time spent repeating themselves.",
    "watch": "No reply from anyone, 7 days: the \"General\" items in the list shrink.",
-   "score": 15
+   "score": 20
   }
  ]
 }
