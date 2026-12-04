@@ -29,17 +29,36 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+      - name: On-demand limit (one manual refresh per Manila day)
+        id: guard
+        run: |
+          today=$(TZ=Asia/Manila date +%Y-%m-%d)
+          echo "today=$today" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "nightly" ]; then
+            last=$(cat data/last_on_demand.txt 2>/dev/null || true)
+            if [ "$last" = "$today" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "::notice::An on-demand refresh already ran today ($today, Manila). Skipping; the 6:12 AM run will pick up new messages."
+              exit 0
+            fi
+            echo "on_demand=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python -m community.run ${{ inputs.mode || 'nightly' }}
+        if: steps.guard.outputs.skip != 'true'
+      - if: steps.guard.outputs.skip != 'true'
+        run: python -m community.run ${{ inputs.mode || 'nightly' }}
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           BATCH_ID: ${{ inputs.batch_id }}
       - name: Build dashboard numbers
+        if: steps.guard.outputs.skip != 'true'
         run: |
           if [ "${{ inputs.mode }}" = "sample" ]; then
             python -m community.aggregate data/sample_labels data/dashboard_sample.json
@@ -49,11 +68,14 @@ jobs:
         env:
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Count today's on-demand refresh
+        if: steps.guard.outputs.on_demand == 'true'
+        run: echo "${{ steps.guard.outputs.today }}" > data/last_on_demand.txt
       - name: Save results to the repo
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "bran-scan"
           git config user.email "bran-scan@users.noreply.github.com"
           git add data/ || true
-          git commit -m "Community data: ${{ inputs.mode || 'nightly' }} $(date -u +%Y-%m-%d)" || echo "No changes"
+          git commit -m "Community data: ${{ steps.guard.outputs.on_demand == 'true' && 'on-demand' || inputs.mode || 'nightly' }} $(date -u +%Y-%m-%d)" || echo "No changes"
           git pull --rebase origin main && git push
