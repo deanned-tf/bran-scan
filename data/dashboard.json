@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T11:01:46+00:00",
+ "generated_at": "2026-12-05T03:37:28+00:00",
  "data_through": "Dec 04, 2026",
  "first_message": "Jul 2022",
- "total_messages": 41478,
+ "total_messages": 41480,
  "themes_list": [
   {
    "id": "T1",
@@ -84,8 +84,8 @@
   "30d": {
    "pulse": {
     "messages": {
-     "value": 83,
-     "change": -65
+     "value": 85,
+     "change": -64
     },
     "active_members": {
      "value": 20,
@@ -105,9 +105,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 36,
+     "count": 37,
      "before": 47,
-     "change": -23,
+     "change": -21,
      "trend": "steady",
      "quotes": [
       {
@@ -133,8 +133,8 @@
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
      "count": 10,
-     "before": 33,
-     "change": -70,
+     "before": 32,
+     "change": -69,
      "trend": "fading",
      "quotes": []
     },
@@ -142,9 +142,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 7,
+     "count": 8,
      "before": 11,
-     "change": -36,
+     "change": -27,
      "trend": "fading",
      "quotes": [
       {
@@ -570,7 +570,7 @@
   "90d": {
    "pulse": {
     "messages": {
-     "value": 706,
+     "value": 703,
      "change": -72
     },
     "active_members": {
@@ -578,7 +578,7 @@
      "change": -91
     },
     "new_members": {
-     "value": 39,
+     "value": 38,
      "change": -97
     },
     "questions": {
@@ -591,9 +591,9 @@
      "id": "T6",
      "name": "Payout timing and delays",
      "description": "Questions and updates about when payouts are processed, PayPal or batch delays, pending withdrawals and missing payments.",
-     "count": 159,
-     "before": 174,
-     "change": -9,
+     "count": 156,
+     "before": 177,
+     "change": -12,
      "trend": "steady",
      "quotes": [
       {
@@ -636,9 +636,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 107,
+     "count": 108,
      "before": 64,
-     "change": 67,
+     "change": 69,
      "trend": "rising",
      "quotes": [
       {
@@ -725,9 +725,9 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 36,
+     "count": 37,
      "before": 96,
-     "change": -62,
+     "change": -61,
      "trend": "fading",
      "quotes": [
       {
@@ -760,9 +760,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 36,
-     "before": 1418,
-     "change": -97,
+     "count": 35,
+     "before": 1419,
+     "change": -98,
      "trend": "fading",
      "quotes": []
     },
@@ -980,9 +980,9 @@
      "id": "T9",
      "name": "Giveaways, events and surveys",
      "description": "Giveaway announcements, spin-the-wheel and survey events, holiday promotions, winners and contests.",
-     "count": 9,
-     "before": 59,
-     "change": -85,
+     "count": 8,
+     "before": 60,
+     "change": -87,
      "trend": "fading",
      "quotes": [
       {
@@ -1056,20 +1056,20 @@
   "1y": {
    "pulse": {
     "messages": {
-     "value": 8551,
-     "change": 91
+     "value": 8542,
+     "change": 90
     },
     "active_members": {
-     "value": 2360,
-     "change": 247
+     "value": 2358,
+     "change": 245
     },
     "new_members": {
-     "value": 2288,
-     "change": 241
+     "value": 2286,
+     "change": 240
     },
     "questions": {
-     "value": 1143,
-     "change": 111
+     "value": 1141,
+     "change": 110
     }
    },
    "themes": [
@@ -1077,9 +1077,9 @@
      "id": "T15",
      "name": "Other",
      "description": "Messages that don't fit any other theme or are too fragmentary to classify.",
-     "count": 2923,
-     "before": 1273,
-     "change": 130,
+     "count": 2921,
+     "before": 1275,
+     "change": 129,
      "trend": "rising",
      "quotes": []
     },
@@ -1087,9 +1087,9 @@
      "id": "T1",
      "name": "Casual chit-chat and greetings",
      "description": "Short banter, reactions, emoji, jokes, slang and hellos with no task or platform content.",
-     "count": 1111,
-     "before": 737,
-     "change": 51,
+     "count": 1110,
+     "before": 738,
+     "change": 50,
      "trend": "rising",
      "quotes": []
     },
@@ -1133,7 +1133,7 @@
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
      "count": 713,
-     "before": 523,
+     "before": 524,
      "change": 36,
      "trend": "rising",
      "quotes": [
@@ -1194,9 +1194,9 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 449,
-     "before": 174,
-     "change": 158,
+     "count": 444,
+     "before": 180,
+     "change": 147,
      "trend": "rising",
      "quotes": [
       {
@@ -1326,9 +1326,9 @@
      "id": "T10",
      "name": "Platform bugs, outages and account access",
      "description": "Website errors, internal server errors, Discord connection problems, suspended or banned accounts, and service interruption notices.",
-     "count": 222,
-     "before": 76,
-     "change": 192,
+     "count": 221,
+     "before": 77,
+     "change": 187,
      "trend": "rising",
      "quotes": [
       {
@@ -1501,10 +1501,10 @@
     }
    ],
    "support": {
-    "questions": 1143,
+    "questions": 1141,
     "by_type": {
      "faq": {
-      "count": 844,
+      "count": 842,
       "share": 74,
       "unanswered": 19
      },
@@ -1520,13 +1520,13 @@
      }
     },
     "answered_by": {
-     "community": {
-      "count": 180,
-      "share": 16
-     },
      "staff": {
       "count": 720,
       "share": 63
+     },
+     "community": {
+      "count": 178,
+      "share": 16
      },
      "unanswered": {
       "count": 243,
@@ -1542,7 +1542,7 @@
   "all": {
    "pulse": {
     "messages": {
-     "value": 41478,
+     "value": 41480,
      "change": 100
     },
     "active_members": {
@@ -1593,7 +1593,7 @@
      "id": "T2",
      "name": "Welcome messages and new member onboarding",
      "description": "Staff welcoming new members, first-time questions about how to get started, where to find the site, and how to earn the first credit.",
-     "count": 1378,
+     "count": 1379,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -1698,7 +1698,7 @@
      "id": "T12",
      "name": "New projects, announcements and roles",
      "description": "Announcements about upcoming projects (Clips, ClipMarket, Ultimatearn), verifier promotions, OG and Tier roles, staff recruiting and server changes.",
-     "count": 1065,
+     "count": 1066,
      "before": 0,
      "change": 100,
      "trend": "rising",
@@ -2870,11 +2870,12 @@
   },
   {
    "month": "2026-12",
-   "messages": 6,
+   "messages": 8,
    "active_members": 3,
    "themes": {
+    "T2": 1,
     "T6": 1,
-    "T12": 4,
+    "T12": 5,
     "T15": 1
    }
   }
@@ -2958,7 +2959,7 @@
    36,
    39,
    53,
-   60
+   62
   ],
   [
    65,
@@ -2992,7 +2993,7 @@
  "product_90d": [
   {
    "area": "Payouts",
-   "mentions": 142,
+   "mentions": 141,
    "negative": 13,
    "positive": 26,
    "neutral": 61
@@ -3050,17 +3051,17 @@
   },
   {
    "area": "Website & app",
-   "mentions": 147,
+   "mentions": 146,
    "negative": 53,
    "positive": 2,
    "neutral": 45
   },
   {
    "area": "Account & verification",
-   "mentions": 97,
-   "negative": 34,
+   "mentions": 91,
+   "negative": 36,
    "positive": 1,
-   "neutral": 65
+   "neutral": 63
   }
  ],
  "people": {
@@ -3248,8 +3249,8 @@
  "channels": [
   {
    "channel": "💬・general-chat",
-   "messages": 76,
-   "change": -65,
+   "messages": 78,
+   "change": -64,
    "top_theme": "T12",
    "unanswered": 33
   },
@@ -3275,7 +3276,7 @@
    "unanswered": null
   },
   {
-   "channel": "🎉・events",
+   "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
@@ -3285,13 +3286,6 @@
    "channel": "💸・proofs",
    "messages": 0,
    "change": -100,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
-   "channel": "🎫・support",
-   "messages": 0,
-   "change": null,
    "top_theme": null,
    "unanswered": null
   }
@@ -3623,18 +3617,18 @@
  },
  "grouped_at": "2026-11-30T03:22:09+00:00",
  "tldr": {
-  "summary": "Activity fell sharply versus the prior 30 days: messages are down 65% to 83, active members down 64% to 20, new members down 50% to 6, and questions down 62% to 24. The previous period was dominated by payout timing (81 messages, now 7) and review turnaround (13, now 0), so that wave appears to have passed. Conversation now centers on new projects and announcements, especially an X-only mini project, and questions about rules and how to submit rose from 0 to 6. Staff answered most questions, but 8 of 24 (33%) went unanswered, including 38% of FAQ-type questions and the only judgment question. Daytime waits (median 260 min) were much longer than overnight (80 min). The team should add daytime coverage, pin clear X submission and credits guidance, and follow up on the open questions.",
-  "mood": "mixed",
-  "mood_reason": "Payout complaints eased, but activity fell and a third of questions went unanswered.",
+  "summary": "Activity fell sharply in the last 30 days: 85 messages from 20 active members (both down 64%), 6 new members (down 50%) and 24 questions (down 62%). Most conversation was about new projects and announcements, mainly the launch of an X-only mini project, while payout timing talk dropped from 81 messages to 7 and review-queue talk disappeared. Questions about task rules and how to submit are new (6 versus 0), and one new member said they had 0 credits after several submissions. A third of questions (8 of 24) went unanswered, including 38% of FAQ-type ones, and the community answered only one; staff should add daytime coverage, since daytime questions waited a median of about 260 minutes versus 80 overnight, and should make the FAQ and credits explanation easier to find.",
+  "mood": "quiet",
+  "mood_reason": "Activity down about 64%, payout complaints largely gone",
   "spikes": {
    "2022-07": "Chit-chat and off-topic surge",
-   "2022-08": "Peak chit-chat and off-topic chatter",
-   "2022-09": "Chit-chat and off-topic tapering",
-   "2022-10": "Lingering casual and off-topic talk",
-   "2023-04": "Largest chit-chat and off-topic spike",
-   "2023-06": "Chit-chat with earnings expectations",
-   "2023-07": "Chit-chat and submission rules questions",
-   "2025-09": "New member onboarding wave"
+   "2022-08": "Peak casual chatter and off-topic",
+   "2022-09": "Chatter tapering off after peak",
+   "2022-10": "Smaller chatter and off-topic wave",
+   "2023-04": "Large chit-chat and off-topic burst",
+   "2023-06": "Chatter plus earnings expectations",
+   "2023-07": "Chatter and task rules questions",
+   "2025-09": "Miscellaneous talk and new member onboarding"
   }
  }
 }
