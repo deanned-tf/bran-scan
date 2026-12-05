@@ -3166,5 +3166,23 @@
   "archived_at": "2026-12-04T10:57:03.174000+00:00",
   "last_message_id": "1578364503693721632",
   "messages": 6
+ },
+ "1567316237586010115": {
+  "name": "juskent",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": false,
+  "archived_at": "2026-12-04T18:12:44.145000+00:00",
+  "last_message_id": "1567601315004027023",
+  "messages": 50
+ },
+ "1566086745886560309": {
+  "name": "fordcris",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": false,
+  "archived_at": "2026-12-04T16:29:11.806000+00:00",
+  "last_message_id": "1567575142832406549",
+  "messages": 15
  }
 }
