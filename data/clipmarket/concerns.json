@@ -401,5 +401,17 @@
   "fix_confidence": "medium",
   "added_on": "2026-11-09",
   "new": true
+ },
+ {
+  "id": "C37",
+  "name": "Big pages or one platform drain the shared budget",
+  "description": "Clippers say large pages, or Instagram clippers, take most of a shared campaign budget, leaving small pages and YouTube clippers little to earn, and they ask for separate budgets per platform.",
+  "area": "tasks_projects",
+  "root_cause": "product_gap",
+  "severity": 3,
+  "feature": "Separate budgets per platform, plus per-clipper or per-page-size caps on campaign budget",
+  "fix_confidence": "medium",
+  "added_on": "2026-12-07",
+  "new": true
  }
 ]

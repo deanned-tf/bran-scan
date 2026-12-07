@@ -1,78 +1,78 @@
 {
- "generated_at": "2026-11-30T09:56:40+00:00",
- "as_of": "Nov 30, 2026",
- "labels_through": "2026-11-30T03:12:44",
+ "generated_at": "2026-12-07T09:55:00+00:00",
+ "as_of": "Dec 7, 2026",
+ "labels_through": "2026-12-07T03:22:05",
  "window_days": 28,
- "compared_to": "2026-11-23",
+ "compared_to": "2026-11-30",
  "kpis": {
-  "clippers_window": 102,
-  "mentions_window": 483,
-  "concerns_active": 32,
-  "unanswered_7d": 16,
-  "product_share": 12
+  "clippers_window": 99,
+  "mentions_window": 461,
+  "concerns_active": 30,
+  "unanswered_7d": 34,
+  "product_share": 11
  },
  "sources": {
-  "discord_messages": 27865,
-  "ticket_threads": 350,
+  "discord_messages": 29639,
+  "ticket_threads": 358,
   "tickets_open": 0,
-  "tickets_closed": 350,
-  "ticket_items": 1128,
+  "tickets_closed": 358,
+  "ticket_items": 1132,
   "first_date": "2026-07-22"
  },
  "build_sooner": [
-  "C5",
-  "C1"
+  "C1",
+  "C5"
  ],
  "changes": [
   {
    "id": "C26",
    "kind": "status",
-   "text": "New to ClipMarket: how does it work and is it legit?: unanswered → recurring"
-  },
-  {
-   "id": "C20",
-   "kind": "down",
-   "text": "Unclear how and when to submit analytics or request early payout: score down 75 → 67"
-  },
-  {
-   "id": "C5",
-   "kind": "up",
-   "text": "Only PayPal works; I need bank or other payouts moved into the top 5 (#5)"
+   "text": "New to ClipMarket: how does it work and is it legit?: recurring → unanswered"
   },
   {
    "id": "C1",
+   "kind": "up",
+   "text": "ClipMarket shows far fewer views than my real views moved into the top 5 (#4)"
+  },
+  {
+   "id": "C11",
    "kind": "status",
-   "text": "ClipMarket shows far fewer views than my real views: unanswered → recurring"
+   "text": "No active campaigns; refill budgets and launch new ones: recurring → unanswered"
+  },
+  {
+   "id": "C11",
+   "kind": "up",
+   "text": "No active campaigns; refill budgets and launch new ones moved into the top 5 (#5)"
   },
   {
    "id": "C10",
    "kind": "status",
-   "text": "Campaign budget is gone before I can earn: unanswered → recurring"
+   "text": "Campaign budget is gone before I can earn: recurring → unanswered"
   },
   {
    "id": "C27",
    "kind": "status",
-   "text": "Unclear which edits and posts are allowed: recurring → quiet"
+   "text": "Unclear which edits and posts are allowed: quiet → recurring"
   },
   {
-   "id": "C14",
+   "id": "C20",
    "kind": "status",
-   "text": "Brief doesn't clearly state view minimum or Tier 1 countries: quiet → recurring"
+   "text": "Unclear how and when to submit analytics or request early payout: recurring → unanswered"
   },
   {
-   "id": "C15",
-   "kind": "status",
-   "text": "Can't tell why my clip was rejected: recurring → quiet"
+   "id": "C20",
+   "kind": "down",
+   "text": "Unclear how and when to submit analytics or request early payout: score down 67 → 58"
   },
   {
-   "id": "C7",
-   "kind": "status",
-   "text": "New withdrawal method shows unavailable and change wasn't announced: recurring → quiet"
+   "id": "C5",
+   "kind": "down",
+   "text": "Only PayPal works; I need bank or other payouts: score down 64 → 50"
   },
   {
-   "id": "C8",
+   "id": "C33",
    "kind": "status",
-   "text": "Identity verification stuck in review for days: quiet → unanswered"
+   "text": "Unclear maximum payout per video and whether it rises: quiet → unanswered"
   }
  ],
  "concerns": [
@@ -89,61 +89,146 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 98,
-   "items_prev": 146,
-   "items_7d": 17,
-   "items_all": 330,
-   "reach_window": 28,
-   "reach_prev": 30,
-   "reach_7d": 8,
-   "reach_all": 50,
+   "items_window": 109,
+   "items_prev": 137,
+   "items_7d": 44,
+   "items_all": 375,
+   "reach_window": 26,
+   "reach_prev": 32,
+   "reach_7d": 12,
+   "reach_all": 53,
    "tickets_window": 0,
-   "discord_window": 98,
-   "questions_window": 97,
-   "answered_window": 64,
-   "unanswered_7d": 12,
-   "oldest_unanswered_h": 154,
+   "discord_window": 109,
+   "questions_window": 109,
+   "answered_window": 66,
+   "unanswered_7d": 15,
+   "oldest_unanswered_h": 153,
    "unanswered_samples": [
-    "When will the V10 campaign launch?",
     "When is the next campaign dropping?",
-    "Where is the new campaign?"
+    "What did the announcement embed say?",
+    "Is the drop timing 12 hours ahead of the earlier time?"
    ],
-   "support_load_window": 72,
+   "support_load_window": 75,
    "weekly": [
-    43,
     41,
     22,
     27,
     31,
     23,
     17,
-    1
+    46,
+    0
+   ],
+   "weeks_active_6": 5,
+   "recurring_after_answers": true,
+   "since_fix": 0,
+   "first_seen": "2026-08-12",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.8,
+   "samples": [
+    {
+     "text": "When will a $100k budget campaign drop",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "When will the V12 campaign launch",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "When is the next campaign dropping?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "When will campaign v12 launch?",
+     "date": "2026-12-06",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.97,
+    "severity": 0.6,
+    "persistence": 0.52,
+    "support_load": 1.0
+   },
+   "score": 77,
+   "share_window": 23.6,
+   "signals": [
+    "Keeps coming back after support answers it",
+    "15 questions waiting on the team this week"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "C26",
+   "name": "New to ClipMarket: how does it work and is it legit?",
+   "description": "Newcomers ask how to get started, how earnings work, which campaign to pick, and whether campaigns or DM offers are real.",
+   "area": "tasks_projects",
+   "root_cause": "communication_gap",
+   "severity": 3,
+   "feature": "Pinned start-here guide and FAQ covering earnings, steps and legitimacy",
+   "fix_confidence": "high",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 41,
+   "items_prev": 61,
+   "items_7d": 17,
+   "items_all": 287,
+   "reach_window": 29,
+   "reach_prev": 40,
+   "reach_7d": 14,
+   "reach_all": 143,
+   "tickets_window": 0,
+   "discord_window": 41,
+   "questions_window": 41,
+   "answered_window": 14,
+   "unanswered_7d": 8,
+   "oldest_unanswered_h": 106,
+   "unanswered_samples": [
+    "How do I succeed and earn on campaigns?",
+    "How can I earn at least some money from campaigns?",
+    "Please teach me how to get views"
+   ],
+   "support_load_window": 14,
+   "weekly": [
+    15,
+    17,
+    17,
+    14,
+    8,
+    3,
+    15,
+    2
    ],
    "weeks_active_6": 6,
    "recurring_after_answers": true,
    "since_fix": 0,
-   "first_seen": "2026-08-12",
-   "last_seen": "2026-11-29",
-   "trend_ratio": 0.67,
+   "first_seen": "2026-08-17",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.68,
    "samples": [
     {
-     "text": "ETA on the new campaign?",
-     "date": "2026-11-29",
+     "text": "How can I gain more views on my clips?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "ETA on new campaign or v10 payout review?",
-     "date": "2026-11-29",
+     "text": "How does ClipMarket work?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "When will campaign v11 launch?",
-     "date": "2026-11-29",
+     "text": "How does ClipMarket work and how to start",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "When does the V11 campaign launch?",
-     "date": "2026-11-28",
+     "text": "How to join the ELV campaign",
+     "date": "2026-12-06",
      "src": "discord"
     }
    ],
@@ -151,15 +236,15 @@
     "reach": 1.0,
     "severity": 0.6,
     "persistence": 0.56,
-    "support_load": 0.93
+    "support_load": 0.63
    },
-   "score": 78,
-   "share_window": 20.3,
+   "score": 72,
+   "share_window": 8.9,
    "signals": [
     "Keeps coming back after support answers it",
-    "12 questions waiting on the team this week"
+    "8 questions waiting on the team this week"
    ],
-   "rank": 1
+   "rank": 2
   },
   {
    "id": "C4",
@@ -174,314 +259,76 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 68,
-   "items_prev": 102,
+   "items_window": 55,
+   "items_prev": 82,
    "items_7d": 6,
-   "items_all": 400,
-   "reach_window": 26,
-   "reach_prev": 34,
-   "reach_7d": 4,
-   "reach_all": 92,
-   "tickets_window": 22,
-   "discord_window": 46,
-   "questions_window": 64,
-   "answered_window": 54,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 98,
+   "items_all": 406,
+   "reach_window": 22,
+   "reach_prev": 37,
+   "reach_7d": 6,
+   "reach_all": 95,
+   "tickets_window": 15,
+   "discord_window": 40,
+   "questions_window": 50,
+   "answered_window": 43,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 28,
+   "unanswered_samples": [
+    "How many days until earnings show up in balance?"
+   ],
+   "support_load_window": 72,
    "weekly": [
-    22,
     18,
     24,
     17,
     27,
     16,
     8,
+    6,
     0
    ],
    "weeks_active_6": 5,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-06",
    "trend_ratio": 0.67,
    "samples": [
     {
-     "text": "On which day does payment approval start?",
-     "date": "2026-11-28",
+     "text": "How many days until earnings show up in balance?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Is there no payout approval today?",
-     "date": "2026-11-28",
+     "text": "When will withdrawals be processed?",
+     "date": "2026-12-05",
      "src": "discord"
     },
     {
-     "text": "Are v10 payouts going out today?",
-     "date": "2026-11-27",
+     "text": "How fast are payouts, and only after the campaign ends?",
+     "date": "2026-12-01",
      "src": "discord"
     },
     {
-     "text": "Payout review feels delayed for first-time campaign participant",
-     "date": "2026-11-24",
-     "src": "ticket"
+     "text": "How long does a withdrawal take to process?",
+     "date": "2026-12-01",
+     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.98,
+    "reach": 0.92,
     "severity": 1.0,
     "persistence": 0.47,
-    "support_load": 1.0
+    "support_load": 0.99
    },
-   "score": 71,
-   "share_window": 14.1,
+   "score": 70,
+   "share_window": 11.9,
    "signals": [
     "Money, trust or fraud",
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets"
    ],
-   "rank": 2
-  },
-  {
-   "id": "C26",
-   "name": "New to ClipMarket: how does it work and is it legit?",
-   "description": "Newcomers ask how to get started, how earnings work, which campaign to pick, and whether campaigns or DM offers are real.",
-   "area": "tasks_projects",
-   "root_cause": "communication_gap",
-   "severity": 3,
-   "feature": "Pinned start-here guide and FAQ covering earnings, steps and legitimacy",
-   "fix_confidence": "high",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 42,
-   "items_prev": 55,
-   "items_7d": 3,
-   "items_all": 270,
-   "reach_window": 27,
-   "reach_prev": 37,
-   "reach_7d": 2,
-   "reach_all": 137,
-   "tickets_window": 0,
-   "discord_window": 42,
-   "questions_window": 42,
-   "answered_window": 17,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 17,
-   "weekly": [
-    11,
-    15,
-    17,
-    17,
-    14,
-    8,
-    3,
-    0
-   ],
-   "weeks_active_6": 5,
-   "recurring_after_answers": true,
-   "since_fix": 0,
-   "first_seen": "2026-08-17",
-   "last_seen": "2026-11-25",
-   "trend_ratio": 0.77,
-   "samples": [
-    {
-     "text": "How do I earn on this app?",
-     "date": "2026-11-25",
-     "src": "discord"
-    },
-    {
-     "text": "How do I earn money on ClipMarket?",
-     "date": "2026-11-25",
-     "src": "discord"
-    },
-    {
-     "text": "Can a weak or small account join the AVX and USD campaigns?",
-     "date": "2026-11-22",
-     "src": "discord"
-    },
-    {
-     "text": "How can I earn money here?",
-     "date": "2026-11-18",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.99,
-    "severity": 0.6,
-    "persistence": 0.51,
-    "support_load": 0.63
-   },
-   "score": 70,
-   "share_window": 8.7,
-   "signals": [
-    "Keeps coming back after support answers it"
-   ],
    "rank": 3
-  },
-  {
-   "id": "C20",
-   "name": "Unclear how and when to submit analytics or request early payout",
-   "description": "Clippers ask where, when and how to record analytics or demographics, whether early payout is needed, and don't realise it locks their earnings; submission errors also occur.",
-   "area": "payouts",
-   "root_cause": "communication_gap",
-   "severity": 3,
-   "feature": "In-app payout checklist with analytics upload step and lock warning",
-   "fix_confidence": "high",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 26,
-   "items_prev": 76,
-   "items_7d": 1,
-   "items_all": 264,
-   "reach_window": 13,
-   "reach_prev": 39,
-   "reach_7d": 1,
-   "reach_all": 86,
-   "tickets_window": 16,
-   "discord_window": 10,
-   "questions_window": 24,
-   "answered_window": 18,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 48,
-   "weekly": [
-    25,
-    7,
-    34,
-    26,
-    1,
-    1,
-    1,
-    0
-   ],
-   "weeks_active_6": 5,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-21",
-   "last_seen": "2026-11-25",
-   "trend_ratio": 0.35,
-   "samples": [
-    {
-     "text": "Should I send my analytics too?",
-     "date": "2026-11-25",
-     "src": "ticket"
-    },
-    {
-     "text": "Can I resend analytics for my clip?",
-     "date": "2026-11-18",
-     "src": "discord"
-    },
-    {
-     "text": "Can I request a payout early?",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "After locking, does the clip just get reviewed afterwards?",
-     "date": "2026-11-07",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.78,
-    "severity": 0.6,
-    "persistence": 0.42,
-    "support_load": 0.85
-   },
-   "score": 67,
-   "share_window": 5.4,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 4
-  },
-  {
-   "id": "C5",
-   "name": "Only PayPal works; I need bank or other payouts",
-   "description": "Clippers in countries where PayPal is unavailable or banned, or who have no PayPal, ask for bank transfer, crypto, GCash and similar withdrawal methods.",
-   "area": "payouts",
-   "root_cause": "product_gap",
-   "severity": 4,
-   "feature": "Add bank transfer and regional or crypto withdrawal methods",
-   "fix_confidence": "high",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 12,
-   "items_prev": 19,
-   "items_7d": 2,
-   "items_all": 99,
-   "reach_window": 8,
-   "reach_prev": 11,
-   "reach_7d": 2,
-   "reach_all": 36,
-   "tickets_window": 1,
-   "discord_window": 11,
-   "questions_window": 9,
-   "answered_window": 5,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 12,
-   "weekly": [
-    9,
-    3,
-    3,
-    9,
-    0,
-    1,
-    1,
-    1
-   ],
-   "weeks_active_6": 5,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-26",
-   "last_seen": "2026-11-30",
-   "trend_ratio": 0.65,
-   "samples": [
-    {
-     "text": "Add Pakistani banks like UBL and Faysal as withdrawal methods",
-     "date": "2026-11-30",
-     "src": "discord"
-    },
-    {
-     "text": "Add Indian bank account as a payout option",
-     "date": "2026-11-23",
-     "src": "discord"
-    },
-    {
-     "text": "Does the platform pay out to crypto wallets?",
-     "date": "2026-11-20",
-     "src": "discord"
-    },
-    {
-     "text": "Can I use PayPal directly instead of Whop?",
-     "date": "2026-11-07",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.65,
-    "severity": 0.8,
-    "persistence": 0.47,
-    "support_load": 0.56
-   },
-   "score": 64,
-   "share_window": 2.5,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 5
   },
   {
    "id": "C1",
@@ -496,74 +343,74 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 23,
-   "items_prev": 40,
-   "items_7d": 13,
-   "items_all": 116,
-   "reach_window": 15,
-   "reach_prev": 17,
-   "reach_7d": 8,
-   "reach_all": 48,
+   "items_window": 30,
+   "items_prev": 21,
+   "items_7d": 7,
+   "items_all": 123,
+   "reach_window": 17,
+   "reach_prev": 9,
+   "reach_7d": 4,
+   "reach_all": 50,
    "tickets_window": 5,
-   "discord_window": 18,
-   "questions_window": 8,
-   "answered_window": 5,
+   "discord_window": 25,
+   "questions_window": 13,
+   "answered_window": 7,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 23,
+   "support_load_window": 26,
    "weekly": [
-    10,
     7,
     9,
     0,
     2,
     8,
     13,
+    7,
     0
    ],
    "weeks_active_6": 4,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-19",
-   "last_seen": "2026-11-26",
-   "trend_ratio": 0.59,
+   "last_seen": "2026-12-06",
+   "trend_ratio": 1.41,
    "samples": [
     {
-     "text": "Views display 0 despite 100k actual views",
-     "date": "2026-11-26",
+     "text": "Are views counted if platform shows minimum hit but ClipMarket doesn't?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Website still not updated and showing pending; please check",
-     "date": "2026-11-25",
+     "text": "Do views really take long to update?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Views taking up to 12 hours to update",
-     "date": "2026-11-25",
+     "text": "Do views really take a long time to update?",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Why are my views not reflecting on the platform?",
-     "date": "2026-11-25",
+     "text": "Views last measured 9 hours ago; can I send link in ticket?",
+     "date": "2026-12-02",
      "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.82,
+    "reach": 0.85,
     "severity": 1.0,
-    "persistence": 0.36,
-    "support_load": 0.69
+    "persistence": 0.64,
+    "support_load": 0.76
    },
-   "score": 61,
-   "share_window": 4.8,
+   "score": 67,
+   "share_window": 6.5,
    "signals": [
     "Money, trust or fraud",
     "Keeps coming back after support answers it",
     "Raised in both Discord and tickets"
    ],
-   "rank": 6
+   "rank": 4
   },
   {
    "id": "C11",
@@ -577,73 +424,403 @@
    "added_on": "2026-11-02",
    "fixed_on": null,
    "new": false,
-   "status": "recurring",
-   "items_window": 29,
-   "items_prev": 68,
-   "items_7d": 3,
-   "items_all": 192,
-   "reach_window": 20,
-   "reach_prev": 30,
-   "reach_7d": 3,
-   "reach_all": 65,
+   "status": "unanswered",
+   "items_window": 50,
+   "items_prev": 52,
+   "items_7d": 24,
+   "items_all": 217,
+   "reach_window": 24,
+   "reach_prev": 29,
+   "reach_7d": 12,
+   "reach_all": 70,
    "tickets_window": 0,
-   "discord_window": 29,
-   "questions_window": 19,
+   "discord_window": 50,
+   "questions_window": 20,
    "answered_window": 14,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 21,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 135,
+   "unanswered_samples": [
+    "Will there be a 100k campaign by end of year?"
+   ],
+   "support_load_window": 22,
    "weekly": [
-    28,
     15,
     8,
     2,
     14,
     10,
     3,
-    0
+    15,
+    10
    ],
-   "weeks_active_6": 5,
+   "weeks_active_6": 6,
    "recurring_after_answers": true,
    "since_fix": 0,
    "first_seen": "2026-08-31",
-   "last_seen": "2026-11-26",
-   "trend_ratio": 0.43,
+   "last_seen": "2026-12-07",
+   "trend_ratio": 0.96,
    "samples": [
     {
-     "text": "Wants campaigns to be available more continuously",
-     "date": "2026-11-26",
+     "text": "Asks for budget refill",
+     "date": "2026-12-07",
      "src": "discord"
     },
     {
-     "text": "wants a new campaign to be launched",
+     "text": "Says members need a budget refill",
+     "date": "2026-12-07",
+     "src": "discord"
+    },
+    {
+     "text": "Asks for increased campaign budgets",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Asks for V11 budget refill",
+     "date": "2026-12-06",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.95,
+    "severity": 0.8,
+    "persistence": 0.65,
+    "support_load": 0.72
+   },
+   "score": 64,
+   "share_window": 10.8,
+   "signals": [
+    "Keeps coming back after support answers it"
+   ],
+   "rank": 5
+  },
+  {
+   "id": "C10",
+   "name": "Campaign budget is gone before I can earn",
+   "description": "Budgets run out within hours or days of launch, often before clippers' clips are reviewed, tracked or even submitted, so early posts go unpaid.",
+   "area": "tasks_projects",
+   "root_cause": "policy",
+   "severity": 4,
+   "feature": "Per-clipper budget caps, budget-remaining indicator and reservation at submission",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 24,
+   "items_prev": 23,
+   "items_7d": 12,
+   "items_all": 115,
+   "reach_window": 19,
+   "reach_prev": 13,
+   "reach_7d": 11,
+   "reach_all": 54,
+   "tickets_window": 2,
+   "discord_window": 22,
+   "questions_window": 9,
+   "answered_window": 5,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 116,
+   "unanswered_samples": [
+    "Will the campaign budget last until tomorrow?"
+   ],
+   "support_load_window": 11,
+   "weekly": [
+    8,
+    1,
+    4,
+    2,
+    4,
+    6,
+    10,
+    2
+   ],
+   "weeks_active_6": 6,
+   "recurring_after_answers": true,
+   "since_fix": 0,
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 1.04,
+   "samples": [
+    {
+     "text": "Budget running short while invites keep growing the community",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Budget exhausted too quickly by newcomers",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Campaign leaks make budgets get eaten faster than before",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Is the campaign budget already used up?",
+     "date": "2026-12-06",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.88,
+    "severity": 0.8,
+    "persistence": 0.68,
+    "support_load": 0.57
+   },
+   "score": 60,
+   "share_window": 5.2,
+   "signals": [
+    "Keeps coming back after support answers it",
+    "Raised in both Discord and tickets"
+   ],
+   "rank": 6
+  },
+  {
+   "id": "C31",
+   "name": "Instagram restricts or age-gates my clips, hurting views",
+   "description": "Clippers find their Instagram accounts or big clips restricted or age-gated, don't know why or how to lift it, wonder if it's a platform bug, and worry about losing the views that count toward pay.",
+   "area": "other",
+   "root_cause": "communication_gap",
+   "severity": 4,
+   "feature": "Guide to Instagram restrictions and age-gates, with steps to clear them and how views are handled",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 20,
+   "items_prev": 13,
+   "items_7d": 1,
+   "items_all": 38,
+   "reach_window": 15,
+   "reach_prev": 4,
+   "reach_7d": 1,
+   "reach_all": 20,
+   "tickets_window": 0,
+   "discord_window": 20,
+   "questions_window": 20,
+   "answered_window": 6,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 167,
+   "unanswered_samples": [
+    "Does using a VPN get social accounts restricted?"
+   ],
+   "support_load_window": 7,
+   "weekly": [
+    0,
+    7,
+    1,
+    10,
+    7,
+    2,
+    1,
+    0
+   ],
+   "weeks_active_6": 5,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-10-10",
+   "last_seen": "2026-11-30",
+   "trend_ratio": 1.5,
+   "samples": [
+    {
+     "text": "Does using a VPN get social accounts restricted?",
+     "date": "2026-11-30",
+     "src": "discord"
+    },
+    {
+     "text": "Why do pages get limited reach?",
      "date": "2026-11-25",
      "src": "discord"
     },
     {
-     "text": "Add extra budget to depleted campaign",
+     "text": "Is a page broken when it gets limited reach on Instagram?",
      "date": "2026-11-25",
      "src": "discord"
     },
     {
-     "text": "Wants a new campaign (v10) to launch",
+     "text": "Why have my Instagram views dropped a lot despite no violations?",
      "date": "2026-11-21",
      "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.9,
+    "reach": 0.82,
     "severity": 0.8,
-    "persistence": 0.42,
-    "support_load": 0.67
+    "persistence": 0.75,
+    "support_load": 0.48
    },
    "score": 58,
-   "share_window": 6.0,
+   "share_window": 4.3,
    "signals": [
-    "Keeps coming back after support answers it"
+    "Rising: 20 mentions vs 13 the 4 weeks before"
    ],
    "rank": 7
+  },
+  {
+   "id": "C27",
+   "name": "Unclear which edits and posts are allowed",
+   "description": "Clippers ask whether crossposting, multiple posts of one clip, watermarks, music, sound effects, voice changers or cuts are allowed and risk rejection.",
+   "area": "tasks_projects",
+   "root_cause": "communication_gap",
+   "severity": 3,
+   "feature": "Do's and don'ts section in each brief with clip examples",
+   "fix_confidence": "high",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 13,
+   "items_prev": 11,
+   "items_7d": 2,
+   "items_all": 119,
+   "reach_window": 8,
+   "reach_prev": 10,
+   "reach_7d": 2,
+   "reach_all": 53,
+   "tickets_window": 0,
+   "discord_window": 13,
+   "questions_window": 13,
+   "answered_window": 10,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 134,
+   "unanswered_samples": [
+    "Is this clip okay to post?"
+   ],
+   "support_load_window": 10,
+   "weekly": [
+    1,
+    8,
+    1,
+    11,
+    0,
+    0,
+    2,
+    0
+   ],
+   "weeks_active_6": 3,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-18",
+   "last_seen": "2026-12-01",
+   "trend_ratio": 1.17,
+   "samples": [
+    {
+     "text": "Is this clip okay to post?",
+     "date": "2026-12-01",
+     "src": "discord"
+    },
+    {
+     "text": "Can I reuse a video from a previous campaign in a new one?",
+     "date": "2026-12-01",
+     "src": "discord"
+    },
+    {
+     "text": "Is background music allowed in clips?",
+     "date": "2026-11-12",
+     "src": "discord"
+    },
+    {
+     "text": "Is background music allowed when editing clips?",
+     "date": "2026-11-12",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.65,
+    "severity": 0.6,
+    "persistence": 0.47,
+    "support_load": 0.55
+   },
+   "score": 58,
+   "share_window": 2.8,
+   "signals": [],
+   "rank": 8
+  },
+  {
+   "id": "C20",
+   "name": "Unclear how and when to submit analytics or request early payout",
+   "description": "Clippers ask where, when and how to record analytics or demographics, whether early payout is needed, and don't realise it locks their earnings; submission errors also occur.",
+   "area": "payouts",
+   "root_cause": "communication_gap",
+   "severity": 3,
+   "feature": "In-app payout checklist with analytics upload step and lock warning",
+   "fix_confidence": "high",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 14,
+   "items_prev": 92,
+   "items_7d": 11,
+   "items_all": 275,
+   "reach_window": 7,
+   "reach_prev": 40,
+   "reach_7d": 4,
+   "reach_all": 89,
+   "tickets_window": 4,
+   "discord_window": 10,
+   "questions_window": 14,
+   "answered_window": 6,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 26,
+   "unanswered_samples": [
+    "Where do I submit analytics?"
+   ],
+   "support_load_window": 11,
+   "weekly": [
+    7,
+    34,
+    26,
+    1,
+    1,
+    1,
+    10,
+    1
+   ],
+   "weeks_active_6": 6,
+   "recurring_after_answers": true,
+   "since_fix": 0,
+   "first_seen": "2026-08-21",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.16,
+   "samples": [
+    {
+     "text": "How do I send analytics once the clip is live?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Is there a time limit for submitting analytics?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Is audience analytics shared per clip or once per account?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Is analytics sharing required for every clip?",
+     "date": "2026-12-06",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.61,
+    "severity": 0.6,
+    "persistence": 0.5,
+    "support_load": 0.57
+   },
+   "score": 58,
+   "share_window": 3.0,
+   "signals": [
+    "Keeps coming back after support answers it",
+    "Raised in both Discord and tickets"
+   ],
+   "rank": 9
   },
   {
    "id": "C16",
@@ -658,38 +835,38 @@
    "fixed_on": null,
    "new": false,
    "status": "quiet",
-   "items_window": 18,
-   "items_prev": 42,
+   "items_window": 17,
+   "items_prev": 28,
    "items_7d": 0,
    "items_all": 136,
-   "reach_window": 11,
-   "reach_prev": 16,
+   "reach_window": 10,
+   "reach_prev": 13,
    "reach_7d": 0,
    "reach_all": 48,
    "tickets_window": 0,
-   "discord_window": 18,
-   "questions_window": 17,
-   "answered_window": 15,
+   "discord_window": 17,
+   "questions_window": 16,
+   "answered_window": 14,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 17,
+   "support_load_window": 16,
    "weekly": [
-    20,
     3,
     5,
     1,
     17,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 3,
+   "weeks_active_6": 2,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-20",
    "last_seen": "2026-11-10",
-   "trend_ratio": 0.44,
+   "trend_ratio": 0.62,
    "samples": [
     {
      "text": "Provide canonical facts about the show for clip captions",
@@ -713,261 +890,15 @@
     }
    ],
    "score_parts": {
-    "reach": 0.74,
+    "reach": 0.71,
     "severity": 0.6,
-    "persistence": 0.25,
-    "support_load": 0.63
+    "persistence": 0.21,
+    "support_load": 0.65
    },
-   "score": 58,
+   "score": 56,
    "share_window": 3.7,
    "signals": [],
-   "rank": 8
-  },
-  {
-   "id": "C31",
-   "name": "Instagram restricts or age-gates my clips, hurting views",
-   "description": "Clippers find their Instagram accounts or big clips restricted or age-gated, don't know why or how to lift it, wonder if it's a platform bug, and worry about losing the views that count toward pay.",
-   "area": "other",
-   "root_cause": "communication_gap",
-   "severity": 4,
-   "feature": "Guide to Instagram restrictions and age-gates, with steps to clear them and how views are handled",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "unanswered",
-   "items_window": 19,
-   "items_prev": 18,
-   "items_7d": 2,
-   "items_all": 37,
-   "reach_window": 14,
-   "reach_prev": 7,
-   "reach_7d": 2,
-   "reach_all": 20,
-   "tickets_window": 0,
-   "discord_window": 19,
-   "questions_window": 19,
-   "answered_window": 6,
-   "unanswered_7d": 2,
-   "oldest_unanswered_h": 113,
-   "unanswered_samples": [
-    "Is a page broken when it gets limited reach on Instagram?",
-    "Why do pages get limited reach?"
-   ],
-   "support_load_window": 7,
-   "weekly": [
-    5,
-    0,
-    7,
-    1,
-    10,
-    7,
-    2,
-    0
-   ],
-   "weeks_active_6": 5,
-   "recurring_after_answers": true,
-   "since_fix": 0,
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-11-25",
-   "trend_ratio": 1.05,
-   "samples": [
-    {
-     "text": "Why do pages get limited reach?",
-     "date": "2026-11-25",
-     "src": "discord"
-    },
-    {
-     "text": "Is a page broken when it gets limited reach on Instagram?",
-     "date": "2026-11-25",
-     "src": "discord"
-    },
-    {
-     "text": "Why have my Instagram views dropped a lot despite no violations?",
-     "date": "2026-11-21",
-     "src": "discord"
-    },
-    {
-     "text": "asks staff to fix their Instagram issue",
-     "date": "2026-11-19",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.8,
-    "severity": 0.8,
-    "persistence": 0.6,
-    "support_load": 0.45
-   },
-   "score": 55,
-   "share_window": 3.9,
-   "signals": [
-    "Keeps coming back after support answers it"
-   ],
-   "rank": 9
-  },
-  {
-   "id": "C10",
-   "name": "Campaign budget is gone before I can earn",
-   "description": "Budgets run out within hours or days of launch, often before clippers' clips are reviewed, tracked or even submitted, so early posts go unpaid.",
-   "area": "tasks_projects",
-   "root_cause": "policy",
-   "severity": 4,
-   "feature": "Per-clipper budget caps, budget-remaining indicator and reservation at submission",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 16,
-   "items_prev": 20,
-   "items_7d": 6,
-   "items_all": 103,
-   "reach_window": 11,
-   "reach_prev": 11,
-   "reach_7d": 3,
-   "reach_all": 47,
-   "tickets_window": 3,
-   "discord_window": 13,
-   "questions_window": 10,
-   "answered_window": 8,
-   "unanswered_7d": 1,
-   "oldest_unanswered_h": 106,
-   "unanswered_samples": [
-    "What happened to the campaign budget?"
-   ],
-   "support_load_window": 17,
-   "weekly": [
-    10,
-    8,
-    1,
-    4,
-    2,
-    4,
-    6,
-    0
-   ],
-   "weeks_active_6": 5,
-   "recurring_after_answers": true,
-   "since_fix": 0,
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-11-28",
-   "trend_ratio": 0.81,
-   "samples": [
-    {
-     "text": "Will I still be paid while payout review shows budget ran out?",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "Still paid if clip submitted before budget ran out but views came after?",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "What happened to the campaign budget?",
-     "date": "2026-11-25",
-     "src": "discord"
-    },
-    {
-     "text": "Campaign budget depleted too fast",
-     "date": "2026-11-25",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.74,
-    "severity": 0.8,
-    "persistence": 0.52,
-    "support_load": 0.63
-   },
-   "score": 55,
-   "share_window": 3.3,
-   "signals": [
-    "Keeps coming back after support answers it",
-    "Raised in both Discord and tickets"
-   ],
    "rank": 10
-  },
-  {
-   "id": "C27",
-   "name": "Unclear which edits and posts are allowed",
-   "description": "Clippers ask whether crossposting, multiple posts of one clip, watermarks, music, sound effects, voice changers or cuts are allowed and risk rejection.",
-   "area": "tasks_projects",
-   "root_cause": "communication_gap",
-   "severity": 3,
-   "feature": "Do's and don'ts section in each brief with clip examples",
-   "fix_confidence": "high",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 12,
-   "items_prev": 13,
-   "items_7d": 0,
-   "items_all": 117,
-   "reach_window": 6,
-   "reach_prev": 12,
-   "reach_7d": 0,
-   "reach_all": 52,
-   "tickets_window": 1,
-   "discord_window": 11,
-   "questions_window": 12,
-   "answered_window": 10,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 11,
-   "weekly": [
-    1,
-    1,
-    8,
-    1,
-    11,
-    0,
-    0,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-18",
-   "last_seen": "2026-11-12",
-   "trend_ratio": 0.93,
-   "samples": [
-    {
-     "text": "Is background music allowed in clips?",
-     "date": "2026-11-12",
-     "src": "discord"
-    },
-    {
-     "text": "Is background music allowed when editing clips?",
-     "date": "2026-11-12",
-     "src": "discord"
-    },
-    {
-     "text": "Will mixing PBB footage into a clip still get views/pass rules?",
-     "date": "2026-11-11",
-     "src": "discord"
-    },
-    {
-     "text": "Can meme images be used in the edit?",
-     "date": "2026-11-10",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.58,
-    "severity": 0.6,
-    "persistence": 0.39,
-    "support_load": 0.54
-   },
-   "score": 54,
-   "share_window": 2.5,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 11
   },
   {
    "id": "C14",
@@ -982,72 +913,313 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 12,
-   "items_prev": 40,
-   "items_7d": 4,
-   "items_all": 145,
+   "items_window": 14,
+   "items_prev": 32,
+   "items_7d": 5,
+   "items_all": 150,
    "reach_window": 6,
-   "reach_prev": 23,
-   "reach_7d": 2,
-   "reach_all": 70,
-   "tickets_window": 2,
-   "discord_window": 10,
-   "questions_window": 11,
-   "answered_window": 10,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 13,
+   "reach_prev": 21,
+   "reach_7d": 3,
+   "reach_all": 72,
+   "tickets_window": 0,
+   "discord_window": 14,
+   "questions_window": 13,
+   "answered_window": 9,
+   "unanswered_7d": 2,
+   "oldest_unanswered_h": 100,
+   "unanswered_samples": [
+    "How do I get Tier 1 audience views?",
+    "How to get Tier 1 views/audience?"
+   ],
+   "support_load_window": 9,
    "weekly": [
-    13,
     3,
     13,
     4,
     5,
     0,
     4,
+    5,
+    0
+   ],
+   "weeks_active_6": 4,
+   "recurring_after_answers": true,
+   "since_fix": 0,
+   "first_seen": "2026-08-21",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.45,
+   "samples": [
+    {
+     "text": "Which countries count as Tier 1 in general?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Which countries count as Tier 1 for the TV pilot campaigns?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "How to get Tier 1 views/audience?",
+     "date": "2026-12-03",
+     "src": "discord"
+    },
+    {
+     "text": "How do I get Tier 1 audience views?",
+     "date": "2026-12-03",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.57,
+    "severity": 0.6,
+    "persistence": 0.33,
+    "support_load": 0.53
+   },
+   "score": 52,
+   "share_window": 3.0,
+   "signals": [
+    "Keeps coming back after support answers it"
+   ],
+   "rank": 11
+  },
+  {
+   "id": "C23",
+   "name": "View botters are earning and not being exposed",
+   "description": "Clippers suspect campaign budgets are drained by botted views and ask for botters to be removed, publicly listed and unpaid.",
+   "area": "community_social",
+   "root_cause": "policy",
+   "severity": 5,
+   "feature": "Bot detection on view data, with published enforcement and removals",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 10,
+   "items_prev": 12,
+   "items_7d": 5,
+   "items_all": 28,
+   "reach_window": 5,
+   "reach_prev": 7,
+   "reach_7d": 2,
+   "reach_all": 14,
+   "tickets_window": 0,
+   "discord_window": 10,
+   "questions_window": 7,
+   "answered_window": 6,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 117,
+   "unanswered_samples": [
+    "What does botting mean in this context?"
+   ],
+   "support_load_window": 10,
+   "weekly": [
+    5,
+    2,
+    0,
+    2,
+    3,
+    0,
+    5,
+    0
+   ],
+   "weeks_active_6": 3,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-09-21",
+   "last_seen": "2026-12-02",
+   "trend_ratio": 0.85,
+   "samples": [
+    {
+     "text": "What does botting mean in this context?",
+     "date": "2026-12-02",
+     "src": "discord"
+    },
+    {
+     "text": "Too many view botters in the server",
+     "date": "2026-12-02",
+     "src": "discord"
+    },
+    {
+     "text": "Be stricter on view botting",
+     "date": "2026-12-02",
+     "src": "discord"
+    },
+    {
+     "text": "Many view botters in the server compared to other clipping servers",
+     "date": "2026-12-02",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.53,
+    "severity": 1.0,
+    "persistence": 0.37,
+    "support_load": 0.55
+   },
+   "score": 51,
+   "share_window": 2.2,
+   "signals": [
+    "Money, trust or fraud"
+   ],
+   "rank": 12
+  },
+  {
+   "id": "C5",
+   "name": "Only PayPal works; I need bank or other payouts",
+   "description": "Clippers in countries where PayPal is unavailable or banned, or who have no PayPal, ask for bank transfer, crypto, GCash and similar withdrawal methods.",
+   "area": "payouts",
+   "root_cause": "product_gap",
+   "severity": 4,
+   "feature": "Add bank transfer and regional or crypto withdrawal methods",
+   "fix_confidence": "high",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 3,
+   "items_prev": 24,
+   "items_7d": 0,
+   "items_all": 99,
+   "reach_window": 3,
+   "reach_prev": 13,
+   "reach_7d": 0,
+   "reach_all": 36,
+   "tickets_window": 0,
+   "discord_window": 3,
+   "questions_window": 1,
+   "answered_window": 1,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 4,
+   "weekly": [
+    3,
+    3,
+    9,
+    0,
+    1,
+    1,
+    1,
     0
    ],
    "weeks_active_6": 4,
    "recurring_after_answers": false,
    "since_fix": 0,
-   "first_seen": "2026-08-21",
-   "last_seen": "2026-11-28",
-   "trend_ratio": 0.32,
+   "first_seen": "2026-08-26",
+   "last_seen": "2026-11-30",
+   "trend_ratio": 0.16,
    "samples": [
     {
-     "text": "How much Tier 1 audience is needed per clip for payout?",
-     "date": "2026-11-28",
+     "text": "Add Pakistani banks like UBL and Faysal as withdrawal methods",
+     "date": "2026-11-30",
      "src": "discord"
     },
     {
-     "text": "Are pages with spam bio but English clip captions and 50% Tier 1 allowed?",
-     "date": "2026-11-27",
+     "text": "Add Indian bank account as a payout option",
+     "date": "2026-11-23",
      "src": "discord"
     },
     {
-     "text": "Does the minimum views apply per video?",
-     "date": "2026-11-25",
+     "text": "Does the platform pay out to crypto wallets?",
+     "date": "2026-11-20",
      "src": "discord"
     },
     {
-     "text": "What is the minimum views requirement?",
-     "date": "2026-11-25",
+     "text": "Can I use PayPal directly instead of Whop?",
+     "date": "2026-11-07",
      "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.58,
-    "severity": 0.6,
+    "reach": 0.41,
+    "severity": 0.8,
     "persistence": 0.33,
-    "support_load": 0.57
+    "support_load": 0.37
    },
-   "score": 53,
-   "share_window": 2.5,
-   "signals": [
-    "Raised in both Discord and tickets"
+   "score": 50,
+   "share_window": 0.7,
+   "signals": [],
+   "rank": 13
+  },
+  {
+   "id": "C33",
+   "name": "Unclear maximum payout per video and whether it rises",
+   "description": "Clippers ask what the per-video payout cap is for a campaign, whether a cap still applies and whether it will be raised.",
+   "area": "tasks_projects",
+   "root_cause": "communication_gap",
+   "severity": 3,
+   "feature": "State the per-video payout cap in each campaign brief and FAQ",
+   "fix_confidence": "high",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "unanswered",
+   "items_window": 4,
+   "items_prev": 0,
+   "items_7d": 3,
+   "items_all": 7,
+   "reach_window": 4,
+   "reach_prev": 0,
+   "reach_7d": 3,
+   "reach_all": 6,
+   "tickets_window": 0,
+   "discord_window": 4,
+   "questions_window": 2,
+   "answered_window": 0,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 0,
+   "weekly": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0
    ],
-   "rank": 12
+   "weeks_active_6": 2,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-10-09",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 5.0,
+   "samples": [
+    {
+     "text": "When will the $1500 max win cap return?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Reduce the max win cap per clip",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Cap maximum budget per post at 50 USD",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "Has the campaign hit its max win cap again?",
+     "date": "2026-11-15",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.47,
+    "severity": 0.6,
+    "persistence": 0.67,
+    "support_load": 0.0
+   },
+   "score": 46,
+   "share_window": 0.9,
+   "signals": [],
+   "rank": 14
   },
   {
    "id": "C17",
@@ -1062,39 +1234,44 @@
    "fixed_on": null,
    "new": false,
    "status": "recurring",
-   "items_window": 17,
-   "items_prev": 40,
-   "items_7d": 0,
-   "items_all": 132,
-   "reach_window": 9,
+   "items_window": 6,
+   "items_prev": 49,
+   "items_7d": 1,
+   "items_all": 133,
+   "reach_window": 5,
    "reach_prev": 18,
-   "reach_7d": 0,
-   "reach_all": 49,
-   "tickets_window": 8,
-   "discord_window": 9,
-   "questions_window": 15,
-   "answered_window": 11,
+   "reach_7d": 1,
+   "reach_all": 50,
+   "tickets_window": 1,
+   "discord_window": 5,
+   "questions_window": 6,
+   "answered_window": 5,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 23,
+   "support_load_window": 6,
    "weekly": [
-    17,
     9,
     11,
     11,
     4,
     2,
     0,
+    1,
     0
    ],
    "weeks_active_6": 4,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-29",
-   "last_seen": "2026-11-17",
-   "trend_ratio": 0.44,
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.14,
    "samples": [
+    {
+     "text": "How long does clip review take? Mine has waited weeks",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
     {
      "text": "When will V9 clips be reviewed and rejected?",
      "date": "2026-11-17",
@@ -1109,25 +1286,182 @@
      "text": "What happens when a submission is in review?",
      "date": "2026-11-13",
      "src": "discord"
-    },
-    {
-     "text": "Analytics not reviewed after more than 7 days; ticket needs checking",
-     "date": "2026-11-09",
-     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.68,
+    "reach": 0.53,
     "severity": 0.8,
     "persistence": 0.33,
-    "support_load": 0.69
+    "support_load": 0.45
    },
-   "score": 52,
-   "share_window": 3.5,
+   "score": 44,
+   "share_window": 1.3,
    "signals": [
     "Raised in both Discord and tickets"
    ],
-   "rank": 13
+   "rank": 15
+  },
+  {
+   "id": "C24",
+   "name": "10-minute submit window and hourly limit are too tight",
+   "description": "Clippers can't schedule posts for peak hours under the 10-minute submission rule, and the 5-per-hour cap limits active clippers.",
+   "area": "tasks_projects",
+   "root_cause": "policy",
+   "severity": 3,
+   "feature": "Extend submission window to 30 minutes and raise hourly cap",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 7,
+   "items_prev": 12,
+   "items_7d": 2,
+   "items_all": 54,
+   "reach_window": 4,
+   "reach_prev": 8,
+   "reach_7d": 2,
+   "reach_all": 31,
+   "tickets_window": 4,
+   "discord_window": 3,
+   "questions_window": 5,
+   "answered_window": 3,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 36,
+   "unanswered_samples": [
+    "What is the maximum number of submissions allowed per hour?"
+   ],
+   "support_load_window": 10,
+   "weekly": [
+    1,
+    6,
+    2,
+    4,
+    1,
+    0,
+    2,
+    0
+   ],
+   "weeks_active_6": 4,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-09-05",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.62,
+   "samples": [
+    {
+     "text": "Can a clip submitted after the deadline be submitted manually?",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
+    {
+     "text": "What is the maximum number of submissions allowed per hour?",
+     "date": "2026-12-05",
+     "src": "discord"
+    },
+    {
+     "text": "Another clip rejected for same limit issue; please review",
+     "date": "2026-11-16",
+     "src": "ticket"
+    },
+    {
+     "text": "Show the 5 submissions per hour limit on campaign page or site",
+     "date": "2026-11-15",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.47,
+    "severity": 0.6,
+    "persistence": 0.37,
+    "support_load": 0.55
+   },
+   "score": 41,
+   "share_window": 1.5,
+   "signals": [
+    "Raised in both Discord and tickets"
+   ],
+   "rank": 16
+  },
+  {
+   "id": "C25",
+   "name": "Website won't load or log in",
+   "description": "The site, campaign page and sign-up fail to load or log in on Chrome, with errors that persist after clearing data.",
+   "area": "platform_app",
+   "root_cause": "product_gap",
+   "severity": 4,
+   "feature": "Fix site stability and add a status page with outage notices",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 4,
+   "items_prev": 22,
+   "items_7d": 1,
+   "items_all": 44,
+   "reach_window": 4,
+   "reach_prev": 12,
+   "reach_7d": 1,
+   "reach_all": 25,
+   "tickets_window": 1,
+   "discord_window": 3,
+   "questions_window": 3,
+   "answered_window": 2,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 3,
+   "weekly": [
+    1,
+    3,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "weeks_active_6": 3,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-25",
+   "last_seen": "2026-12-02",
+   "trend_ratio": 0.22,
+   "samples": [
+    {
+     "text": "Something failed to load for the member",
+     "date": "2026-12-02",
+     "src": "discord"
+    },
+    {
+     "text": "Is the ClipMarket website down right now?",
+     "date": "2026-11-18",
+     "src": "discord"
+    },
+    {
+     "text": "Does the page show 'no access' for others too?",
+     "date": "2026-11-13",
+     "src": "discord"
+    },
+    {
+     "text": "How to dismiss a prompt requiring policy agreement that can't be found",
+     "date": "2026-11-13",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.47,
+    "severity": 0.8,
+    "persistence": 0.25,
+    "support_load": 0.32
+   },
+   "score": 40,
+   "share_window": 0.9,
+   "signals": [
+    "Raised in both Discord and tickets"
+   ],
+   "rank": 17
   },
   {
    "id": "C15",
@@ -1142,38 +1476,38 @@
    "fixed_on": null,
    "new": false,
    "status": "quiet",
-   "items_window": 6,
-   "items_prev": 23,
+   "items_window": 3,
+   "items_prev": 24,
    "items_7d": 0,
    "items_all": 99,
-   "reach_window": 5,
+   "reach_window": 3,
    "reach_prev": 12,
    "reach_7d": 0,
    "reach_all": 25,
-   "tickets_window": 2,
-   "discord_window": 4,
-   "questions_window": 6,
-   "answered_window": 4,
+   "tickets_window": 1,
+   "discord_window": 2,
+   "questions_window": 3,
+   "answered_window": 2,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 6,
+   "support_load_window": 3,
    "weekly": [
-    10,
     5,
     6,
     4,
     3,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 3,
+   "weeks_active_6": 2,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-21",
    "last_seen": "2026-11-15",
-   "trend_ratio": 0.29,
+   "trend_ratio": 0.16,
    "samples": [
     {
      "text": "Please re-review and approve clip that follows the rules",
@@ -1197,17 +1531,17 @@
     }
    ],
    "score_parts": {
-    "reach": 0.53,
+    "reach": 0.41,
     "severity": 0.6,
-    "persistence": 0.25,
-    "support_load": 0.42
+    "persistence": 0.17,
+    "support_load": 0.32
    },
-   "score": 47,
-   "share_window": 1.2,
+   "score": 40,
+   "share_window": 0.7,
    "signals": [
     "Raised in both Discord and tickets"
    ],
-   "rank": 14
+   "rank": 18
   },
   {
    "id": "C7",
@@ -1222,38 +1556,38 @@
    "fixed_on": null,
    "new": false,
    "status": "quiet",
-   "items_window": 9,
-   "items_prev": 34,
+   "items_window": 4,
+   "items_prev": 28,
    "items_7d": 0,
    "items_all": 61,
-   "reach_window": 3,
-   "reach_prev": 13,
+   "reach_window": 2,
+   "reach_prev": 11,
    "reach_7d": 0,
    "reach_all": 20,
-   "tickets_window": 9,
+   "tickets_window": 4,
    "discord_window": 0,
-   "questions_window": 9,
-   "answered_window": 9,
+   "questions_window": 4,
+   "answered_window": 4,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 25,
+   "support_load_window": 10,
    "weekly": [
-    12,
     6,
     5,
     5,
     4,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 3,
+   "weeks_active_6": 2,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-10-03",
    "last_seen": "2026-11-11",
-   "trend_ratio": 0.29,
+   "trend_ratio": 0.17,
    "samples": [
     {
      "text": "How to fix issue shown in screenshot with withdrawal",
@@ -1277,95 +1611,88 @@
     }
    ],
    "score_parts": {
-    "reach": 0.41,
+    "reach": 0.32,
     "severity": 0.8,
-    "persistence": 0.25,
-    "support_load": 0.71
+    "persistence": 0.17,
+    "support_load": 0.55
    },
-   "score": 44,
-   "share_window": 1.9,
+   "score": 38,
+   "share_window": 0.9,
    "signals": [],
-   "rank": 15
+   "rank": 19
   },
   {
-   "id": "C23",
-   "name": "View botters are earning and not being exposed",
-   "description": "Clippers suspect campaign budgets are drained by botted views and ask for botters to be removed, publicly listed and unpaid.",
-   "area": "community_social",
-   "root_cause": "policy",
-   "severity": 5,
-   "feature": "Bot detection on view data, with published enforcement and removals",
+   "id": "C37",
+   "name": "Big pages or one platform drain the shared budget",
+   "description": "Clippers say large pages, or Instagram clippers, take most of a shared campaign budget, leaving small pages and YouTube clippers little to earn, and they ask for separate budgets per platform.",
+   "area": "tasks_projects",
+   "root_cause": "product_gap",
+   "severity": 3,
+   "feature": "Separate budgets per platform, plus per-clipper or per-page-size caps on campaign budget",
    "fix_confidence": "medium",
-   "added_on": "2026-11-02",
+   "added_on": "2026-12-07",
    "fixed_on": null,
-   "new": false,
+   "new": true,
    "status": "recurring",
-   "items_window": 5,
-   "items_prev": 15,
-   "items_7d": 0,
-   "items_all": 23,
-   "reach_window": 3,
-   "reach_prev": 10,
-   "reach_7d": 0,
-   "reach_all": 13,
+   "items_window": 3,
+   "items_prev": 0,
+   "items_7d": 2,
+   "items_all": 3,
+   "reach_window": 2,
+   "reach_prev": 0,
+   "reach_7d": 1,
+   "reach_all": 2,
    "tickets_window": 0,
-   "discord_window": 5,
-   "questions_window": 5,
-   "answered_window": 5,
+   "discord_window": 3,
+   "questions_window": 0,
+   "answered_window": 0,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 5,
+   "support_load_window": 1,
    "weekly": [
-    5,
-    5,
-    2,
     0,
-    2,
-    3,
     0,
+    0,
+    0,
+    0,
+    1,
+    2,
     0
    ],
-   "weeks_active_6": 3,
+   "weeks_active_6": 2,
    "recurring_after_answers": false,
    "since_fix": 0,
-   "first_seen": "2026-09-21",
-   "last_seen": "2026-11-18",
-   "trend_ratio": 0.38,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-06",
+   "trend_ratio": 4.0,
    "samples": [
     {
-     "text": "Asks staff to reject suspected botters' submissions",
-     "date": "2026-11-18",
+     "text": "Instagram clippers dominate campaign budget over YouTube",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Can we still post for V9 despite suspected botters and possibly earn?",
-     "date": "2026-11-16",
+     "text": "Separate Instagram and YouTube into different campaigns or budgets",
+     "date": "2026-12-06",
      "src": "discord"
     },
     {
-     "text": "Please investigate people botting views on campaigns",
-     "date": "2026-11-16",
-     "src": "discord"
-    },
-    {
-     "text": "How do I report a suspected botter's Instagram account?",
-     "date": "2026-11-14",
+     "text": "Big pages joining makes it hard for small clippers to compete",
+     "date": "2026-11-26",
      "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.41,
-    "severity": 1.0,
-    "persistence": 0.25,
-    "support_load": 0.39
+    "reach": 0.32,
+    "severity": 0.6,
+    "persistence": 0.67,
+    "support_load": 0.16
    },
-   "score": 44,
-   "share_window": 1.0,
-   "signals": [
-    "Money, trust or fraud"
-   ],
-   "rank": 16
+   "score": 35,
+   "share_window": 0.7,
+   "signals": [],
+   "rank": 20
   },
   {
    "id": "C8",
@@ -1380,41 +1707,44 @@
    "fixed_on": null,
    "new": false,
    "status": "unanswered",
-   "items_window": 11,
-   "items_prev": 89,
-   "items_7d": 2,
-   "items_all": 119,
-   "reach_window": 5,
+   "items_window": 3,
+   "items_prev": 93,
+   "items_7d": 1,
+   "items_all": 120,
+   "reach_window": 2,
    "reach_prev": 16,
    "reach_7d": 1,
    "reach_all": 29,
    "tickets_window": 0,
-   "discord_window": 11,
-   "questions_window": 9,
-   "answered_window": 5,
-   "unanswered_7d": 1,
-   "oldest_unanswered_h": 50,
-   "unanswered_samples": [
-    "Verification still in review though Whop is verified, what to do?"
-   ],
-   "support_load_window": 7,
+   "discord_window": 3,
+   "questions_window": 2,
+   "answered_window": 1,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 1,
    "weekly": [
-    10,
     51,
     23,
     9,
     0,
     0,
     2,
+    1,
     0
    ],
    "weeks_active_6": 3,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-09-09",
-   "last_seen": "2026-11-28",
-   "trend_ratio": 0.13,
+   "last_seen": "2026-12-01",
+   "trend_ratio": 0.04,
    "samples": [
+    {
+     "text": "How long does account verification take?",
+     "date": "2026-12-01",
+     "src": "discord"
+    },
     {
      "text": "Verification still in review though Whop is verified, what to do?",
      "date": "2026-11-28",
@@ -1429,23 +1759,18 @@
      "text": "Where do I submit my BizID?",
      "date": "2026-11-07",
      "src": "discord"
-    },
-    {
-     "text": "What is BizID?",
-     "date": "2026-11-07",
-     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.53,
+    "reach": 0.32,
     "severity": 0.8,
     "persistence": 0.25,
-    "support_load": 0.45
+    "support_load": 0.16
    },
-   "score": 43,
-   "share_window": 2.3,
+   "score": 34,
+   "share_window": 0.7,
    "signals": [],
-   "rank": 17
+   "rank": 21
   },
   {
    "id": "C21",
@@ -1459,40 +1784,47 @@
    "added_on": "2026-11-02",
    "fixed_on": null,
    "new": false,
-   "status": "quiet",
-   "items_window": 6,
-   "items_prev": 80,
-   "items_7d": 0,
-   "items_all": 406,
-   "reach_window": 4,
-   "reach_prev": 37,
-   "reach_7d": 0,
-   "reach_all": 98,
-   "tickets_window": 1,
-   "discord_window": 5,
-   "questions_window": 6,
-   "answered_window": 5,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 8,
+   "status": "unanswered",
+   "items_window": 2,
+   "items_prev": 26,
+   "items_7d": 1,
+   "items_all": 407,
+   "reach_window": 2,
+   "reach_prev": 19,
+   "reach_7d": 1,
+   "reach_all": 99,
+   "tickets_window": 0,
+   "discord_window": 2,
+   "questions_window": 2,
+   "answered_window": 0,
+   "unanswered_7d": 1,
+   "oldest_unanswered_h": 28,
+   "unanswered_samples": [
+    "Where to submit a support ticket"
+   ],
+   "support_load_window": 0,
    "weekly": [
-    19,
     2,
     5,
     5,
     1,
     0,
     0,
+    1,
     0
    ],
    "weeks_active_6": 3,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-18",
-   "last_seen": "2026-11-10",
-   "trend_ratio": 0.09,
+   "last_seen": "2026-12-06",
+   "trend_ratio": 0.11,
    "samples": [
+    {
+     "text": "Where to submit a support ticket",
+     "date": "2026-12-06",
+     "src": "discord"
+    },
     {
      "text": "Can a ticket be created in this channel?",
      "date": "2026-11-10",
@@ -1507,424 +1839,18 @@
      "text": "How do I get a support ticket opened?",
      "date": "2026-11-07",
      "src": "discord"
-    },
-    {
-     "text": "Can staff send me a support ticket?",
-     "date": "2026-11-04",
-     "src": "discord"
     }
    ],
    "score_parts": {
-    "reach": 0.48,
+    "reach": 0.32,
     "severity": 0.8,
     "persistence": 0.25,
-    "support_load": 0.48
+    "support_load": 0.0
    },
-   "score": 42,
-   "share_window": 1.2,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 18
-  },
-  {
-   "id": "C2",
-   "name": "My clip is stuck on Monitoring or waiting for data",
-   "description": "Submissions stay on Monitoring or 'waiting for data' for a day or more, even after passing the view minimum, so no estimate or payout option appears.",
-   "area": "platform_app",
-   "root_cause": "product_gap",
-   "severity": 4,
-   "feature": "Fix monitoring pipeline and alert clippers when a submission is stuck",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 4,
-   "items_prev": 37,
-   "items_7d": 0,
-   "items_all": 83,
-   "reach_window": 3,
-   "reach_prev": 14,
-   "reach_7d": 0,
-   "reach_all": 31,
-   "tickets_window": 3,
-   "discord_window": 1,
-   "questions_window": 4,
-   "answered_window": 3,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 8,
-   "weekly": [
-    19,
-    1,
-    8,
-    3,
-    1,
-    0,
-    0,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-09-07",
-   "last_seen": "2026-11-14",
-   "trend_ratio": 0.13,
-   "samples": [
-    {
-     "text": "Stuck at 7k views on V8, can't request payout",
-     "date": "2026-11-14",
-     "src": "discord"
-    },
-    {
-     "text": "18k-view reel not showing in my submissions tab",
-     "date": "2026-11-05",
-     "src": "ticket"
-    },
-    {
-     "text": "Why no payout option though I hit the minimum views?",
-     "date": "2026-11-03",
-     "src": "ticket"
-    },
-    {
-     "text": "Why is request early payout not showing on my submission?",
-     "date": "2026-11-03",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.41,
-    "severity": 0.8,
-    "persistence": 0.25,
-    "support_load": 0.48
-   },
-   "score": 41,
-   "share_window": 0.8,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 19
-  },
-  {
-   "id": "C24",
-   "name": "10-minute submit window and hourly limit are too tight",
-   "description": "Clippers can't schedule posts for peak hours under the 10-minute submission rule, and the 5-per-hour cap limits active clippers.",
-   "area": "tasks_projects",
-   "root_cause": "policy",
-   "severity": 3,
-   "feature": "Extend submission window to 30 minutes and raise hourly cap",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 7,
-   "items_prev": 18,
-   "items_7d": 0,
-   "items_all": 52,
-   "reach_window": 4,
-   "reach_prev": 11,
-   "reach_7d": 0,
-   "reach_all": 30,
-   "tickets_window": 5,
-   "discord_window": 2,
-   "questions_window": 5,
-   "answered_window": 4,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 11,
-   "weekly": [
-    4,
-    1,
-    6,
-    2,
-    4,
-    1,
-    0,
-    0
-   ],
-   "weeks_active_6": 4,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-09-05",
-   "last_seen": "2026-11-16",
-   "trend_ratio": 0.42,
-   "samples": [
-    {
-     "text": "Another clip rejected for same limit issue; please review",
-     "date": "2026-11-16",
-     "src": "ticket"
-    },
-    {
-     "text": "Show the 5 submissions per hour limit on campaign page or site",
-     "date": "2026-11-15",
-     "src": "ticket"
-    },
-    {
-     "text": "Hourly submission limit is only shown after posting",
-     "date": "2026-11-15",
-     "src": "ticket"
-    },
-    {
-     "text": "Rejected clip submitted late due to 5 posts per hour limit; reconsider?",
-     "date": "2026-11-15",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.48,
-    "severity": 0.6,
-    "persistence": 0.33,
-    "support_load": 0.54
-   },
-   "score": 40,
-   "share_window": 1.4,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 20
-  },
-  {
-   "id": "C3",
-   "name": "My estimated earnings vanished or dropped without explanation",
-   "description": "Estimated payouts disappear from approved clips or fall by hundreds of dollars (often after an early payout request or analytics submission) with no message saying why.",
-   "area": "payouts",
-   "root_cause": "product_gap",
-   "severity": 5,
-   "feature": "Fix estimate display bug and show a change log explaining each earnings change",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 2,
-   "items_prev": 14,
-   "items_7d": 0,
-   "items_all": 65,
-   "reach_window": 2,
-   "reach_prev": 7,
-   "reach_7d": 0,
-   "reach_all": 25,
-   "tickets_window": 1,
-   "discord_window": 1,
-   "questions_window": 2,
-   "answered_window": 2,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 3,
-   "weekly": [
-    5,
-    1,
-    1,
-    2,
-    0,
-    0,
-    0,
-    0
-   ],
-   "weeks_active_6": 2,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-09-06",
-   "last_seen": "2026-11-07",
-   "trend_ratio": 0.2,
-   "samples": [
-    {
-     "text": "Why was payout reduced: low Tier 1 audience or low likes?",
-     "date": "2026-11-07",
-     "src": "discord"
-    },
-    {
-     "text": "Should locked amount be fully paid since it met 50% audience requirement?",
-     "date": "2026-11-07",
-     "src": "ticket"
-    },
-    {
-     "text": "Why am I not eligible for payout though my clip was approved?",
-     "date": "2026-10-29",
-     "src": "ticket"
-    },
-    {
-     "text": "What exactly was edited in my analytics?",
-     "date": "2026-10-23",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.33,
-    "severity": 1.0,
-    "persistence": 0.17,
-    "support_load": 0.3
-   },
-   "score": 39,
+   "score": 31,
    "share_window": 0.4,
-   "signals": [
-    "Money, trust or fraud",
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 21
-  },
-  {
-   "id": "C25",
-   "name": "Website won't load or log in",
-   "description": "The site, campaign page and sign-up fail to load or log in on Chrome, with errors that persist after clearing data.",
-   "area": "platform_app",
-   "root_cause": "product_gap",
-   "severity": 4,
-   "feature": "Fix site stability and add a status page with outage notices",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 3,
-   "items_prev": 31,
-   "items_7d": 0,
-   "items_all": 43,
-   "reach_window": 3,
-   "reach_prev": 16,
-   "reach_7d": 0,
-   "reach_all": 24,
-   "tickets_window": 1,
-   "discord_window": 2,
-   "questions_window": 3,
-   "answered_window": 2,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 3,
-   "weekly": [
-    18,
-    1,
-    3,
-    0,
-    2,
-    1,
-    0,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-25",
-   "last_seen": "2026-11-18",
-   "trend_ratio": 0.12,
-   "samples": [
-    {
-     "text": "Is the ClipMarket website down right now?",
-     "date": "2026-11-18",
-     "src": "discord"
-    },
-    {
-     "text": "Does the page show 'no access' for others too?",
-     "date": "2026-11-13",
-     "src": "discord"
-    },
-    {
-     "text": "How to dismiss a prompt requiring policy agreement that can't be found",
-     "date": "2026-11-13",
-     "src": "ticket"
-    },
-    {
-     "text": "What happened to the site?",
-     "date": "2026-10-27",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.41,
-    "severity": 0.8,
-    "persistence": 0.25,
-    "support_load": 0.3
-   },
-   "score": 38,
-   "share_window": 0.6,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 22
-  },
-  {
-   "id": "C19",
-   "name": "Shares and saves don't count toward engagement rate",
-   "description": "Clippers are rejected at around 1% engagement, can't verify how it is calculated, and want shares and saves counted or the minimum lowered.",
-   "area": "task_review",
-   "root_cause": "policy",
-   "severity": 3,
-   "feature": "Count shares and saves; show live engagement rate and its formula",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 9,
-   "items_prev": 27,
-   "items_7d": 4,
-   "items_all": 126,
-   "reach_window": 4,
-   "reach_prev": 13,
-   "reach_7d": 1,
-   "reach_all": 34,
-   "tickets_window": 0,
-   "discord_window": 9,
-   "questions_window": 9,
-   "answered_window": 6,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 6,
-   "weekly": [
-    4,
-    2,
-    13,
-    6,
-    0,
-    0,
-    4,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-27",
-   "last_seen": "2026-11-29",
-   "trend_ratio": 0.36,
-   "samples": [
-    {
-     "text": "Is a video with 189k views and 0.4% engagement accepted, rejected or adjusted?",
-     "date": "2026-11-29",
-     "src": "discord"
-    },
-    {
-     "text": "Eight other videos with over 0.7% engagement were rejected",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "0.30% engagement should be proportionally adjusted instead of rejected",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "Rejected for low engagement, can it be adjusted instead?",
-     "date": "2026-11-28",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.48,
-    "severity": 0.6,
-    "persistence": 0.25,
-    "support_load": 0.42
-   },
-   "score": 37,
-   "share_window": 1.9,
    "signals": [],
-   "rank": 23
+   "rank": 22
   },
   {
    "id": "C35",
@@ -1938,40 +1864,45 @@
    "added_on": "2026-11-09",
    "fixed_on": null,
    "new": false,
-   "status": "quiet",
-   "items_window": 4,
-   "items_prev": 5,
-   "items_7d": 0,
-   "items_all": 9,
+   "status": "recurring",
+   "items_window": 3,
+   "items_prev": 7,
+   "items_7d": 1,
+   "items_all": 10,
    "reach_window": 2,
-   "reach_prev": 1,
-   "reach_7d": 0,
-   "reach_all": 2,
-   "tickets_window": 3,
-   "discord_window": 1,
-   "questions_window": 4,
-   "answered_window": 3,
+   "reach_prev": 2,
+   "reach_7d": 1,
+   "reach_all": 3,
+   "tickets_window": 1,
+   "discord_window": 2,
+   "questions_window": 2,
+   "answered_window": 1,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 6,
+   "support_load_window": 2,
    "weekly": [
-    0,
     0,
     5,
     2,
     2,
     0,
     0,
+    1,
     0
    ],
    "weeks_active_6": 3,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-11",
-   "trend_ratio": 0.83,
+   "last_seen": "2026-12-02",
+   "trend_ratio": 0.5,
    "samples": [
+    {
+     "text": "Add a delete button for submissions",
+     "date": "2026-12-02",
+     "src": "discord"
+    },
     {
      "text": "Clip was sent to the wrong campaign, please check support chat and fix",
      "date": "2026-11-11",
@@ -1986,105 +1917,20 @@
      "text": "Can reviewers see a post that is missing from the grid?",
      "date": "2026-11-05",
      "src": "ticket"
-    },
-    {
-     "text": "Post does not appear on the main grid of their account",
-     "date": "2026-11-05",
-     "src": "ticket"
     }
    ],
    "score_parts": {
-    "reach": 0.33,
-    "severity": 0.6,
-    "persistence": 0.36,
-    "support_load": 0.42
-   },
-   "score": 35,
-   "share_window": 0.8,
-   "signals": [
-    "Raised in both Discord and tickets"
-   ],
-   "rank": 24
-  },
-  {
-   "id": "C18",
-   "name": "Rejected for under 50% Tier 1 audience instead of partial pay",
-   "description": "High-view clips (100k to millions of views) earn nothing because Tier 1 share is below 50%, and clippers ask for proportional payouts.",
-   "area": "task_review",
-   "root_cause": "policy",
-   "severity": 3,
-   "feature": "Proportional payout for sub-50% Tier 1 audiences instead of full rejection",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "recurring",
-   "items_window": 4,
-   "items_prev": 35,
-   "items_7d": 2,
-   "items_all": 60,
-   "reach_window": 2,
-   "reach_prev": 16,
-   "reach_7d": 1,
-   "reach_all": 25,
-   "tickets_window": 2,
-   "discord_window": 2,
-   "questions_window": 4,
-   "answered_window": 4,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 8,
-   "weekly": [
-    8,
-    10,
-    14,
-    2,
-    0,
-    0,
-    2,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-22",
-   "last_seen": "2026-11-28",
-   "trend_ratio": 0.14,
-   "samples": [
-    {
-     "text": "Clips over 100k views should be proportionally adjusted, not rejected",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "Why was a 189k view clip rejected instead of proportionally adjusted?",
-     "date": "2026-11-28",
-     "src": "discord"
-    },
-    {
-     "text": "Confirms whether the Tier 1 minimum is really 5%",
-     "date": "2026-11-05",
-     "src": "ticket"
-    },
-    {
-     "text": "Asks lowest Tier 1 percentage to get paid proportionally",
-     "date": "2026-11-05",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.33,
+    "reach": 0.32,
     "severity": 0.6,
     "persistence": 0.25,
-    "support_load": 0.48
+    "support_load": 0.25
    },
-   "score": 34,
-   "share_window": 0.8,
+   "score": 30,
+   "share_window": 0.7,
    "signals": [
     "Raised in both Discord and tickets"
    ],
-   "rank": 25
+   "rank": 23
   },
   {
    "id": "C29",
@@ -2099,28 +1945,28 @@
    "fixed_on": null,
    "new": false,
    "status": "quiet",
-   "items_window": 9,
+   "items_window": 7,
    "items_prev": 8,
    "items_7d": 0,
    "items_all": 26,
-   "reach_window": 8,
-   "reach_prev": 5,
+   "reach_window": 6,
+   "reach_prev": 6,
    "reach_7d": 0,
    "reach_all": 16,
    "tickets_window": 0,
-   "discord_window": 9,
-   "questions_window": 2,
+   "discord_window": 7,
+   "questions_window": 1,
    "answered_window": 1,
    "unanswered_7d": 0,
    "oldest_unanswered_h": 0,
    "unanswered_samples": [],
-   "support_load_window": 4,
+   "support_load_window": 3,
    "weekly": [
-    4,
     1,
     0,
     3,
     7,
+    0,
     0,
     0,
     0
@@ -2130,7 +1976,7 @@
    "since_fix": 0,
    "first_seen": "2026-08-27",
    "last_seen": "2026-11-12",
-   "trend_ratio": 1.11,
+   "trend_ratio": 0.89,
    "samples": [
     {
      "text": "What is wrong with the audio in the new campaign?",
@@ -2154,251 +2000,15 @@
     }
    ],
    "score_parts": {
-    "reach": 0.65,
+    "reach": 0.57,
     "severity": 0.6,
-    "persistence": 0.37,
-    "support_load": 0.35
+    "persistence": 0.3,
+    "support_load": 0.32
    },
-   "score": 31,
-   "share_window": 1.9,
+   "score": 28,
+   "share_window": 1.5,
    "signals": [],
-   "rank": 26
-  },
-  {
-   "id": "C28",
-   "name": "Account suspended or banned with no explanation",
-   "description": "Members find their account suspended or banned without a stated reason and ask for a warning or reinstatement.",
-   "area": "account_verification",
-   "root_cause": "communication_gap",
-   "severity": 4,
-   "feature": "Suspension notice stating reason, with an appeal path",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 1,
-   "items_prev": 25,
-   "items_7d": 0,
-   "items_all": 26,
-   "reach_window": 1,
-   "reach_prev": 6,
-   "reach_7d": 0,
-   "reach_all": 7,
-   "tickets_window": 1,
-   "discord_window": 0,
-   "questions_window": 1,
-   "answered_window": 1,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 2,
-   "weekly": [
-    8,
-    8,
-    2,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "weeks_active_6": 2,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-11-08",
-   "trend_ratio": 0.08,
-   "samples": [
-    {
-     "text": "Why was Whop account suspended right after first withdrawal request?",
-     "date": "2026-11-08",
-     "src": "ticket"
-    },
-    {
-     "text": "Requesting suspension be lifted on their account",
-     "date": "2026-10-31",
-     "src": "ticket"
-    },
-    {
-     "text": "Asking for another chance after suspension for edited analytics",
-     "date": "2026-10-26",
-     "src": "ticket"
-    },
-    {
-     "text": "Please lift the suspension; I will manage the account myself",
-     "date": "2026-10-23",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.21,
-    "severity": 0.8,
-    "persistence": 0.17,
-    "support_load": 0.24
-   },
-   "score": 31,
-   "share_window": 0.2,
-   "signals": [],
-   "rank": 27
-  },
-  {
-   "id": "C6",
-   "name": "Withdrawal fees and deductions eat my small payout",
-   "description": "After the move to Whop and other providers, clippers see fees (e.g. $3.98) and tax deductions taken from small withdrawals without understanding why.",
-   "area": "payouts",
-   "root_cause": "policy",
-   "severity": 5,
-   "feature": "Show fee breakdown before withdrawing and explain the Whop payout route",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 2,
-   "items_prev": 11,
-   "items_7d": 0,
-   "items_all": 15,
-   "reach_window": 1,
-   "reach_prev": 5,
-   "reach_7d": 0,
-   "reach_all": 8,
-   "tickets_window": 0,
-   "discord_window": 2,
-   "questions_window": 2,
-   "answered_window": 0,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 0,
-   "weekly": [
-    9,
-    1,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0
-   ],
-   "weeks_active_6": 1,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-20",
-   "last_seen": "2026-11-02",
-   "trend_ratio": 0.25,
-   "samples": [
-    {
-     "text": "Is the cashout fee large?",
-     "date": "2026-11-02",
-     "src": "discord"
-    },
-    {
-     "text": "Has anyone cashed out to GoTyme, and is there a fee?",
-     "date": "2026-11-02",
-     "src": "discord"
-    },
-    {
-     "text": "What are the differences between PayPal and bank transfer in fees and speed?",
-     "date": "2026-10-23",
-     "src": "ticket"
-    },
-    {
-     "text": "Double withdrawal charged extra fees despite fees reportedly covered",
-     "date": "2026-10-16",
-     "src": "ticket"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.21,
-    "severity": 1.0,
-    "persistence": 0.08,
-    "support_load": 0.0
-   },
-   "score": 30,
-   "share_window": 0.4,
-   "signals": [
-    "Money, trust or fraud"
-   ],
-   "rank": 28
-  },
-  {
-   "id": "C13",
-   "name": "5k or 10k minimum views is too hard to reach",
-   "description": "Small and new pages struggle to reach the per-clip view minimum and ask for it to be lowered to 1k to 3k or for partial pay.",
-   "area": "tasks_projects",
-   "root_cause": "policy",
-   "severity": 3,
-   "feature": "Lower or tier the view minimum and give partial pay below it",
-   "fix_confidence": "medium",
-   "added_on": "2026-11-02",
-   "fixed_on": null,
-   "new": false,
-   "status": "quiet",
-   "items_window": 2,
-   "items_prev": 8,
-   "items_7d": 0,
-   "items_all": 32,
-   "reach_window": 2,
-   "reach_prev": 8,
-   "reach_7d": 0,
-   "reach_all": 23,
-   "tickets_window": 0,
-   "discord_window": 2,
-   "questions_window": 2,
-   "answered_window": 1,
-   "unanswered_7d": 0,
-   "oldest_unanswered_h": 0,
-   "unanswered_samples": [],
-   "support_load_window": 1,
-   "weekly": [
-    6,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "weeks_active_6": 3,
-   "recurring_after_answers": false,
-   "since_fix": 0,
-   "first_seen": "2026-08-23",
-   "last_seen": "2026-11-16",
-   "trend_ratio": 0.33,
-   "samples": [
-    {
-     "text": "Can the minimum be 7k instead of 10k?",
-     "date": "2026-11-16",
-     "src": "discord"
-    },
-    {
-     "text": "If a clip passes 1k but not 5k views, is it paid?",
-     "date": "2026-11-12",
-     "src": "discord"
-    },
-    {
-     "text": "Clip with 1,000 views was rejected",
-     "date": "2026-11-01",
-     "src": "discord"
-    },
-    {
-     "text": "How to get paid with only 2.5k views?",
-     "date": "2026-10-22",
-     "src": "discord"
-    }
-   ],
-   "score_parts": {
-    "reach": 0.33,
-    "severity": 0.6,
-    "persistence": 0.25,
-    "support_load": 0.15
-   },
-   "score": 29,
-   "share_window": 0.4,
-   "signals": [],
-   "rank": 29
+   "rank": 24
   },
   {
    "id": "C9",
@@ -2414,11 +2024,11 @@
    "new": false,
    "status": "quiet",
    "items_window": 1,
-   "items_prev": 16,
+   "items_prev": 3,
    "items_7d": 0,
    "items_all": 58,
    "reach_window": 1,
-   "reach_prev": 5,
+   "reach_prev": 3,
    "reach_7d": 0,
    "reach_all": 25,
    "tickets_window": 0,
@@ -2431,20 +2041,20 @@
    "support_load_window": 1,
    "weekly": [
     0,
-    0,
     3,
     0,
     1,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 2,
+   "weeks_active_6": 1,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-18",
    "last_seen": "2026-11-13",
-   "trend_ratio": 0.12,
+   "trend_ratio": 0.5,
    "samples": [
     {
      "text": "How many accounts can I add?",
@@ -2468,15 +2078,93 @@
     }
    ],
    "score_parts": {
-    "reach": 0.21,
+    "reach": 0.2,
     "severity": 0.8,
-    "persistence": 0.17,
-    "support_load": 0.15
+    "persistence": 0.08,
+    "support_load": 0.16
    },
-   "score": 29,
+   "score": 28,
    "share_window": 0.2,
    "signals": [],
-   "rank": 30
+   "rank": 25
+  },
+  {
+   "id": "C19",
+   "name": "Shares and saves don't count toward engagement rate",
+   "description": "Clippers are rejected at around 1% engagement, can't verify how it is calculated, and want shares and saves counted or the minimum lowered.",
+   "area": "task_review",
+   "root_cause": "policy",
+   "severity": 3,
+   "feature": "Count shares and saves; show live engagement rate and its formula",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 4,
+   "items_prev": 25,
+   "items_7d": 0,
+   "items_all": 126,
+   "reach_window": 1,
+   "reach_prev": 11,
+   "reach_7d": 0,
+   "reach_all": 34,
+   "tickets_window": 0,
+   "discord_window": 4,
+   "questions_window": 4,
+   "answered_window": 4,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 4,
+   "weekly": [
+    2,
+    13,
+    6,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   "weeks_active_6": 2,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-27",
+   "last_seen": "2026-11-29",
+   "trend_ratio": 0.19,
+   "samples": [
+    {
+     "text": "Is a video with 189k views and 0.4% engagement accepted, rejected or adjusted?",
+     "date": "2026-11-29",
+     "src": "discord"
+    },
+    {
+     "text": "Eight other videos with over 0.7% engagement were rejected",
+     "date": "2026-11-28",
+     "src": "discord"
+    },
+    {
+     "text": "0.30% engagement should be proportionally adjusted instead of rejected",
+     "date": "2026-11-28",
+     "src": "discord"
+    },
+    {
+     "text": "Rejected for low engagement, can it be adjusted instead?",
+     "date": "2026-11-28",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.2,
+    "severity": 0.6,
+    "persistence": 0.17,
+    "support_load": 0.37
+   },
+   "score": 28,
+   "share_window": 0.9,
+   "signals": [],
+   "rank": 26
   },
   {
    "id": "C36",
@@ -2508,11 +2196,11 @@
    "unanswered_samples": [],
    "support_load_window": 2,
    "weekly": [
-    0,
     3,
     0,
     0,
     5,
+    0,
     0,
     0,
     0
@@ -2546,39 +2234,117 @@
     }
    ],
    "score_parts": {
-    "reach": 0.48,
+    "reach": 0.47,
     "severity": 0.2,
     "persistence": 0.42,
-    "support_load": 0.24
+    "support_load": 0.25
    },
    "score": 27,
-   "share_window": 1.0,
+   "share_window": 1.1,
    "signals": [
     "Rising: 5 mentions vs 3 the 4 weeks before"
    ],
-   "rank": 31
+   "rank": 27
   },
   {
-   "id": "C33",
-   "name": "Unclear maximum payout per video and whether it rises",
-   "description": "Clippers ask what the per-video payout cap is for a campaign, whether a cap still applies and whether it will be raised.",
+   "id": "C13",
+   "name": "5k or 10k minimum views is too hard to reach",
+   "description": "Small and new pages struggle to reach the per-clip view minimum and ask for it to be lowered to 1k to 3k or for partial pay.",
    "area": "tasks_projects",
-   "root_cause": "communication_gap",
+   "root_cause": "policy",
    "severity": 3,
-   "feature": "State the per-video payout cap in each campaign brief and FAQ",
-   "fix_confidence": "high",
+   "feature": "Lower or tier the view minimum and give partial pay below it",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "quiet",
+   "items_window": 2,
+   "items_prev": 7,
+   "items_7d": 0,
+   "items_all": 32,
+   "reach_window": 2,
+   "reach_prev": 7,
+   "reach_7d": 0,
+   "reach_all": 23,
+   "tickets_window": 0,
+   "discord_window": 2,
+   "questions_window": 2,
+   "answered_window": 1,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 1,
+   "weekly": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "weeks_active_6": 2,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-23",
+   "last_seen": "2026-11-16",
+   "trend_ratio": 0.38,
+   "samples": [
+    {
+     "text": "Can the minimum be 7k instead of 10k?",
+     "date": "2026-11-16",
+     "src": "discord"
+    },
+    {
+     "text": "If a clip passes 1k but not 5k views, is it paid?",
+     "date": "2026-11-12",
+     "src": "discord"
+    },
+    {
+     "text": "Clip with 1,000 views was rejected",
+     "date": "2026-11-01",
+     "src": "discord"
+    },
+    {
+     "text": "How to get paid with only 2.5k views?",
+     "date": "2026-10-22",
+     "src": "discord"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.32,
+    "severity": 0.6,
+    "persistence": 0.17,
+    "support_load": 0.16
+   },
+   "score": 27,
+   "share_window": 0.4,
+   "signals": [],
+   "rank": 28
+  },
+  {
+   "id": "C2",
+   "name": "My clip is stuck on Monitoring or waiting for data",
+   "description": "Submissions stay on Monitoring or 'waiting for data' for a day or more, even after passing the view minimum, so no estimate or payout option appears.",
+   "area": "platform_app",
+   "root_cause": "product_gap",
+   "severity": 4,
+   "feature": "Fix monitoring pipeline and alert clippers when a submission is stuck",
+   "fix_confidence": "medium",
    "added_on": "2026-11-02",
    "fixed_on": null,
    "new": false,
    "status": "quiet",
    "items_window": 1,
-   "items_prev": 3,
+   "items_prev": 27,
    "items_7d": 0,
-   "items_all": 4,
+   "items_all": 83,
    "reach_window": 1,
-   "reach_prev": 2,
+   "reach_prev": 13,
    "reach_7d": 0,
-   "reach_all": 3,
+   "reach_all": 31,
    "tickets_window": 0,
    "discord_window": 1,
    "questions_window": 1,
@@ -2588,11 +2354,167 @@
    "unanswered_samples": [],
    "support_load_window": 0,
    "weekly": [
-    0,
-    0,
-    0,
-    0,
     1,
+    8,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "weeks_active_6": 2,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-09-07",
+   "last_seen": "2026-11-14",
+   "trend_ratio": 0.07,
+   "samples": [
+    {
+     "text": "Stuck at 7k views on V8, can't request payout",
+     "date": "2026-11-14",
+     "src": "discord"
+    },
+    {
+     "text": "18k-view reel not showing in my submissions tab",
+     "date": "2026-11-05",
+     "src": "ticket"
+    },
+    {
+     "text": "Why no payout option though I hit the minimum views?",
+     "date": "2026-11-03",
+     "src": "ticket"
+    },
+    {
+     "text": "Why is request early payout not showing on my submission?",
+     "date": "2026-11-03",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.2,
+    "severity": 0.8,
+    "persistence": 0.17,
+    "support_load": 0.0
+   },
+   "score": 27,
+   "share_window": 0.2,
+   "signals": [],
+   "rank": 29
+  },
+  {
+   "id": "C18",
+   "name": "Rejected for under 50% Tier 1 audience instead of partial pay",
+   "description": "High-view clips (100k to millions of views) earn nothing because Tier 1 share is below 50%, and clippers ask for proportional payouts.",
+   "area": "task_review",
+   "root_cause": "policy",
+   "severity": 3,
+   "feature": "Proportional payout for sub-50% Tier 1 audiences instead of full rejection",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "recurring",
+   "items_window": 2,
+   "items_prev": 34,
+   "items_7d": 0,
+   "items_all": 60,
+   "reach_window": 1,
+   "reach_prev": 14,
+   "reach_7d": 0,
+   "reach_all": 25,
+   "tickets_window": 0,
+   "discord_window": 2,
+   "questions_window": 2,
+   "answered_window": 2,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 2,
+   "weekly": [
+    10,
+    14,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "weeks_active_6": 2,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-22",
+   "last_seen": "2026-11-28",
+   "trend_ratio": 0.09,
+   "samples": [
+    {
+     "text": "Clips over 100k views should be proportionally adjusted, not rejected",
+     "date": "2026-11-28",
+     "src": "discord"
+    },
+    {
+     "text": "Why was a 189k view clip rejected instead of proportionally adjusted?",
+     "date": "2026-11-28",
+     "src": "discord"
+    },
+    {
+     "text": "Confirms whether the Tier 1 minimum is really 5%",
+     "date": "2026-11-05",
+     "src": "ticket"
+    },
+    {
+     "text": "Asks lowest Tier 1 percentage to get paid proportionally",
+     "date": "2026-11-05",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.2,
+    "severity": 0.6,
+    "persistence": 0.17,
+    "support_load": 0.25
+   },
+   "score": 26,
+   "share_window": 0.4,
+   "signals": [],
+   "rank": 30
+  },
+  {
+   "id": "C3",
+   "name": "My estimated earnings vanished or dropped without explanation",
+   "description": "Estimated payouts disappear from approved clips or fall by hundreds of dollars (often after an early payout request or analytics submission) with no message saying why.",
+   "area": "payouts",
+   "root_cause": "product_gap",
+   "severity": 5,
+   "feature": "Fix estimate display bug and show a change log explaining each earnings change",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "quiet",
+   "items_window": 0,
+   "items_prev": 9,
+   "items_7d": 0,
+   "items_all": 65,
+   "reach_window": 0,
+   "reach_prev": 6,
+   "reach_7d": 0,
+   "reach_all": 25,
+   "tickets_window": 0,
+   "discord_window": 0,
+   "questions_window": 0,
+   "answered_window": 0,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 0,
+   "weekly": [
+    1,
+    1,
+    2,
+    0,
+    0,
     0,
     0,
     0
@@ -2600,40 +2522,122 @@
    "weeks_active_6": 1,
    "recurring_after_answers": false,
    "since_fix": 0,
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
-   "trend_ratio": 0.5,
+   "first_seen": "2026-09-06",
+   "last_seen": "2026-11-07",
+   "trend_ratio": 0.1,
    "samples": [
     {
-     "text": "Has the campaign hit its max win cap again?",
-     "date": "2026-11-15",
+     "text": "Why was payout reduced: low Tier 1 audience or low likes?",
+     "date": "2026-11-07",
      "src": "discord"
     },
     {
-     "text": "Is there a maximum payout cap now?",
-     "date": "2026-10-11",
-     "src": "discord"
+     "text": "Should locked amount be fully paid since it met 50% audience requirement?",
+     "date": "2026-11-07",
+     "src": "ticket"
     },
     {
-     "text": "Will the maximum payout limit per video be increased?",
-     "date": "2026-10-09",
-     "src": "discord"
+     "text": "Why am I not eligible for payout though my clip was approved?",
+     "date": "2026-10-29",
+     "src": "ticket"
     },
     {
-     "text": "What is the maximum payout per video for the Arranged Marriage campaign?",
-     "date": "2026-10-09",
-     "src": "discord"
+     "text": "What exactly was edited in my analytics?",
+     "date": "2026-10-23",
+     "src": "ticket"
     }
    ],
    "score_parts": {
-    "reach": 0.21,
-    "severity": 0.6,
+    "reach": 0.0,
+    "severity": 1.0,
     "persistence": 0.08,
     "support_load": 0.0
    },
-   "score": 26,
-   "share_window": 0.2,
-   "signals": [],
+   "score": 0,
+   "share_window": 0.0,
+   "signals": [
+    "Money, trust or fraud"
+   ],
+   "rank": 31
+  },
+  {
+   "id": "C6",
+   "name": "Withdrawal fees and deductions eat my small payout",
+   "description": "After the move to Whop and other providers, clippers see fees (e.g. $3.98) and tax deductions taken from small withdrawals without understanding why.",
+   "area": "payouts",
+   "root_cause": "policy",
+   "severity": 5,
+   "feature": "Show fee breakdown before withdrawing and explain the Whop payout route",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "quiet",
+   "items_window": 0,
+   "items_prev": 12,
+   "items_7d": 0,
+   "items_all": 15,
+   "reach_window": 0,
+   "reach_prev": 5,
+   "reach_7d": 0,
+   "reach_all": 8,
+   "tickets_window": 0,
+   "discord_window": 0,
+   "questions_window": 0,
+   "answered_window": 0,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 0,
+   "weekly": [
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "weeks_active_6": 1,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-08-20",
+   "last_seen": "2026-11-02",
+   "trend_ratio": 0.08,
+   "samples": [
+    {
+     "text": "Is the cashout fee large?",
+     "date": "2026-11-02",
+     "src": "discord"
+    },
+    {
+     "text": "Has anyone cashed out to GoTyme, and is there a fee?",
+     "date": "2026-11-02",
+     "src": "discord"
+    },
+    {
+     "text": "What are the differences between PayPal and bank transfer in fees and speed?",
+     "date": "2026-10-23",
+     "src": "ticket"
+    },
+    {
+     "text": "Double withdrawal charged extra fees despite fees reportedly covered",
+     "date": "2026-10-16",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.0,
+    "severity": 1.0,
+    "persistence": 0.08,
+    "support_load": 0.0
+   },
+   "score": 0,
+   "share_window": 0.0,
+   "signals": [
+    "Money, trust or fraud"
+   ],
    "rank": 32
   },
   {
@@ -2666,16 +2670,16 @@
    "unanswered_samples": [],
    "support_load_window": 0,
    "weekly": [
-    0,
     1,
     3,
     0,
     0,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 1,
+   "weeks_active_6": 0,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-08-29",
@@ -2706,7 +2710,7 @@
    "score_parts": {
     "reach": 0.0,
     "severity": 1.0,
-    "persistence": 0.08,
+    "persistence": 0.0,
     "support_load": 0.0
    },
    "score": 0,
@@ -2715,6 +2719,84 @@
     "Money, trust or fraud"
    ],
    "rank": 33
+  },
+  {
+   "id": "C28",
+   "name": "Account suspended or banned with no explanation",
+   "description": "Members find their account suspended or banned without a stated reason and ask for a warning or reinstatement.",
+   "area": "account_verification",
+   "root_cause": "communication_gap",
+   "severity": 4,
+   "feature": "Suspension notice stating reason, with an appeal path",
+   "fix_confidence": "medium",
+   "added_on": "2026-11-02",
+   "fixed_on": null,
+   "new": false,
+   "status": "quiet",
+   "items_window": 0,
+   "items_prev": 19,
+   "items_7d": 0,
+   "items_all": 26,
+   "reach_window": 0,
+   "reach_prev": 6,
+   "reach_7d": 0,
+   "reach_all": 7,
+   "tickets_window": 0,
+   "discord_window": 0,
+   "questions_window": 0,
+   "answered_window": 0,
+   "unanswered_7d": 0,
+   "oldest_unanswered_h": 0,
+   "unanswered_samples": [],
+   "support_load_window": 0,
+   "weekly": [
+    8,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "weeks_active_6": 1,
+   "recurring_after_answers": false,
+   "since_fix": 0,
+   "first_seen": "2026-10-08",
+   "last_seen": "2026-11-08",
+   "trend_ratio": 0.05,
+   "samples": [
+    {
+     "text": "Why was Whop account suspended right after first withdrawal request?",
+     "date": "2026-11-08",
+     "src": "ticket"
+    },
+    {
+     "text": "Requesting suspension be lifted on their account",
+     "date": "2026-10-31",
+     "src": "ticket"
+    },
+    {
+     "text": "Asking for another chance after suspension for edited analytics",
+     "date": "2026-10-26",
+     "src": "ticket"
+    },
+    {
+     "text": "Please lift the suspension; I will manage the account myself",
+     "date": "2026-10-23",
+     "src": "ticket"
+    }
+   ],
+   "score_parts": {
+    "reach": 0.0,
+    "severity": 0.8,
+    "persistence": 0.08,
+    "support_load": 0.0
+   },
+   "score": 0,
+   "share_window": 0.0,
+   "signals": [],
+   "rank": 34
   },
   {
    "id": "C30",
@@ -2730,11 +2812,11 @@
    "new": false,
    "status": "quiet",
    "items_window": 0,
-   "items_prev": 8,
+   "items_prev": 3,
    "items_7d": 0,
    "items_all": 8,
    "reach_window": 0,
-   "reach_prev": 3,
+   "reach_prev": 1,
    "reach_7d": 0,
    "reach_all": 3,
    "tickets_window": 0,
@@ -2746,8 +2828,8 @@
    "unanswered_samples": [],
    "support_load_window": 0,
    "weekly": [
-    0,
     3,
+    0,
     0,
     0,
     0,
@@ -2760,7 +2842,7 @@
    "since_fix": 0,
    "first_seen": "2026-10-05",
    "last_seen": "2026-10-19",
-   "trend_ratio": 0.11,
+   "trend_ratio": 0.25,
    "samples": [
     {
      "text": "Can I change my Whop email to match ClipMarket's?",
@@ -2792,7 +2874,7 @@
    "score": 0,
    "share_window": 0.0,
    "signals": [],
-   "rank": 34
+   "rank": 35
   },
   {
    "id": "C32",
@@ -2825,15 +2907,15 @@
    "support_load_window": 0,
    "weekly": [
     0,
-    0,
     8,
+    0,
     0,
     0,
     0,
     0,
     0
    ],
-   "weeks_active_6": 1,
+   "weeks_active_6": 0,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-10-27",
@@ -2864,13 +2946,13 @@
    "score_parts": {
     "reach": 0.0,
     "severity": 0.8,
-    "persistence": 0.08,
+    "persistence": 0.0,
     "support_load": 0.0
    },
    "score": 0,
    "share_window": 0.0,
    "signals": [],
-   "rank": 35
+   "rank": 36
   },
   {
    "id": "C34",
@@ -2902,16 +2984,16 @@
    "unanswered_samples": [],
    "support_load_window": 0,
    "weekly": [
-    0,
     7,
     1,
     0,
     0,
     0,
     0,
+    0,
     0
    ],
-   "weeks_active_6": 1,
+   "weeks_active_6": 0,
    "recurring_after_answers": false,
    "since_fix": 0,
    "first_seen": "2026-10-19",
@@ -2942,13 +3024,13 @@
    "score_parts": {
     "reach": 0.0,
     "severity": 0.6,
-    "persistence": 0.08,
+    "persistence": 0.0,
     "support_load": 0.0
    },
    "score": 0,
    "share_window": 0.0,
    "signals": [],
-   "rank": 36
+   "rank": 37
   }
  ],
  "settings": {
