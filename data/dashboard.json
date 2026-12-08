@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:23:23+00:00",
+ "generated_at": "2026-12-08T07:38:33+00:00",
  "data_through": "Dec 06, 2026",
  "first_message": "Jul 2022",
  "total_messages": 41490,
@@ -3277,22 +3277,21 @@
    "unanswered": null
   },
   {
-   "channel": "💸・proofs",
-   "messages": 0,
-   "change": -100,
-   "top_theme": null,
-   "unanswered": null
-  },
-  {
    "channel": "🎫・support",
    "messages": 0,
    "change": null,
    "top_theme": null,
    "unanswered": null
+  },
+  {
+   "channel": "💸・proofs",
+   "messages": 0,
+   "change": -100,
+   "top_theme": null,
+   "unanswered": null
   }
  ],
  "errors": [],
- "grouped_at": "2026-12-07T03:23:23+00:00",
  "recurring_questions": [
   {
    "label": "Payout delayed, pending, processing, or when it will arrive",
@@ -3608,19 +3607,20 @@
    }
   ]
  },
+ "grouped_at": "2026-12-07T03:23:23+00:00",
  "tldr": {
-  "summary": "Activity fell sharply in the last 30 days: 92 messages (down 61%), 23 active members (down 58%) and 7 new members (down 36%). Announcements about new projects and roles were the biggest topic and held steady, with an X-only project launch driving a new set of questions on submission rules and how to submit. Payout timing talk dropped from 81 messages to 11, and review turnaround and rejection complaints almost disappeared, as did chit-chat. Of 25 questions, staff answered 60%, community members 1 and 36% got no answer, including mostly FAQ-type and account questions like missing credits. Median wait was 87 minutes, but daytime waits (265 min) were much longer than overnight (80 min), so check daytime coverage and point people to the FAQ channels.",
+  "summary": "The community was much quieter over the last 30 days: messages fell 61% to 92, active members fell 58% to 23, and questions fell 60% to 25. Most of the talk was about new projects, announcements and roles (41 messages, steady). That included the launch of an X-only project, with submissions from other platforms not yet restored, and a new cluster of questions on submission rules. Payout-delay talk dropped from 81 messages to 11, and review-turnaround and rejection complaints nearly disappeared. Of the 25 questions, 9 (36%) went unanswered and the community answered only 1. Most were basic FAQ or account questions, such as how to get credits after submitting, and the median wait was 87 minutes (265 during the day). The team should add clear answers on credits and the X-only submission scope to the FAQ, and improve daytime coverage.",
   "mood": "quiet",
-  "mood_reason": "Volume dropped sharply while payout and review complaints largely faded.",
+  "mood_reason": "Activity down about 60%; payout complaints largely faded",
   "spikes": {
-   "2022-07": "Chit-chat and off-topic surge",
-   "2022-08": "Peak casual and off-topic chatter",
-   "2022-09": "Chit-chat still elevated, tapering",
-   "2022-10": "Fading casual and off-topic chat",
-   "2023-04": "Large chit-chat and off-topic burst",
-   "2023-06": "Chit-chat plus earnings talk",
-   "2023-07": "Chit-chat and task rules questions",
-   "2025-09": "Onboarding wave, miscellaneous posts"
+   "2022-07": "Early chit-chat and off-topic surge",
+   "2022-08": "Peak casual and off-topic chat",
+   "2022-09": "Chit-chat tapering off",
+   "2022-10": "Lingering casual chatter",
+   "2023-04": "Largest chit-chat burst",
+   "2023-06": "Casual chat plus earnings talk",
+   "2023-07": "Chit-chat and task-rules questions",
+   "2025-09": "Miscellaneous talk and onboarding wave"
   }
  }
 }
