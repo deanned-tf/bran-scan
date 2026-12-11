@@ -3283,5 +3283,32 @@
   "archived_at": "2026-12-09T09:48:59.998000+00:00",
   "last_message_id": "1580159318638989434",
   "messages": 31
+ },
+ "1572619905524568174": {
+  "name": "lware7",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-12-10T21:52:30.364000+00:00",
+  "last_message_id": "1580703782671491135",
+  "messages": 64
+ },
+ "1580612783983042696": {
+  "name": "mngysh",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": true,
+  "archived_at": "2026-12-10T21:21:46.337000+00:00",
+  "last_message_id": "1580696047015952490",
+  "messages": 14
+ },
+ "1569707240036761731": {
+  "name": "laglag2023",
+  "parent": "1529522631999623339",
+  "archived": true,
+  "locked": false,
+  "archived_at": "2026-12-10T18:06:14.927000+00:00",
+  "last_message_id": "1569773216971624600",
+  "messages": 24
  }
 }
